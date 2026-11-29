@@ -1,139 +1,184 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="974" viewBox="0 0 1000 974" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="3290" viewBox="0 0 1536 3290" role="img" aria-labelledby="title desc">
 <title id="title">PSFactory · 날짜별 풀이 기록</title>
 <desc id="desc">2026-11-30부터 2027-03-07까지 정답 0회, 활동일 0일. 월요일부터 일요일까지 각 날짜의 풀이 수를 표시합니다.</desc>
-<defs><radialGradient id="wine" cx="84%" cy="0%" r="72%"><stop stop-color="#3d1124"/><stop offset=".58" stop-color="#151018"/><stop offset="1" stop-color="#0d0c11"/></radialGradient></defs>
-<style>text{font-family:"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;fill:#faf5f8}.mono,.date,.week,.value,.big{font-family:Consolas,"SFMono-Regular","Liberation Mono",monospace}.mono{fill:#c6afb9;font-size:12px;letter-spacing:1.5px}.date{font-size:13px;fill:#ddc8d2}.week{font-size:15px;fill:#cfb6c3}.value{font-size:23px;font-weight:700}.big{font-size:42px;font-weight:700}.note{font-size:14px;fill:#dccbd3}.rule{stroke:#52414d;stroke-width:1}</style>
-<rect x="1" y="1" width="998" height="972" rx="18" fill="url(#wine)" stroke="#5c4654"/>
-<text x="30" y="38" class="mono">PSFactory / SOLVING ACTIVITY</text>
-<text x="30" y="85" font-size="38" font-weight="700">날짜별 풀이 기록</text>
-<text x="31" y="115" class="mono">2026.11.30 — 2027.03.07</text>
-<path class="rule" d="M28 137H972 M28 216H972 M324 152V201 M637 152V201"/>
-<text class="big" x="30" y="193">0</text><text x="131" y="172" font-size="17" font-weight="600">풀이 수</text><text class="mono" x="131" y="193">PROBLEMS SOLVED</text>
-<text class="big" x="350" y="193">0</text><text x="451" y="172" font-size="17" font-weight="600">활동일</text><text class="mono" x="451" y="193">ACTIVE DAYS</text>
-<text class="big" x="664" y="193">14</text><text x="765" y="172" font-size="17" font-weight="600">전체 주차</text><text class="mono" x="765" y="193">TOTAL WEEKS</text>
-<text x="32" y="265" class="mono">WEEK</text>
-<text x="153" y="266" text-anchor="middle" font-size="17">월</text>
-<text x="279" y="266" text-anchor="middle" font-size="17">화</text>
-<text x="405" y="266" text-anchor="middle" font-size="17">수</text>
-<text x="531" y="266" text-anchor="middle" font-size="17">목</text>
-<text x="657" y="266" text-anchor="middle" font-size="17">금</text>
-<text x="783" y="266" text-anchor="middle" font-size="17">토</text>
-<text x="909" y="266" text-anchor="middle" font-size="17">일</text>
-<text class="week" x="33" y="320">W01</text>
-<g data-date="2026-11-30" data-count="0"><title>2026-11-30 · 신규 0 · 재풀이 0</title><rect x="90" y="292" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="99" y="309">11/30</text><text class="value" x="205" y="326" text-anchor="end">0</text></g>
-<g data-date="2026-12-01" data-count="0"><title>2026-12-01 · 신규 0 · 재풀이 0</title><rect x="216" y="292" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="225" y="309">12/01</text><text class="value" x="331" y="326" text-anchor="end">0</text></g>
-<g data-date="2026-12-02" data-count="0"><title>2026-12-02 · 신규 0 · 재풀이 0</title><rect x="342" y="292" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="351" y="309">12/02</text><text class="value" x="457" y="326" text-anchor="end">0</text></g>
-<g data-date="2026-12-03" data-count="0"><title>2026-12-03 · 신규 0 · 재풀이 0</title><rect x="468" y="292" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="477" y="309">12/03</text><text class="value" x="583" y="326" text-anchor="end">0</text></g>
-<g data-date="2026-12-04" data-count="0"><title>2026-12-04 · 신규 0 · 재풀이 0</title><rect x="594" y="292" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="603" y="309">12/04</text><text class="value" x="709" y="326" text-anchor="end">0</text></g>
-<g data-date="2026-12-05" data-count="0"><title>2026-12-05 · 신규 0 · 재풀이 0</title><rect x="720" y="292" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="729" y="309">12/05</text><text class="value" x="835" y="326" text-anchor="end">0</text></g>
-<g data-date="2026-12-06" data-count="0"><title>2026-12-06 · 신규 0 · 재풀이 0</title><rect x="846" y="292" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="855" y="309">12/06</text><text class="value" x="961" y="326" text-anchor="end">0</text></g>
-<text class="week" x="33" y="364">W02</text>
-<g data-date="2026-12-07" data-count="0"><title>2026-12-07 · 신규 0 · 재풀이 0</title><rect x="90" y="336" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="99" y="353">12/07</text><text class="value" x="205" y="370" text-anchor="end">0</text></g>
-<g data-date="2026-12-08" data-count="0"><title>2026-12-08 · 신규 0 · 재풀이 0</title><rect x="216" y="336" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="225" y="353">12/08</text><text class="value" x="331" y="370" text-anchor="end">0</text></g>
-<g data-date="2026-12-09" data-count="0"><title>2026-12-09 · 신규 0 · 재풀이 0</title><rect x="342" y="336" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="351" y="353">12/09</text><text class="value" x="457" y="370" text-anchor="end">0</text></g>
-<g data-date="2026-12-10" data-count="0"><title>2026-12-10 · 신규 0 · 재풀이 0</title><rect x="468" y="336" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="477" y="353">12/10</text><text class="value" x="583" y="370" text-anchor="end">0</text></g>
-<g data-date="2026-12-11" data-count="0"><title>2026-12-11 · 신규 0 · 재풀이 0</title><rect x="594" y="336" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="603" y="353">12/11</text><text class="value" x="709" y="370" text-anchor="end">0</text></g>
-<g data-date="2026-12-12" data-count="0"><title>2026-12-12 · 신규 0 · 재풀이 0</title><rect x="720" y="336" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="729" y="353">12/12</text><text class="value" x="835" y="370" text-anchor="end">0</text></g>
-<g data-date="2026-12-13" data-count="0"><title>2026-12-13 · 신규 0 · 재풀이 0</title><rect x="846" y="336" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="855" y="353">12/13</text><text class="value" x="961" y="370" text-anchor="end">0</text></g>
-<text class="week" x="33" y="408">W03</text>
-<g data-date="2026-12-14" data-count="0"><title>2026-12-14 · 신규 0 · 재풀이 0</title><rect x="90" y="380" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="99" y="397">12/14</text><text class="value" x="205" y="414" text-anchor="end">0</text></g>
-<g data-date="2026-12-15" data-count="0"><title>2026-12-15 · 신규 0 · 재풀이 0</title><rect x="216" y="380" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="225" y="397">12/15</text><text class="value" x="331" y="414" text-anchor="end">0</text></g>
-<g data-date="2026-12-16" data-count="0"><title>2026-12-16 · 신규 0 · 재풀이 0</title><rect x="342" y="380" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="351" y="397">12/16</text><text class="value" x="457" y="414" text-anchor="end">0</text></g>
-<g data-date="2026-12-17" data-count="0"><title>2026-12-17 · 신규 0 · 재풀이 0</title><rect x="468" y="380" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="477" y="397">12/17</text><text class="value" x="583" y="414" text-anchor="end">0</text></g>
-<g data-date="2026-12-18" data-count="0"><title>2026-12-18 · 신규 0 · 재풀이 0</title><rect x="594" y="380" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="603" y="397">12/18</text><text class="value" x="709" y="414" text-anchor="end">0</text></g>
-<g data-date="2026-12-19" data-count="0"><title>2026-12-19 · 신규 0 · 재풀이 0</title><rect x="720" y="380" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="729" y="397">12/19</text><text class="value" x="835" y="414" text-anchor="end">0</text></g>
-<g data-date="2026-12-20" data-count="0"><title>2026-12-20 · 신규 0 · 재풀이 0</title><rect x="846" y="380" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="855" y="397">12/20</text><text class="value" x="961" y="414" text-anchor="end">0</text></g>
-<text class="week" x="33" y="452">W04</text>
-<g data-date="2026-12-21" data-count="0"><title>2026-12-21 · 신규 0 · 재풀이 0</title><rect x="90" y="424" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="99" y="441">12/21</text><text class="value" x="205" y="458" text-anchor="end">0</text></g>
-<g data-date="2026-12-22" data-count="0"><title>2026-12-22 · 신규 0 · 재풀이 0</title><rect x="216" y="424" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="225" y="441">12/22</text><text class="value" x="331" y="458" text-anchor="end">0</text></g>
-<g data-date="2026-12-23" data-count="0"><title>2026-12-23 · 신규 0 · 재풀이 0</title><rect x="342" y="424" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="351" y="441">12/23</text><text class="value" x="457" y="458" text-anchor="end">0</text></g>
-<g data-date="2026-12-24" data-count="0"><title>2026-12-24 · 신규 0 · 재풀이 0</title><rect x="468" y="424" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="477" y="441">12/24</text><text class="value" x="583" y="458" text-anchor="end">0</text></g>
-<g data-date="2026-12-25" data-count="0"><title>2026-12-25 · 신규 0 · 재풀이 0</title><rect x="594" y="424" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="603" y="441">12/25</text><text class="value" x="709" y="458" text-anchor="end">0</text></g>
-<g data-date="2026-12-26" data-count="0"><title>2026-12-26 · 신규 0 · 재풀이 0</title><rect x="720" y="424" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="729" y="441">12/26</text><text class="value" x="835" y="458" text-anchor="end">0</text></g>
-<g data-date="2026-12-27" data-count="0"><title>2026-12-27 · 신규 0 · 재풀이 0</title><rect x="846" y="424" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="855" y="441">12/27</text><text class="value" x="961" y="458" text-anchor="end">0</text></g>
-<text class="week" x="33" y="496">W05</text>
-<g data-date="2026-12-28" data-count="0"><title>2026-12-28 · 신규 0 · 재풀이 0</title><rect x="90" y="468" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="99" y="485">12/28</text><text class="value" x="205" y="502" text-anchor="end">0</text></g>
-<g data-date="2026-12-29" data-count="0"><title>2026-12-29 · 신규 0 · 재풀이 0</title><rect x="216" y="468" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="225" y="485">12/29</text><text class="value" x="331" y="502" text-anchor="end">0</text></g>
-<g data-date="2026-12-30" data-count="0"><title>2026-12-30 · 신규 0 · 재풀이 0</title><rect x="342" y="468" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="351" y="485">12/30</text><text class="value" x="457" y="502" text-anchor="end">0</text></g>
-<g data-date="2026-12-31" data-count="0"><title>2026-12-31 · 신규 0 · 재풀이 0</title><rect x="468" y="468" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="477" y="485">12/31</text><text class="value" x="583" y="502" text-anchor="end">0</text></g>
-<g data-date="2027-01-01" data-count="0"><title>2027-01-01 · 신규 0 · 재풀이 0</title><rect x="594" y="468" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="603" y="485">01/01</text><text class="value" x="709" y="502" text-anchor="end">0</text></g>
-<g data-date="2027-01-02" data-count="0"><title>2027-01-02 · 신규 0 · 재풀이 0</title><rect x="720" y="468" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="729" y="485">01/02</text><text class="value" x="835" y="502" text-anchor="end">0</text></g>
-<g data-date="2027-01-03" data-count="0"><title>2027-01-03 · 신규 0 · 재풀이 0</title><rect x="846" y="468" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="855" y="485">01/03</text><text class="value" x="961" y="502" text-anchor="end">0</text></g>
-<text class="week" x="33" y="540">W06</text>
-<g data-date="2027-01-04" data-count="0"><title>2027-01-04 · 신규 0 · 재풀이 0</title><rect x="90" y="512" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="99" y="529">01/04</text><text class="value" x="205" y="546" text-anchor="end">0</text></g>
-<g data-date="2027-01-05" data-count="0"><title>2027-01-05 · 신규 0 · 재풀이 0</title><rect x="216" y="512" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="225" y="529">01/05</text><text class="value" x="331" y="546" text-anchor="end">0</text></g>
-<g data-date="2027-01-06" data-count="0"><title>2027-01-06 · 신규 0 · 재풀이 0</title><rect x="342" y="512" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="351" y="529">01/06</text><text class="value" x="457" y="546" text-anchor="end">0</text></g>
-<g data-date="2027-01-07" data-count="0"><title>2027-01-07 · 신규 0 · 재풀이 0</title><rect x="468" y="512" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="477" y="529">01/07</text><text class="value" x="583" y="546" text-anchor="end">0</text></g>
-<g data-date="2027-01-08" data-count="0"><title>2027-01-08 · 신규 0 · 재풀이 0</title><rect x="594" y="512" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="603" y="529">01/08</text><text class="value" x="709" y="546" text-anchor="end">0</text></g>
-<g data-date="2027-01-09" data-count="0"><title>2027-01-09 · 신규 0 · 재풀이 0</title><rect x="720" y="512" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="729" y="529">01/09</text><text class="value" x="835" y="546" text-anchor="end">0</text></g>
-<g data-date="2027-01-10" data-count="0"><title>2027-01-10 · 신규 0 · 재풀이 0</title><rect x="846" y="512" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="855" y="529">01/10</text><text class="value" x="961" y="546" text-anchor="end">0</text></g>
-<text class="week" x="33" y="584">W07</text>
-<g data-date="2027-01-11" data-count="0"><title>2027-01-11 · 신규 0 · 재풀이 0</title><rect x="90" y="556" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="99" y="573">01/11</text><text class="value" x="205" y="590" text-anchor="end">0</text></g>
-<g data-date="2027-01-12" data-count="0"><title>2027-01-12 · 신규 0 · 재풀이 0</title><rect x="216" y="556" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="225" y="573">01/12</text><text class="value" x="331" y="590" text-anchor="end">0</text></g>
-<g data-date="2027-01-13" data-count="0"><title>2027-01-13 · 신규 0 · 재풀이 0</title><rect x="342" y="556" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="351" y="573">01/13</text><text class="value" x="457" y="590" text-anchor="end">0</text></g>
-<g data-date="2027-01-14" data-count="0"><title>2027-01-14 · 신규 0 · 재풀이 0</title><rect x="468" y="556" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="477" y="573">01/14</text><text class="value" x="583" y="590" text-anchor="end">0</text></g>
-<g data-date="2027-01-15" data-count="0"><title>2027-01-15 · 신규 0 · 재풀이 0</title><rect x="594" y="556" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="603" y="573">01/15</text><text class="value" x="709" y="590" text-anchor="end">0</text></g>
-<g data-date="2027-01-16" data-count="0"><title>2027-01-16 · 신규 0 · 재풀이 0</title><rect x="720" y="556" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="729" y="573">01/16</text><text class="value" x="835" y="590" text-anchor="end">0</text></g>
-<g data-date="2027-01-17" data-count="0"><title>2027-01-17 · 신규 0 · 재풀이 0</title><rect x="846" y="556" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="855" y="573">01/17</text><text class="value" x="961" y="590" text-anchor="end">0</text></g>
-<text class="week" x="33" y="628">W08</text>
-<g data-date="2027-01-18" data-count="0"><title>2027-01-18 · 신규 0 · 재풀이 0</title><rect x="90" y="600" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="99" y="617">01/18</text><text class="value" x="205" y="634" text-anchor="end">0</text></g>
-<g data-date="2027-01-19" data-count="0"><title>2027-01-19 · 신규 0 · 재풀이 0</title><rect x="216" y="600" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="225" y="617">01/19</text><text class="value" x="331" y="634" text-anchor="end">0</text></g>
-<g data-date="2027-01-20" data-count="0"><title>2027-01-20 · 신규 0 · 재풀이 0</title><rect x="342" y="600" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="351" y="617">01/20</text><text class="value" x="457" y="634" text-anchor="end">0</text></g>
-<g data-date="2027-01-21" data-count="0"><title>2027-01-21 · 신규 0 · 재풀이 0</title><rect x="468" y="600" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="477" y="617">01/21</text><text class="value" x="583" y="634" text-anchor="end">0</text></g>
-<g data-date="2027-01-22" data-count="0"><title>2027-01-22 · 신규 0 · 재풀이 0</title><rect x="594" y="600" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="603" y="617">01/22</text><text class="value" x="709" y="634" text-anchor="end">0</text></g>
-<g data-date="2027-01-23" data-count="0"><title>2027-01-23 · 신규 0 · 재풀이 0</title><rect x="720" y="600" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="729" y="617">01/23</text><text class="value" x="835" y="634" text-anchor="end">0</text></g>
-<g data-date="2027-01-24" data-count="0"><title>2027-01-24 · 신규 0 · 재풀이 0</title><rect x="846" y="600" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="855" y="617">01/24</text><text class="value" x="961" y="634" text-anchor="end">0</text></g>
-<text class="week" x="33" y="672">W09</text>
-<g data-date="2027-01-25" data-count="0"><title>2027-01-25 · 신규 0 · 재풀이 0</title><rect x="90" y="644" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="99" y="661">01/25</text><text class="value" x="205" y="678" text-anchor="end">0</text></g>
-<g data-date="2027-01-26" data-count="0"><title>2027-01-26 · 신규 0 · 재풀이 0</title><rect x="216" y="644" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="225" y="661">01/26</text><text class="value" x="331" y="678" text-anchor="end">0</text></g>
-<g data-date="2027-01-27" data-count="0"><title>2027-01-27 · 신규 0 · 재풀이 0</title><rect x="342" y="644" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="351" y="661">01/27</text><text class="value" x="457" y="678" text-anchor="end">0</text></g>
-<g data-date="2027-01-28" data-count="0"><title>2027-01-28 · 신규 0 · 재풀이 0</title><rect x="468" y="644" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="477" y="661">01/28</text><text class="value" x="583" y="678" text-anchor="end">0</text></g>
-<g data-date="2027-01-29" data-count="0"><title>2027-01-29 · 신규 0 · 재풀이 0</title><rect x="594" y="644" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="603" y="661">01/29</text><text class="value" x="709" y="678" text-anchor="end">0</text></g>
-<g data-date="2027-01-30" data-count="0"><title>2027-01-30 · 신규 0 · 재풀이 0</title><rect x="720" y="644" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="729" y="661">01/30</text><text class="value" x="835" y="678" text-anchor="end">0</text></g>
-<g data-date="2027-01-31" data-count="0"><title>2027-01-31 · 신규 0 · 재풀이 0</title><rect x="846" y="644" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="855" y="661">01/31</text><text class="value" x="961" y="678" text-anchor="end">0</text></g>
-<text class="week" x="33" y="716">W10</text>
-<g data-date="2027-02-01" data-count="0"><title>2027-02-01 · 신규 0 · 재풀이 0</title><rect x="90" y="688" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="99" y="705">02/01</text><text class="value" x="205" y="722" text-anchor="end">0</text></g>
-<g data-date="2027-02-02" data-count="0"><title>2027-02-02 · 신규 0 · 재풀이 0</title><rect x="216" y="688" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="225" y="705">02/02</text><text class="value" x="331" y="722" text-anchor="end">0</text></g>
-<g data-date="2027-02-03" data-count="0"><title>2027-02-03 · 신규 0 · 재풀이 0</title><rect x="342" y="688" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="351" y="705">02/03</text><text class="value" x="457" y="722" text-anchor="end">0</text></g>
-<g data-date="2027-02-04" data-count="0"><title>2027-02-04 · 신규 0 · 재풀이 0</title><rect x="468" y="688" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="477" y="705">02/04</text><text class="value" x="583" y="722" text-anchor="end">0</text></g>
-<g data-date="2027-02-05" data-count="0"><title>2027-02-05 · 신규 0 · 재풀이 0</title><rect x="594" y="688" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="603" y="705">02/05</text><text class="value" x="709" y="722" text-anchor="end">0</text></g>
-<g data-date="2027-02-06" data-count="0"><title>2027-02-06 · 신규 0 · 재풀이 0</title><rect x="720" y="688" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="729" y="705">02/06</text><text class="value" x="835" y="722" text-anchor="end">0</text></g>
-<g data-date="2027-02-07" data-count="0"><title>2027-02-07 · 신규 0 · 재풀이 0</title><rect x="846" y="688" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="855" y="705">02/07</text><text class="value" x="961" y="722" text-anchor="end">0</text></g>
-<text class="week" x="33" y="760">W11</text>
-<g data-date="2027-02-08" data-count="0"><title>2027-02-08 · 신규 0 · 재풀이 0</title><rect x="90" y="732" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="99" y="749">02/08</text><text class="value" x="205" y="766" text-anchor="end">0</text></g>
-<g data-date="2027-02-09" data-count="0"><title>2027-02-09 · 신규 0 · 재풀이 0</title><rect x="216" y="732" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="225" y="749">02/09</text><text class="value" x="331" y="766" text-anchor="end">0</text></g>
-<g data-date="2027-02-10" data-count="0"><title>2027-02-10 · 신규 0 · 재풀이 0</title><rect x="342" y="732" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="351" y="749">02/10</text><text class="value" x="457" y="766" text-anchor="end">0</text></g>
-<g data-date="2027-02-11" data-count="0"><title>2027-02-11 · 신규 0 · 재풀이 0</title><rect x="468" y="732" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="477" y="749">02/11</text><text class="value" x="583" y="766" text-anchor="end">0</text></g>
-<g data-date="2027-02-12" data-count="0"><title>2027-02-12 · 신규 0 · 재풀이 0</title><rect x="594" y="732" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="603" y="749">02/12</text><text class="value" x="709" y="766" text-anchor="end">0</text></g>
-<g data-date="2027-02-13" data-count="0"><title>2027-02-13 · 신규 0 · 재풀이 0</title><rect x="720" y="732" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="729" y="749">02/13</text><text class="value" x="835" y="766" text-anchor="end">0</text></g>
-<g data-date="2027-02-14" data-count="0"><title>2027-02-14 · 신규 0 · 재풀이 0</title><rect x="846" y="732" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="855" y="749">02/14</text><text class="value" x="961" y="766" text-anchor="end">0</text></g>
-<text class="week" x="33" y="804">W12</text>
-<g data-date="2027-02-15" data-count="0"><title>2027-02-15 · 신규 0 · 재풀이 0</title><rect x="90" y="776" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="99" y="793">02/15</text><text class="value" x="205" y="810" text-anchor="end">0</text></g>
-<g data-date="2027-02-16" data-count="0"><title>2027-02-16 · 신규 0 · 재풀이 0</title><rect x="216" y="776" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="225" y="793">02/16</text><text class="value" x="331" y="810" text-anchor="end">0</text></g>
-<g data-date="2027-02-17" data-count="0"><title>2027-02-17 · 신규 0 · 재풀이 0</title><rect x="342" y="776" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="351" y="793">02/17</text><text class="value" x="457" y="810" text-anchor="end">0</text></g>
-<g data-date="2027-02-18" data-count="0"><title>2027-02-18 · 신규 0 · 재풀이 0</title><rect x="468" y="776" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="477" y="793">02/18</text><text class="value" x="583" y="810" text-anchor="end">0</text></g>
-<g data-date="2027-02-19" data-count="0"><title>2027-02-19 · 신규 0 · 재풀이 0</title><rect x="594" y="776" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="603" y="793">02/19</text><text class="value" x="709" y="810" text-anchor="end">0</text></g>
-<g data-date="2027-02-20" data-count="0"><title>2027-02-20 · 신규 0 · 재풀이 0</title><rect x="720" y="776" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="729" y="793">02/20</text><text class="value" x="835" y="810" text-anchor="end">0</text></g>
-<g data-date="2027-02-21" data-count="0"><title>2027-02-21 · 신규 0 · 재풀이 0</title><rect x="846" y="776" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="855" y="793">02/21</text><text class="value" x="961" y="810" text-anchor="end">0</text></g>
-<text class="week" x="33" y="848">W13</text>
-<g data-date="2027-02-22" data-count="0"><title>2027-02-22 · 신규 0 · 재풀이 0</title><rect x="90" y="820" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="99" y="837">02/22</text><text class="value" x="205" y="854" text-anchor="end">0</text></g>
-<g data-date="2027-02-23" data-count="0"><title>2027-02-23 · 신규 0 · 재풀이 0</title><rect x="216" y="820" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="225" y="837">02/23</text><text class="value" x="331" y="854" text-anchor="end">0</text></g>
-<g data-date="2027-02-24" data-count="0"><title>2027-02-24 · 신규 0 · 재풀이 0</title><rect x="342" y="820" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="351" y="837">02/24</text><text class="value" x="457" y="854" text-anchor="end">0</text></g>
-<g data-date="2027-02-25" data-count="0"><title>2027-02-25 · 신규 0 · 재풀이 0</title><rect x="468" y="820" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="477" y="837">02/25</text><text class="value" x="583" y="854" text-anchor="end">0</text></g>
-<g data-date="2027-02-26" data-count="0"><title>2027-02-26 · 신규 0 · 재풀이 0</title><rect x="594" y="820" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="603" y="837">02/26</text><text class="value" x="709" y="854" text-anchor="end">0</text></g>
-<g data-date="2027-02-27" data-count="0"><title>2027-02-27 · 신규 0 · 재풀이 0</title><rect x="720" y="820" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="729" y="837">02/27</text><text class="value" x="835" y="854" text-anchor="end">0</text></g>
-<g data-date="2027-02-28" data-count="0"><title>2027-02-28 · 신규 0 · 재풀이 0</title><rect x="846" y="820" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="855" y="837">02/28</text><text class="value" x="961" y="854" text-anchor="end">0</text></g>
-<text class="week" x="33" y="892">W14</text>
-<g data-date="2027-03-01" data-count="0"><title>2027-03-01 · 신규 0 · 재풀이 0</title><rect x="90" y="864" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="99" y="881">03/01</text><text class="value" x="205" y="898" text-anchor="end">0</text></g>
-<g data-date="2027-03-02" data-count="0"><title>2027-03-02 · 신규 0 · 재풀이 0</title><rect x="216" y="864" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="225" y="881">03/02</text><text class="value" x="331" y="898" text-anchor="end">0</text></g>
-<g data-date="2027-03-03" data-count="0"><title>2027-03-03 · 신규 0 · 재풀이 0</title><rect x="342" y="864" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="351" y="881">03/03</text><text class="value" x="457" y="898" text-anchor="end">0</text></g>
-<g data-date="2027-03-04" data-count="0"><title>2027-03-04 · 신규 0 · 재풀이 0</title><rect x="468" y="864" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="477" y="881">03/04</text><text class="value" x="583" y="898" text-anchor="end">0</text></g>
-<g data-date="2027-03-05" data-count="0"><title>2027-03-05 · 신규 0 · 재풀이 0</title><rect x="594" y="864" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="603" y="881">03/05</text><text class="value" x="709" y="898" text-anchor="end">0</text></g>
-<g data-date="2027-03-06" data-count="0"><title>2027-03-06 · 신규 0 · 재풀이 0</title><rect x="720" y="864" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="729" y="881">03/06</text><text class="value" x="835" y="898" text-anchor="end">0</text></g>
-<g data-date="2027-03-07" data-count="0"><title>2027-03-07 · 신규 0 · 재풀이 0</title><rect x="846" y="864" width="124" height="42" rx="3" fill="#1a181f"/><text class="date" x="855" y="881">03/07</text><text class="value" x="961" y="898" text-anchor="end">0</text></g>
-<text x="30" y="947" class="mono">DAILY SOLVES</text>
-<rect x="178" y="932" width="18" height="18" rx="3" fill="#1a181f" stroke="#755766"/><text class="note" x="203" y="947">0</text>
-<rect x="270" y="932" width="18" height="18" rx="3" fill="#412036" stroke="#755766"/><text class="note" x="295" y="947">1–2</text>
-<rect x="362" y="932" width="18" height="18" rx="3" fill="#681c3a" stroke="#755766"/><text class="note" x="387" y="947">3–4</text>
-<rect x="454" y="932" width="18" height="18" rx="3" fill="#962148" stroke="#755766"/><text class="note" x="479" y="947">5+</text>
+<defs>
+  <radialGradient id="wine" gradientUnits="userSpaceOnUse" cx="1290" cy="-20" r="1050" gradientTransform="translate(0 0) scale(1 .66)"><stop offset="0" stop-color="#3b1021"/><stop offset=".46" stop-color="#210d19"/><stop offset="1" stop-color="#0b0b10"/></radialGradient>
+  <linearGradient id="base" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0b0b10"/><stop offset="1" stop-color="#0c0b10"/></linearGradient>
+  <clipPath id="tableClip"><rect x="49" y="470" width="1438" height="2658" rx="18"/></clipPath>
+</defs>
+<style>
+text{font-family:Pretendard,"Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;fill:#f6f4f7}
+.mono,.date,.week{font-family:Consolas,"SFMono-Regular","Liberation Mono",monospace}
+.mono{font-size:25px;letter-spacing:2px;fill:#b2a9bf}
+.date{font-size:26px;letter-spacing:1px;fill:#f7f4f7}
+.week{font-size:36px;font-weight:700;fill:#bfb2d3}
+.value{font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:56px;font-weight:700;fill:#f7f5f8}
+.big{font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:80px;font-weight:700}
+.note{font-size:25px;fill:#b8aec7}
+.rule{stroke:#6b626e;stroke-width:1;fill:none}
+</style>
+<rect width="1536" height="3290" fill="url(#base)"/>
+<rect width="1536" height="3290" fill="url(#wine)"/>
+<rect x="20" y="23" width="1496" height="3234" rx="20" fill="none" stroke="#635260" stroke-width="1.1"/>
+<text x="63" y="78" class="mono">PSFactory</text>
+<text x="63" y="163" font-size="64" font-weight="700" letter-spacing="-1">날짜별 풀이 기록</text>
+<text x="63" y="210" class="mono">2026.11.30 — 2027.03.07</text>
+<path class="rule" d="M63 245H1475 M63 367H1475 M539 263V349 M1006 263V349"/>
+<text class="big" x="89" y="335">0</text><text class="note" x="224" y="306" letter-spacing="2">풀이 수</text><text x="224" y="335" font-size="18" fill="#b8aec7" letter-spacing="1">PROBLEMS SOLVED</text>
+<text class="big" x="593" y="335">0</text><text class="note" x="727" y="306" letter-spacing="2">활동일</text><text x="727" y="335" font-size="18" fill="#b8aec7" letter-spacing="1">ACTIVE DAYS</text>
+<text class="big" x="1066" y="335">14</text><text class="note" x="1206" y="306" letter-spacing="2">전체 주차</text><text x="1206" y="335" font-size="18" fill="#b8aec7" letter-spacing="1">TOTAL WEEKS</text>
+<text x="63" y="439" font-size="40" font-weight="700">1–14주차 풀이 기록</text>
+<g clip-path="url(#tableClip)">
+<rect x="49" y="470" width="1438" height="2658" fill="#111016"/>
+<rect x="49" y="470" width="1438" height="68" fill="#16131b"/>
+
+</g>
+<text x="286.36" y="513" text-anchor="middle" font-size="28" font-weight="600" fill="#e0dce9">월</text>
+<text x="471.07" y="513" text-anchor="middle" font-size="28" font-weight="600" fill="#e0dce9">화</text>
+<text x="655.79" y="513" text-anchor="middle" font-size="28" font-weight="600" fill="#e0dce9">수</text>
+<text x="840.50" y="513" text-anchor="middle" font-size="28" font-weight="600" fill="#e0dce9">목</text>
+<text x="1025.21" y="513" text-anchor="middle" font-size="28" font-weight="600" fill="#e0dce9">금</text>
+<text x="1209.93" y="513" text-anchor="middle" font-size="28" font-weight="600" fill="#e0dce9">토</text>
+<text x="1394.64" y="513" text-anchor="middle" font-size="28" font-weight="600" fill="#e0dce9">일</text>
+<text class="week" x="121.5" y="643" text-anchor="middle">W01</text>
+<g data-date="2026-11-30" data-count="0"><title>2026-11-30 · 신규 0 · 재풀이 0</title><rect x="194.00" y="538" width="184.71" height="185" fill="#1a191e"/><text class="date" x="213.00" y="576">11/30</text><text class="value" x="358.71" y="696" text-anchor="end">0</text></g>
+<g data-date="2026-12-01" data-count="0"><title>2026-12-01 · 신규 0 · 재풀이 0</title><rect x="378.71" y="538" width="184.71" height="185" fill="#1a191e"/><text class="date" x="397.71" y="576">12/01</text><text class="value" x="543.43" y="696" text-anchor="end">0</text></g>
+<g data-date="2026-12-02" data-count="0"><title>2026-12-02 · 신규 0 · 재풀이 0</title><rect x="563.43" y="538" width="184.71" height="185" fill="#1a191e"/><text class="date" x="582.43" y="576">12/02</text><text class="value" x="728.14" y="696" text-anchor="end">0</text></g>
+<g data-date="2026-12-03" data-count="0"><title>2026-12-03 · 신규 0 · 재풀이 0</title><rect x="748.14" y="538" width="184.71" height="185" fill="#1a191e"/><text class="date" x="767.14" y="576">12/03</text><text class="value" x="912.86" y="696" text-anchor="end">0</text></g>
+<g data-date="2026-12-04" data-count="0"><title>2026-12-04 · 신규 0 · 재풀이 0</title><rect x="932.86" y="538" width="184.71" height="185" fill="#1a191e"/><text class="date" x="951.86" y="576">12/04</text><text class="value" x="1097.57" y="696" text-anchor="end">0</text></g>
+<g data-date="2026-12-05" data-count="0"><title>2026-12-05 · 신규 0 · 재풀이 0</title><rect x="1117.57" y="538" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1136.57" y="576">12/05</text><text class="value" x="1282.29" y="696" text-anchor="end">0</text></g>
+<g data-date="2026-12-06" data-count="0"><title>2026-12-06 · 신규 0 · 재풀이 0</title><rect x="1302.29" y="538" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1321.29" y="576">12/06</text><text class="value" x="1467.00" y="696" text-anchor="end">0</text></g>
+<text class="week" x="121.5" y="828" text-anchor="middle">W02</text>
+<g data-date="2026-12-07" data-count="0"><title>2026-12-07 · 신규 0 · 재풀이 0</title><rect x="194.00" y="723" width="184.71" height="185" fill="#1a191e"/><text class="date" x="213.00" y="761">12/07</text><text class="value" x="358.71" y="881" text-anchor="end">0</text></g>
+<g data-date="2026-12-08" data-count="0"><title>2026-12-08 · 신규 0 · 재풀이 0</title><rect x="378.71" y="723" width="184.71" height="185" fill="#1a191e"/><text class="date" x="397.71" y="761">12/08</text><text class="value" x="543.43" y="881" text-anchor="end">0</text></g>
+<g data-date="2026-12-09" data-count="0"><title>2026-12-09 · 신규 0 · 재풀이 0</title><rect x="563.43" y="723" width="184.71" height="185" fill="#1a191e"/><text class="date" x="582.43" y="761">12/09</text><text class="value" x="728.14" y="881" text-anchor="end">0</text></g>
+<g data-date="2026-12-10" data-count="0"><title>2026-12-10 · 신규 0 · 재풀이 0</title><rect x="748.14" y="723" width="184.71" height="185" fill="#1a191e"/><text class="date" x="767.14" y="761">12/10</text><text class="value" x="912.86" y="881" text-anchor="end">0</text></g>
+<g data-date="2026-12-11" data-count="0"><title>2026-12-11 · 신규 0 · 재풀이 0</title><rect x="932.86" y="723" width="184.71" height="185" fill="#1a191e"/><text class="date" x="951.86" y="761">12/11</text><text class="value" x="1097.57" y="881" text-anchor="end">0</text></g>
+<g data-date="2026-12-12" data-count="0"><title>2026-12-12 · 신규 0 · 재풀이 0</title><rect x="1117.57" y="723" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1136.57" y="761">12/12</text><text class="value" x="1282.29" y="881" text-anchor="end">0</text></g>
+<g data-date="2026-12-13" data-count="0"><title>2026-12-13 · 신규 0 · 재풀이 0</title><rect x="1302.29" y="723" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1321.29" y="761">12/13</text><text class="value" x="1467.00" y="881" text-anchor="end">0</text></g>
+<text class="week" x="121.5" y="1013" text-anchor="middle">W03</text>
+<g data-date="2026-12-14" data-count="0"><title>2026-12-14 · 신규 0 · 재풀이 0</title><rect x="194.00" y="908" width="184.71" height="185" fill="#1a191e"/><text class="date" x="213.00" y="946">12/14</text><text class="value" x="358.71" y="1066" text-anchor="end">0</text></g>
+<g data-date="2026-12-15" data-count="0"><title>2026-12-15 · 신규 0 · 재풀이 0</title><rect x="378.71" y="908" width="184.71" height="185" fill="#1a191e"/><text class="date" x="397.71" y="946">12/15</text><text class="value" x="543.43" y="1066" text-anchor="end">0</text></g>
+<g data-date="2026-12-16" data-count="0"><title>2026-12-16 · 신규 0 · 재풀이 0</title><rect x="563.43" y="908" width="184.71" height="185" fill="#1a191e"/><text class="date" x="582.43" y="946">12/16</text><text class="value" x="728.14" y="1066" text-anchor="end">0</text></g>
+<g data-date="2026-12-17" data-count="0"><title>2026-12-17 · 신규 0 · 재풀이 0</title><rect x="748.14" y="908" width="184.71" height="185" fill="#1a191e"/><text class="date" x="767.14" y="946">12/17</text><text class="value" x="912.86" y="1066" text-anchor="end">0</text></g>
+<g data-date="2026-12-18" data-count="0"><title>2026-12-18 · 신규 0 · 재풀이 0</title><rect x="932.86" y="908" width="184.71" height="185" fill="#1a191e"/><text class="date" x="951.86" y="946">12/18</text><text class="value" x="1097.57" y="1066" text-anchor="end">0</text></g>
+<g data-date="2026-12-19" data-count="0"><title>2026-12-19 · 신규 0 · 재풀이 0</title><rect x="1117.57" y="908" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1136.57" y="946">12/19</text><text class="value" x="1282.29" y="1066" text-anchor="end">0</text></g>
+<g data-date="2026-12-20" data-count="0"><title>2026-12-20 · 신규 0 · 재풀이 0</title><rect x="1302.29" y="908" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1321.29" y="946">12/20</text><text class="value" x="1467.00" y="1066" text-anchor="end">0</text></g>
+<text class="week" x="121.5" y="1198" text-anchor="middle">W04</text>
+<g data-date="2026-12-21" data-count="0"><title>2026-12-21 · 신규 0 · 재풀이 0</title><rect x="194.00" y="1093" width="184.71" height="185" fill="#1a191e"/><text class="date" x="213.00" y="1131">12/21</text><text class="value" x="358.71" y="1251" text-anchor="end">0</text></g>
+<g data-date="2026-12-22" data-count="0"><title>2026-12-22 · 신규 0 · 재풀이 0</title><rect x="378.71" y="1093" width="184.71" height="185" fill="#1a191e"/><text class="date" x="397.71" y="1131">12/22</text><text class="value" x="543.43" y="1251" text-anchor="end">0</text></g>
+<g data-date="2026-12-23" data-count="0"><title>2026-12-23 · 신규 0 · 재풀이 0</title><rect x="563.43" y="1093" width="184.71" height="185" fill="#1a191e"/><text class="date" x="582.43" y="1131">12/23</text><text class="value" x="728.14" y="1251" text-anchor="end">0</text></g>
+<g data-date="2026-12-24" data-count="0"><title>2026-12-24 · 신규 0 · 재풀이 0</title><rect x="748.14" y="1093" width="184.71" height="185" fill="#1a191e"/><text class="date" x="767.14" y="1131">12/24</text><text class="value" x="912.86" y="1251" text-anchor="end">0</text></g>
+<g data-date="2026-12-25" data-count="0"><title>2026-12-25 · 신규 0 · 재풀이 0</title><rect x="932.86" y="1093" width="184.71" height="185" fill="#1a191e"/><text class="date" x="951.86" y="1131">12/25</text><text class="value" x="1097.57" y="1251" text-anchor="end">0</text></g>
+<g data-date="2026-12-26" data-count="0"><title>2026-12-26 · 신규 0 · 재풀이 0</title><rect x="1117.57" y="1093" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1136.57" y="1131">12/26</text><text class="value" x="1282.29" y="1251" text-anchor="end">0</text></g>
+<g data-date="2026-12-27" data-count="0"><title>2026-12-27 · 신규 0 · 재풀이 0</title><rect x="1302.29" y="1093" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1321.29" y="1131">12/27</text><text class="value" x="1467.00" y="1251" text-anchor="end">0</text></g>
+<text class="week" x="121.5" y="1383" text-anchor="middle">W05</text>
+<g data-date="2026-12-28" data-count="0"><title>2026-12-28 · 신규 0 · 재풀이 0</title><rect x="194.00" y="1278" width="184.71" height="185" fill="#1a191e"/><text class="date" x="213.00" y="1316">12/28</text><text class="value" x="358.71" y="1436" text-anchor="end">0</text></g>
+<g data-date="2026-12-29" data-count="0"><title>2026-12-29 · 신규 0 · 재풀이 0</title><rect x="378.71" y="1278" width="184.71" height="185" fill="#1a191e"/><text class="date" x="397.71" y="1316">12/29</text><text class="value" x="543.43" y="1436" text-anchor="end">0</text></g>
+<g data-date="2026-12-30" data-count="0"><title>2026-12-30 · 신규 0 · 재풀이 0</title><rect x="563.43" y="1278" width="184.71" height="185" fill="#1a191e"/><text class="date" x="582.43" y="1316">12/30</text><text class="value" x="728.14" y="1436" text-anchor="end">0</text></g>
+<g data-date="2026-12-31" data-count="0"><title>2026-12-31 · 신규 0 · 재풀이 0</title><rect x="748.14" y="1278" width="184.71" height="185" fill="#1a191e"/><text class="date" x="767.14" y="1316">12/31</text><text class="value" x="912.86" y="1436" text-anchor="end">0</text></g>
+<g data-date="2027-01-01" data-count="0"><title>2027-01-01 · 신규 0 · 재풀이 0</title><rect x="932.86" y="1278" width="184.71" height="185" fill="#1a191e"/><text class="date" x="951.86" y="1316">01/01</text><text class="value" x="1097.57" y="1436" text-anchor="end">0</text></g>
+<g data-date="2027-01-02" data-count="0"><title>2027-01-02 · 신규 0 · 재풀이 0</title><rect x="1117.57" y="1278" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1136.57" y="1316">01/02</text><text class="value" x="1282.29" y="1436" text-anchor="end">0</text></g>
+<g data-date="2027-01-03" data-count="0"><title>2027-01-03 · 신규 0 · 재풀이 0</title><rect x="1302.29" y="1278" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1321.29" y="1316">01/03</text><text class="value" x="1467.00" y="1436" text-anchor="end">0</text></g>
+<text class="week" x="121.5" y="1568" text-anchor="middle">W06</text>
+<g data-date="2027-01-04" data-count="0"><title>2027-01-04 · 신규 0 · 재풀이 0</title><rect x="194.00" y="1463" width="184.71" height="185" fill="#1a191e"/><text class="date" x="213.00" y="1501">01/04</text><text class="value" x="358.71" y="1621" text-anchor="end">0</text></g>
+<g data-date="2027-01-05" data-count="0"><title>2027-01-05 · 신규 0 · 재풀이 0</title><rect x="378.71" y="1463" width="184.71" height="185" fill="#1a191e"/><text class="date" x="397.71" y="1501">01/05</text><text class="value" x="543.43" y="1621" text-anchor="end">0</text></g>
+<g data-date="2027-01-06" data-count="0"><title>2027-01-06 · 신규 0 · 재풀이 0</title><rect x="563.43" y="1463" width="184.71" height="185" fill="#1a191e"/><text class="date" x="582.43" y="1501">01/06</text><text class="value" x="728.14" y="1621" text-anchor="end">0</text></g>
+<g data-date="2027-01-07" data-count="0"><title>2027-01-07 · 신규 0 · 재풀이 0</title><rect x="748.14" y="1463" width="184.71" height="185" fill="#1a191e"/><text class="date" x="767.14" y="1501">01/07</text><text class="value" x="912.86" y="1621" text-anchor="end">0</text></g>
+<g data-date="2027-01-08" data-count="0"><title>2027-01-08 · 신규 0 · 재풀이 0</title><rect x="932.86" y="1463" width="184.71" height="185" fill="#1a191e"/><text class="date" x="951.86" y="1501">01/08</text><text class="value" x="1097.57" y="1621" text-anchor="end">0</text></g>
+<g data-date="2027-01-09" data-count="0"><title>2027-01-09 · 신규 0 · 재풀이 0</title><rect x="1117.57" y="1463" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1136.57" y="1501">01/09</text><text class="value" x="1282.29" y="1621" text-anchor="end">0</text></g>
+<g data-date="2027-01-10" data-count="0"><title>2027-01-10 · 신규 0 · 재풀이 0</title><rect x="1302.29" y="1463" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1321.29" y="1501">01/10</text><text class="value" x="1467.00" y="1621" text-anchor="end">0</text></g>
+<text class="week" x="121.5" y="1753" text-anchor="middle">W07</text>
+<g data-date="2027-01-11" data-count="0"><title>2027-01-11 · 신규 0 · 재풀이 0</title><rect x="194.00" y="1648" width="184.71" height="185" fill="#1a191e"/><text class="date" x="213.00" y="1686">01/11</text><text class="value" x="358.71" y="1806" text-anchor="end">0</text></g>
+<g data-date="2027-01-12" data-count="0"><title>2027-01-12 · 신규 0 · 재풀이 0</title><rect x="378.71" y="1648" width="184.71" height="185" fill="#1a191e"/><text class="date" x="397.71" y="1686">01/12</text><text class="value" x="543.43" y="1806" text-anchor="end">0</text></g>
+<g data-date="2027-01-13" data-count="0"><title>2027-01-13 · 신규 0 · 재풀이 0</title><rect x="563.43" y="1648" width="184.71" height="185" fill="#1a191e"/><text class="date" x="582.43" y="1686">01/13</text><text class="value" x="728.14" y="1806" text-anchor="end">0</text></g>
+<g data-date="2027-01-14" data-count="0"><title>2027-01-14 · 신규 0 · 재풀이 0</title><rect x="748.14" y="1648" width="184.71" height="185" fill="#1a191e"/><text class="date" x="767.14" y="1686">01/14</text><text class="value" x="912.86" y="1806" text-anchor="end">0</text></g>
+<g data-date="2027-01-15" data-count="0"><title>2027-01-15 · 신규 0 · 재풀이 0</title><rect x="932.86" y="1648" width="184.71" height="185" fill="#1a191e"/><text class="date" x="951.86" y="1686">01/15</text><text class="value" x="1097.57" y="1806" text-anchor="end">0</text></g>
+<g data-date="2027-01-16" data-count="0"><title>2027-01-16 · 신규 0 · 재풀이 0</title><rect x="1117.57" y="1648" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1136.57" y="1686">01/16</text><text class="value" x="1282.29" y="1806" text-anchor="end">0</text></g>
+<g data-date="2027-01-17" data-count="0"><title>2027-01-17 · 신규 0 · 재풀이 0</title><rect x="1302.29" y="1648" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1321.29" y="1686">01/17</text><text class="value" x="1467.00" y="1806" text-anchor="end">0</text></g>
+<text class="week" x="121.5" y="1938" text-anchor="middle">W08</text>
+<g data-date="2027-01-18" data-count="0"><title>2027-01-18 · 신규 0 · 재풀이 0</title><rect x="194.00" y="1833" width="184.71" height="185" fill="#1a191e"/><text class="date" x="213.00" y="1871">01/18</text><text class="value" x="358.71" y="1991" text-anchor="end">0</text></g>
+<g data-date="2027-01-19" data-count="0"><title>2027-01-19 · 신규 0 · 재풀이 0</title><rect x="378.71" y="1833" width="184.71" height="185" fill="#1a191e"/><text class="date" x="397.71" y="1871">01/19</text><text class="value" x="543.43" y="1991" text-anchor="end">0</text></g>
+<g data-date="2027-01-20" data-count="0"><title>2027-01-20 · 신규 0 · 재풀이 0</title><rect x="563.43" y="1833" width="184.71" height="185" fill="#1a191e"/><text class="date" x="582.43" y="1871">01/20</text><text class="value" x="728.14" y="1991" text-anchor="end">0</text></g>
+<g data-date="2027-01-21" data-count="0"><title>2027-01-21 · 신규 0 · 재풀이 0</title><rect x="748.14" y="1833" width="184.71" height="185" fill="#1a191e"/><text class="date" x="767.14" y="1871">01/21</text><text class="value" x="912.86" y="1991" text-anchor="end">0</text></g>
+<g data-date="2027-01-22" data-count="0"><title>2027-01-22 · 신규 0 · 재풀이 0</title><rect x="932.86" y="1833" width="184.71" height="185" fill="#1a191e"/><text class="date" x="951.86" y="1871">01/22</text><text class="value" x="1097.57" y="1991" text-anchor="end">0</text></g>
+<g data-date="2027-01-23" data-count="0"><title>2027-01-23 · 신규 0 · 재풀이 0</title><rect x="1117.57" y="1833" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1136.57" y="1871">01/23</text><text class="value" x="1282.29" y="1991" text-anchor="end">0</text></g>
+<g data-date="2027-01-24" data-count="0"><title>2027-01-24 · 신규 0 · 재풀이 0</title><rect x="1302.29" y="1833" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1321.29" y="1871">01/24</text><text class="value" x="1467.00" y="1991" text-anchor="end">0</text></g>
+<text class="week" x="121.5" y="2123" text-anchor="middle">W09</text>
+<g data-date="2027-01-25" data-count="0"><title>2027-01-25 · 신규 0 · 재풀이 0</title><rect x="194.00" y="2018" width="184.71" height="185" fill="#1a191e"/><text class="date" x="213.00" y="2056">01/25</text><text class="value" x="358.71" y="2176" text-anchor="end">0</text></g>
+<g data-date="2027-01-26" data-count="0"><title>2027-01-26 · 신규 0 · 재풀이 0</title><rect x="378.71" y="2018" width="184.71" height="185" fill="#1a191e"/><text class="date" x="397.71" y="2056">01/26</text><text class="value" x="543.43" y="2176" text-anchor="end">0</text></g>
+<g data-date="2027-01-27" data-count="0"><title>2027-01-27 · 신규 0 · 재풀이 0</title><rect x="563.43" y="2018" width="184.71" height="185" fill="#1a191e"/><text class="date" x="582.43" y="2056">01/27</text><text class="value" x="728.14" y="2176" text-anchor="end">0</text></g>
+<g data-date="2027-01-28" data-count="0"><title>2027-01-28 · 신규 0 · 재풀이 0</title><rect x="748.14" y="2018" width="184.71" height="185" fill="#1a191e"/><text class="date" x="767.14" y="2056">01/28</text><text class="value" x="912.86" y="2176" text-anchor="end">0</text></g>
+<g data-date="2027-01-29" data-count="0"><title>2027-01-29 · 신규 0 · 재풀이 0</title><rect x="932.86" y="2018" width="184.71" height="185" fill="#1a191e"/><text class="date" x="951.86" y="2056">01/29</text><text class="value" x="1097.57" y="2176" text-anchor="end">0</text></g>
+<g data-date="2027-01-30" data-count="0"><title>2027-01-30 · 신규 0 · 재풀이 0</title><rect x="1117.57" y="2018" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1136.57" y="2056">01/30</text><text class="value" x="1282.29" y="2176" text-anchor="end">0</text></g>
+<g data-date="2027-01-31" data-count="0"><title>2027-01-31 · 신규 0 · 재풀이 0</title><rect x="1302.29" y="2018" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1321.29" y="2056">01/31</text><text class="value" x="1467.00" y="2176" text-anchor="end">0</text></g>
+<text class="week" x="121.5" y="2308" text-anchor="middle">W10</text>
+<g data-date="2027-02-01" data-count="0"><title>2027-02-01 · 신규 0 · 재풀이 0</title><rect x="194.00" y="2203" width="184.71" height="185" fill="#1a191e"/><text class="date" x="213.00" y="2241">02/01</text><text class="value" x="358.71" y="2361" text-anchor="end">0</text></g>
+<g data-date="2027-02-02" data-count="0"><title>2027-02-02 · 신규 0 · 재풀이 0</title><rect x="378.71" y="2203" width="184.71" height="185" fill="#1a191e"/><text class="date" x="397.71" y="2241">02/02</text><text class="value" x="543.43" y="2361" text-anchor="end">0</text></g>
+<g data-date="2027-02-03" data-count="0"><title>2027-02-03 · 신규 0 · 재풀이 0</title><rect x="563.43" y="2203" width="184.71" height="185" fill="#1a191e"/><text class="date" x="582.43" y="2241">02/03</text><text class="value" x="728.14" y="2361" text-anchor="end">0</text></g>
+<g data-date="2027-02-04" data-count="0"><title>2027-02-04 · 신규 0 · 재풀이 0</title><rect x="748.14" y="2203" width="184.71" height="185" fill="#1a191e"/><text class="date" x="767.14" y="2241">02/04</text><text class="value" x="912.86" y="2361" text-anchor="end">0</text></g>
+<g data-date="2027-02-05" data-count="0"><title>2027-02-05 · 신규 0 · 재풀이 0</title><rect x="932.86" y="2203" width="184.71" height="185" fill="#1a191e"/><text class="date" x="951.86" y="2241">02/05</text><text class="value" x="1097.57" y="2361" text-anchor="end">0</text></g>
+<g data-date="2027-02-06" data-count="0"><title>2027-02-06 · 신규 0 · 재풀이 0</title><rect x="1117.57" y="2203" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1136.57" y="2241">02/06</text><text class="value" x="1282.29" y="2361" text-anchor="end">0</text></g>
+<g data-date="2027-02-07" data-count="0"><title>2027-02-07 · 신규 0 · 재풀이 0</title><rect x="1302.29" y="2203" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1321.29" y="2241">02/07</text><text class="value" x="1467.00" y="2361" text-anchor="end">0</text></g>
+<text class="week" x="121.5" y="2493" text-anchor="middle">W11</text>
+<g data-date="2027-02-08" data-count="0"><title>2027-02-08 · 신규 0 · 재풀이 0</title><rect x="194.00" y="2388" width="184.71" height="185" fill="#1a191e"/><text class="date" x="213.00" y="2426">02/08</text><text class="value" x="358.71" y="2546" text-anchor="end">0</text></g>
+<g data-date="2027-02-09" data-count="0"><title>2027-02-09 · 신규 0 · 재풀이 0</title><rect x="378.71" y="2388" width="184.71" height="185" fill="#1a191e"/><text class="date" x="397.71" y="2426">02/09</text><text class="value" x="543.43" y="2546" text-anchor="end">0</text></g>
+<g data-date="2027-02-10" data-count="0"><title>2027-02-10 · 신규 0 · 재풀이 0</title><rect x="563.43" y="2388" width="184.71" height="185" fill="#1a191e"/><text class="date" x="582.43" y="2426">02/10</text><text class="value" x="728.14" y="2546" text-anchor="end">0</text></g>
+<g data-date="2027-02-11" data-count="0"><title>2027-02-11 · 신규 0 · 재풀이 0</title><rect x="748.14" y="2388" width="184.71" height="185" fill="#1a191e"/><text class="date" x="767.14" y="2426">02/11</text><text class="value" x="912.86" y="2546" text-anchor="end">0</text></g>
+<g data-date="2027-02-12" data-count="0"><title>2027-02-12 · 신규 0 · 재풀이 0</title><rect x="932.86" y="2388" width="184.71" height="185" fill="#1a191e"/><text class="date" x="951.86" y="2426">02/12</text><text class="value" x="1097.57" y="2546" text-anchor="end">0</text></g>
+<g data-date="2027-02-13" data-count="0"><title>2027-02-13 · 신규 0 · 재풀이 0</title><rect x="1117.57" y="2388" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1136.57" y="2426">02/13</text><text class="value" x="1282.29" y="2546" text-anchor="end">0</text></g>
+<g data-date="2027-02-14" data-count="0"><title>2027-02-14 · 신규 0 · 재풀이 0</title><rect x="1302.29" y="2388" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1321.29" y="2426">02/14</text><text class="value" x="1467.00" y="2546" text-anchor="end">0</text></g>
+<text class="week" x="121.5" y="2678" text-anchor="middle">W12</text>
+<g data-date="2027-02-15" data-count="0"><title>2027-02-15 · 신규 0 · 재풀이 0</title><rect x="194.00" y="2573" width="184.71" height="185" fill="#1a191e"/><text class="date" x="213.00" y="2611">02/15</text><text class="value" x="358.71" y="2731" text-anchor="end">0</text></g>
+<g data-date="2027-02-16" data-count="0"><title>2027-02-16 · 신규 0 · 재풀이 0</title><rect x="378.71" y="2573" width="184.71" height="185" fill="#1a191e"/><text class="date" x="397.71" y="2611">02/16</text><text class="value" x="543.43" y="2731" text-anchor="end">0</text></g>
+<g data-date="2027-02-17" data-count="0"><title>2027-02-17 · 신규 0 · 재풀이 0</title><rect x="563.43" y="2573" width="184.71" height="185" fill="#1a191e"/><text class="date" x="582.43" y="2611">02/17</text><text class="value" x="728.14" y="2731" text-anchor="end">0</text></g>
+<g data-date="2027-02-18" data-count="0"><title>2027-02-18 · 신규 0 · 재풀이 0</title><rect x="748.14" y="2573" width="184.71" height="185" fill="#1a191e"/><text class="date" x="767.14" y="2611">02/18</text><text class="value" x="912.86" y="2731" text-anchor="end">0</text></g>
+<g data-date="2027-02-19" data-count="0"><title>2027-02-19 · 신규 0 · 재풀이 0</title><rect x="932.86" y="2573" width="184.71" height="185" fill="#1a191e"/><text class="date" x="951.86" y="2611">02/19</text><text class="value" x="1097.57" y="2731" text-anchor="end">0</text></g>
+<g data-date="2027-02-20" data-count="0"><title>2027-02-20 · 신규 0 · 재풀이 0</title><rect x="1117.57" y="2573" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1136.57" y="2611">02/20</text><text class="value" x="1282.29" y="2731" text-anchor="end">0</text></g>
+<g data-date="2027-02-21" data-count="0"><title>2027-02-21 · 신규 0 · 재풀이 0</title><rect x="1302.29" y="2573" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1321.29" y="2611">02/21</text><text class="value" x="1467.00" y="2731" text-anchor="end">0</text></g>
+<text class="week" x="121.5" y="2863" text-anchor="middle">W13</text>
+<g data-date="2027-02-22" data-count="0"><title>2027-02-22 · 신규 0 · 재풀이 0</title><rect x="194.00" y="2758" width="184.71" height="185" fill="#1a191e"/><text class="date" x="213.00" y="2796">02/22</text><text class="value" x="358.71" y="2916" text-anchor="end">0</text></g>
+<g data-date="2027-02-23" data-count="0"><title>2027-02-23 · 신규 0 · 재풀이 0</title><rect x="378.71" y="2758" width="184.71" height="185" fill="#1a191e"/><text class="date" x="397.71" y="2796">02/23</text><text class="value" x="543.43" y="2916" text-anchor="end">0</text></g>
+<g data-date="2027-02-24" data-count="0"><title>2027-02-24 · 신규 0 · 재풀이 0</title><rect x="563.43" y="2758" width="184.71" height="185" fill="#1a191e"/><text class="date" x="582.43" y="2796">02/24</text><text class="value" x="728.14" y="2916" text-anchor="end">0</text></g>
+<g data-date="2027-02-25" data-count="0"><title>2027-02-25 · 신규 0 · 재풀이 0</title><rect x="748.14" y="2758" width="184.71" height="185" fill="#1a191e"/><text class="date" x="767.14" y="2796">02/25</text><text class="value" x="912.86" y="2916" text-anchor="end">0</text></g>
+<g data-date="2027-02-26" data-count="0"><title>2027-02-26 · 신규 0 · 재풀이 0</title><rect x="932.86" y="2758" width="184.71" height="185" fill="#1a191e"/><text class="date" x="951.86" y="2796">02/26</text><text class="value" x="1097.57" y="2916" text-anchor="end">0</text></g>
+<g data-date="2027-02-27" data-count="0"><title>2027-02-27 · 신규 0 · 재풀이 0</title><rect x="1117.57" y="2758" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1136.57" y="2796">02/27</text><text class="value" x="1282.29" y="2916" text-anchor="end">0</text></g>
+<g data-date="2027-02-28" data-count="0"><title>2027-02-28 · 신규 0 · 재풀이 0</title><rect x="1302.29" y="2758" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1321.29" y="2796">02/28</text><text class="value" x="1467.00" y="2916" text-anchor="end">0</text></g>
+<text class="week" x="121.5" y="3048" text-anchor="middle">W14</text>
+<g data-date="2027-03-01" data-count="0"><title>2027-03-01 · 신규 0 · 재풀이 0</title><rect x="194.00" y="2943" width="184.71" height="185" fill="#1a191e"/><text class="date" x="213.00" y="2981">03/01</text><text class="value" x="358.71" y="3101" text-anchor="end">0</text></g>
+<g data-date="2027-03-02" data-count="0"><title>2027-03-02 · 신규 0 · 재풀이 0</title><rect x="378.71" y="2943" width="184.71" height="185" fill="#1a191e"/><text class="date" x="397.71" y="2981">03/02</text><text class="value" x="543.43" y="3101" text-anchor="end">0</text></g>
+<g data-date="2027-03-03" data-count="0"><title>2027-03-03 · 신규 0 · 재풀이 0</title><rect x="563.43" y="2943" width="184.71" height="185" fill="#1a191e"/><text class="date" x="582.43" y="2981">03/03</text><text class="value" x="728.14" y="3101" text-anchor="end">0</text></g>
+<g data-date="2027-03-04" data-count="0"><title>2027-03-04 · 신규 0 · 재풀이 0</title><rect x="748.14" y="2943" width="184.71" height="185" fill="#1a191e"/><text class="date" x="767.14" y="2981">03/04</text><text class="value" x="912.86" y="3101" text-anchor="end">0</text></g>
+<g data-date="2027-03-05" data-count="0"><title>2027-03-05 · 신규 0 · 재풀이 0</title><rect x="932.86" y="2943" width="184.71" height="185" fill="#1a191e"/><text class="date" x="951.86" y="2981">03/05</text><text class="value" x="1097.57" y="3101" text-anchor="end">0</text></g>
+<g data-date="2027-03-06" data-count="0"><title>2027-03-06 · 신규 0 · 재풀이 0</title><rect x="1117.57" y="2943" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1136.57" y="2981">03/06</text><text class="value" x="1282.29" y="3101" text-anchor="end">0</text></g>
+<g data-date="2027-03-07" data-count="0"><title>2027-03-07 · 신규 0 · 재풀이 0</title><rect x="1302.29" y="2943" width="184.71" height="185" fill="#1a191e" clip-path="url(#tableClip)"/><text class="date" x="1321.29" y="2981">03/07</text><text class="value" x="1467.00" y="3101" text-anchor="end">0</text></g>
+<g fill="none" stroke="#77707c" stroke-opacity=".64" stroke-width="1">
+<path d="M194.00 470V3128"/>
+<path d="M378.71 470V3128"/>
+<path d="M563.43 470V3128"/>
+<path d="M748.14 470V3128"/>
+<path d="M932.86 470V3128"/>
+<path d="M1117.57 470V3128"/>
+<path d="M1302.29 470V3128"/>
+<path d="M49 538H1487"/>
+<path d="M49 723H1487"/>
+<path d="M49 908H1487"/>
+<path d="M49 1093H1487"/>
+<path d="M49 1278H1487"/>
+<path d="M49 1463H1487"/>
+<path d="M49 1648H1487"/>
+<path d="M49 1833H1487"/>
+<path d="M49 2018H1487"/>
+<path d="M49 2203H1487"/>
+<path d="M49 2388H1487"/>
+<path d="M49 2573H1487"/>
+<path d="M49 2758H1487"/>
+<path d="M49 2943H1487"/>
+</g>
+<rect x="49" y="470" width="1438" height="2658" rx="18" fill="none" stroke="#726977" stroke-width="1.2"/>
+<rect x="66" y="3175" width="43" height="37" rx="7" fill="#222127" stroke="#796170" stroke-width=".9"/><text x="125" y="3202" font-size="24">0</text>
+<rect x="184" y="3175" width="43" height="37" rx="7" fill="#4b2034" stroke="#796170" stroke-width=".9"/><text x="243" y="3202" font-size="24">1–2</text>
+<rect x="323" y="3175" width="43" height="37" rx="7" fill="#5d142c" stroke="#796170" stroke-width=".9"/><text x="382" y="3202" font-size="24">3–4</text>
+<rect x="460" y="3175" width="43" height="37" rx="7" fill="#921940" stroke="#796170" stroke-width=".9"/><text x="519" y="3202" font-size="24">5+</text>
+<path class="rule" d="M590 3175v37"/><text class="note" x="620" y="3201">PROBLEM SOLVING FACTORY</text>
 </svg>
