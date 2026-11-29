@@ -1,120 +1,120 @@
-# Week 11 · 프로그래머스 복합 구현
+# Week 12 · 태그 비공개 혼합 연습
 
-**2027.02.08 — 2027.02.14** · 중간 · 신규 목표 **24문제**
+**2027.02.15 — 2027.02.21** · 중간 · 신규 목표 **24문제**
 
 ![월요일부터 일요일까지 주간 풀이 기록](assets/activity.svg)
 
-요구사항을 입력 파싱, 상태 변경, 결과 집계로 나누고 경계 시각과 정렬 우선순위를 검증한다.
+문제만 열어 입력 크기와 예상 복잡도를 메모한 뒤 접근법을 고른다. 제출 후 선택 이유를 기록한다.
 
 [Day 1](#day-1) · [Day 2](#day-2) · [Day 3](#day-3) · [Day 4](#day-4) · [Day 5](#day-5) · [Day 6](#day-6) · [Day 7](#day-7)　|　[예비 문제 50개](reserve.md)
 
 <a id="day-1"></a>
 
-## Day 1 · 시각과 문자열 파싱
+## Day 1 · 혼합 세트 A
 
-**02/08 월　·　⬜ 미완료　·　목표 0/4**
+**02/15 월　·　⬜ 미완료　·　목표 0/4**
 
 필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 프로그래머스 | [주차 요금 계산](https://school.programmers.co.kr/learn/courses/30/lessons/92341) | — |
-| ⬜ | 필수 | 프로그래머스 | [방금그곡](https://school.programmers.co.kr/learn/courses/30/lessons/17683) | — |
-| ⬜ | 후보 | 프로그래머스 | [다트 게임](https://school.programmers.co.kr/learn/courses/30/lessons/17682) | — |
-| ⬜ | 후보 | 프로그래머스 | [추석 트래픽](https://school.programmers.co.kr/learn/courses/30/lessons/17676) | — |
-| ⬜ | 후보 | 프로그래머스 | [개인정보 수집 유효기간](https://school.programmers.co.kr/learn/courses/30/lessons/150370) | — |
+| ⬜ | 필수 | 백준 | [N번째 큰 수](https://www.acmicpc.net/problem/2075) | — |
+| ⬜ | 필수 | 프로그래머스 | [N개의 최소공배수](https://school.programmers.co.kr/learn/courses/30/lessons/12953) | — |
+| ⬜ | 후보 | 프로그래머스 | [이상한 문자 만들기](https://school.programmers.co.kr/learn/courses/30/lessons/12930) | — |
+| ⬜ | 후보 | LeetCode | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | — |
+| ⬜ | 후보 | 프로그래머스 | [프로세스](https://school.programmers.co.kr/learn/courses/30/lessons/42587) | — |
 
 <a id="day-2"></a>
 
-## Day 2 · 정렬과 그룹화
+## Day 2 · 혼합 세트 B
 
-**02/09 화　·　⬜ 미완료　·　목표 0/4**
+**02/16 화　·　⬜ 미완료　·　목표 0/4**
 
 필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 프로그래머스 | [파일명 정렬](https://school.programmers.co.kr/learn/courses/30/lessons/17686) | — |
-| ⬜ | 필수 | 프로그래머스 | [메뉴 리뉴얼](https://school.programmers.co.kr/learn/courses/30/lessons/72411) | — |
-| ⬜ | 후보 | 프로그래머스 | [실패율](https://school.programmers.co.kr/learn/courses/30/lessons/42889) | — |
-| ⬜ | 후보 | 프로그래머스 | [불량 사용자](https://school.programmers.co.kr/learn/courses/30/lessons/64064) | — |
-| ⬜ | 후보 | 프로그래머스 | [뉴스 클러스터링](https://school.programmers.co.kr/learn/courses/30/lessons/17677) | — |
+| ⬜ | 필수 | LeetCode | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | — |
+| ⬜ | 필수 | 프로그래머스 | [영어 끝말잇기](https://school.programmers.co.kr/learn/courses/30/lessons/12981) | — |
+| ⬜ | 후보 | 백준 | [카드](https://www.acmicpc.net/problem/11652) | — |
+| ⬜ | 후보 | 백준 | [성적 통계](https://www.acmicpc.net/problem/5800) | — |
+| ⬜ | 후보 | 백준 | [시리얼 번호](https://www.acmicpc.net/problem/1431) | — |
 
 <a id="day-3"></a>
 
-## Day 3 · 이벤트 기록
+## Day 3 · 혼합 세트 C
 
-**02/10 수　·　⬜ 미완료　·　목표 0/4**
+**02/17 수　·　⬜ 미완료　·　목표 0/4**
 
 필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 프로그래머스 | [신고 결과 받기](https://school.programmers.co.kr/learn/courses/30/lessons/92334) | — |
-| ⬜ | 필수 | 프로그래머스 | [오픈채팅방](https://school.programmers.co.kr/learn/courses/30/lessons/42888) | — |
-| ⬜ | 후보 | 프로그래머스 | [성격 유형 검사하기](https://school.programmers.co.kr/learn/courses/30/lessons/118666) | — |
-| ⬜ | 후보 | 프로그래머스 | [키패드 누르기](https://school.programmers.co.kr/learn/courses/30/lessons/67256) | — |
-| ⬜ | 후보 | 프로그래머스 | [가장 많이 받은 선물](https://school.programmers.co.kr/learn/courses/30/lessons/258712) | — |
+| ⬜ | 필수 | 백준 | [숨바꼭질](https://www.acmicpc.net/problem/1697) | — |
+| ⬜ | 필수 | 프로그래머스 | [큰 수 만들기](https://school.programmers.co.kr/learn/courses/30/lessons/42883) | — |
+| ⬜ | 후보 | 백준 | [링크와 스타트](https://www.acmicpc.net/problem/15661) | — |
+| ⬜ | 후보 | 백준 | [감시](https://www.acmicpc.net/problem/15683) | — |
+| ⬜ | 후보 | LeetCode | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | — |
 
 <a id="day-4"></a>
 
-## Day 4 · 검색과 집계
+## Day 4 · 혼합 세트 D
 
-**02/11 목　·　⬜ 미완료　·　목표 0/4**
+**02/18 목　·　⬜ 미완료　·　목표 0/4**
 
 필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 프로그래머스 | [순위 검색](https://school.programmers.co.kr/learn/courses/30/lessons/72412) | — |
-| ⬜ | 필수 | 프로그래머스 | [광고 삽입](https://school.programmers.co.kr/learn/courses/30/lessons/72414) | — |
-| ⬜ | 후보 | 프로그래머스 | [가사 검색](https://school.programmers.co.kr/learn/courses/30/lessons/60060) | — |
-| ⬜ | 후보 | 프로그래머스 | [보석 쇼핑](https://school.programmers.co.kr/learn/courses/30/lessons/67258) | — |
-| ⬜ | 후보 | 프로그래머스 | [두 큐 합 같게 만들기](https://school.programmers.co.kr/learn/courses/30/lessons/118667) | — |
+| ⬜ | 필수 | LeetCode | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | — |
+| ⬜ | 필수 | 백준 | [연구소](https://www.acmicpc.net/problem/14502) | — |
+| ⬜ | 후보 | LeetCode | [Shortest Path Visiting All Nodes](https://leetcode.com/problems/shortest-path-visiting-all-nodes/) | — |
+| ⬜ | 후보 | LeetCode | [Minimum Moves To Move A Box To Their Target Location](https://leetcode.com/problems/minimum-moves-to-move-a-box-to-their-target-location/) | — |
+| ⬜ | 후보 | LeetCode | [Sliding Puzzle](https://leetcode.com/problems/sliding-puzzle/) | — |
 
 <a id="day-5"></a>
 
-## Day 5 · 격자 규칙
+## Day 5 · 혼합 세트 E
 
-**02/12 금　·　⬜ 미완료　·　목표 0/4**
+**02/19 금　·　⬜ 미완료　·　목표 0/4**
 
 필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 프로그래머스 | [거리두기 확인하기](https://school.programmers.co.kr/learn/courses/30/lessons/81302) | — |
-| ⬜ | 필수 | 프로그래머스 | [기둥과 보 설치](https://school.programmers.co.kr/learn/courses/30/lessons/60061) | — |
-| ⬜ | 후보 | 프로그래머스 | [사라지는 발판](https://school.programmers.co.kr/learn/courses/30/lessons/92345) | — |
-| ⬜ | 후보 | 프로그래머스 | [붕대 감기](https://school.programmers.co.kr/learn/courses/30/lessons/250137) | — |
-| ⬜ | 후보 | 프로그래머스 | [충돌위험 찾기](https://school.programmers.co.kr/learn/courses/30/lessons/340211) | — |
+| ⬜ | 필수 | LeetCode | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | — |
+| ⬜ | 필수 | 프로그래머스 | [기능개발](https://school.programmers.co.kr/learn/courses/30/lessons/42586) | — |
+| ⬜ | 후보 | LeetCode | [Best Time To Buy And Sell Stock Ii](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/) | — |
+| ⬜ | 후보 | LeetCode | [Best Time To Buy And Sell Stock With Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | — |
+| ⬜ | 후보 | LeetCode | [Best Time To Buy And Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | — |
 
 <a id="day-6"></a>
 
-## Day 6 · 복합 조건 구현
+## Day 6 · 혼합 세트 F
 
-**02/13 토　·　⬜ 미완료　·　목표 0/4**
+**02/20 토　·　⬜ 미완료　·　목표 0/4**
 
 필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 프로그래머스 | [외벽 점검](https://school.programmers.co.kr/learn/courses/30/lessons/60062) | — |
-| ⬜ | 필수 | 프로그래머스 | [파괴되지 않은 건물](https://school.programmers.co.kr/learn/courses/30/lessons/92344) | — |
-| ⬜ | 후보 | 프로그래머스 | [자물쇠와 열쇠](https://school.programmers.co.kr/learn/courses/30/lessons/60059) | — |
-| ⬜ | 후보 | 프로그래머스 | [블록 이동하기](https://school.programmers.co.kr/learn/courses/30/lessons/60063) | — |
-| ⬜ | 후보 | 프로그래머스 | [표 병합](https://school.programmers.co.kr/learn/courses/30/lessons/150366) | — |
+| ⬜ | 필수 | 백준 | [영역 구하기](https://www.acmicpc.net/problem/2583) | — |
+| ⬜ | 필수 | 프로그래머스 | [전화번호 목록](https://school.programmers.co.kr/learn/courses/30/lessons/42577) | — |
+| ⬜ | 후보 | 백준 | [사탕 가게](https://www.acmicpc.net/problem/4781) | — |
+| ⬜ | 후보 | 백준 | [양팔저울](https://www.acmicpc.net/problem/2629) | — |
+| ⬜ | 후보 | 백준 | [앱](https://www.acmicpc.net/problem/7579) | — |
 
 <a id="day-7"></a>
 
 ## Day 7 · 주간 복습
 
-**02/14 일　·　⬜ 미완료　·　재풀이 0/6**
+**02/21 일　·　⬜ 미완료　·　재풀이 0/6**
 
 이번 주 핵심 4개와 어려웠던 2개를 기존 코드 없이 다시 풉니다.
 
-- [ ] 핵심 · 프로그래머스 · [주차 요금 계산](https://school.programmers.co.kr/learn/courses/30/lessons/92341)
-- [ ] 핵심 · 프로그래머스 · [신고 결과 받기](https://school.programmers.co.kr/learn/courses/30/lessons/92334)
-- [ ] 핵심 · 프로그래머스 · [거리두기 확인하기](https://school.programmers.co.kr/learn/courses/30/lessons/81302)
-- [ ] 핵심 · 프로그래머스 · [파괴되지 않은 건물](https://school.programmers.co.kr/learn/courses/30/lessons/92344)
+- [ ] 핵심 · 백준 · [N번째 큰 수](https://www.acmicpc.net/problem/2075)
+- [ ] 핵심 · 백준 · [숨바꼭질](https://www.acmicpc.net/problem/1697)
+- [ ] 핵심 · LeetCode · [Merge Intervals](https://leetcode.com/problems/merge-intervals/)
+- [ ] 핵심 · 프로그래머스 · [전화번호 목록](https://school.programmers.co.kr/learn/courses/30/lessons/42577)
 - [ ] 힌트를 보거나 실패했던 문제 한 개 재풀이
 - [ ] 앞의 다섯 개와 겹치지 않는 어려웠던 문제 한 개 재풀이
