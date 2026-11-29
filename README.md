@@ -1,120 +1,120 @@
-# Week 5 · 구현 · 시뮬레이션
+# Week 6 · DP 기초
 
-**2026.12.28 — 2027.01.03** · 중간 · 신규 목표 **24문제**
+**2027.01.04 — 2027.01.10** · 중간 · 신규 목표 **24문제**
 
 ![월요일부터 일요일까지 주간 풀이 기록](assets/activity.svg)
 
-좌표와 방향을 일관되게 표현하고 한 턴의 읽기·쓰기를 나눠 동시에 일어나는 갱신을 처리한다.
+상태의 뜻을 문장으로 쓰고, 초기값과 점화식의 의존 순서를 작은 입력에서 확인한다.
 
 [Day 1](#day-1) · [Day 2](#day-2) · [Day 3](#day-3) · [Day 4](#day-4) · [Day 5](#day-5) · [Day 6](#day-6) · [Day 7](#day-7)　|　[예비 문제 50개](reserve.md)
 
 <a id="day-1"></a>
 
-## Day 1 · 순서대로 상태 갱신
+## Day 1 · 작은 상태와 초기값
 
-**12/28 월　·　⬜ 미완료　·　목표 0/4**
+**01/04 월　·　⬜ 미완료　·　목표 0/4**
 
 필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [스위치 켜고 끄기](https://www.acmicpc.net/problem/1244) | — |
-| ⬜ | 필수 | 프로그래머스 | [동영상 재생기](https://school.programmers.co.kr/learn/courses/30/lessons/340213) | — |
-| ⬜ | 후보 | LeetCode | [Robot Return To Origin](https://leetcode.com/problems/robot-return-to-origin/) | — |
-| ⬜ | 후보 | LeetCode | [Crawler Log Folder](https://leetcode.com/problems/crawler-log-folder/) | — |
-| ⬜ | 후보 | LeetCode | [Baseball Game](https://leetcode.com/problems/baseball-game/) | — |
+| ⬜ | 필수 | 백준 | [1로 만들기](https://www.acmicpc.net/problem/1463) | — |
+| ⬜ | 필수 | LeetCode | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | — |
+| ⬜ | 후보 | LeetCode | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | — |
+| ⬜ | 후보 | LeetCode | [N Th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/) | — |
+| ⬜ | 후보 | 백준 | [파도반 수열](https://www.acmicpc.net/problem/9461) | — |
 
 <a id="day-2"></a>
 
-## Day 2 · 격자 순회
+## Day 2 · 경우의 수
 
-**12/29 화　·　⬜ 미완료　·　목표 0/4**
+**01/05 화　·　⬜ 미완료　·　목표 0/4**
 
 필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | LeetCode | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | — |
-| ⬜ | 필수 | LeetCode | [Rotate Image](https://leetcode.com/problems/rotate-image/) | — |
-| ⬜ | 후보 | LeetCode | [Spiral Matrix Ii](https://leetcode.com/problems/spiral-matrix-ii/) | — |
-| ⬜ | 후보 | LeetCode | [Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse/) | — |
-| ⬜ | 후보 | 백준 | [배열 돌리기 1](https://www.acmicpc.net/problem/16926) | — |
+| ⬜ | 필수 | 백준 | [1, 2, 3 더하기](https://www.acmicpc.net/problem/9095) | — |
+| ⬜ | 필수 | 백준 | [2×n 타일링](https://www.acmicpc.net/problem/11726) | — |
+| ⬜ | 후보 | 백준 | [2×n 타일링 2](https://www.acmicpc.net/problem/11727) | — |
+| ⬜ | 후보 | 백준 | [이친수](https://www.acmicpc.net/problem/2193) | — |
+| ⬜ | 후보 | 백준 | [01타일](https://www.acmicpc.net/problem/1904) | — |
 
 <a id="day-3"></a>
 
-## Day 3 · 이동과 회전
+## Day 3 · 연속 선택 제한
 
-**12/30 수　·　⬜ 미완료　·　목표 0/4**
+**01/06 수　·　⬜ 미완료　·　목표 0/4**
 
 필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [로봇 청소기](https://www.acmicpc.net/problem/14503) | — |
-| ⬜ | 필수 | 백준 | [주사위 굴리기](https://www.acmicpc.net/problem/14499) | — |
-| ⬜ | 후보 | LeetCode | [Walking Robot Simulation](https://leetcode.com/problems/walking-robot-simulation/) | — |
-| ⬜ | 후보 | 백준 | [톱니바퀴](https://www.acmicpc.net/problem/14891) | — |
-| ⬜ | 후보 | LeetCode | [Robot Bounded In Circle](https://leetcode.com/problems/robot-bounded-in-circle/) | — |
+| ⬜ | 필수 | 백준 | [계단 오르기](https://www.acmicpc.net/problem/2579) | — |
+| ⬜ | 필수 | 백준 | [포도주 시식](https://www.acmicpc.net/problem/2156) | — |
+| ⬜ | 후보 | LeetCode | [House Robber Ii](https://leetcode.com/problems/house-robber-ii/) | — |
+| ⬜ | 후보 | LeetCode | [Delete And Earn](https://leetcode.com/problems/delete-and-earn/) | — |
+| ⬜ | 후보 | 백준 | [1, 2, 3 더하기 5](https://www.acmicpc.net/problem/15990) | — |
 
 <a id="day-4"></a>
 
-## Day 4 · 동시 갱신
+## Day 4 · 직전 선택 추적
 
-**12/31 목　·　⬜ 미완료　·　목표 0/4**
+**01/07 목　·　⬜ 미완료　·　목표 0/4**
 
 필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | LeetCode | [Game Of Life](https://leetcode.com/problems/game-of-life/) | — |
-| ⬜ | 필수 | 백준 | [미세먼지 안녕!](https://www.acmicpc.net/problem/17144) | — |
-| ⬜ | 후보 | 프로그래머스 | [프렌즈4블록](https://school.programmers.co.kr/learn/courses/30/lessons/17679) | — |
-| ⬜ | 후보 | 백준 | [마법사 상어와 파이어볼](https://www.acmicpc.net/problem/20056) | — |
-| ⬜ | 후보 | LeetCode | [Prison Cells After N Days](https://leetcode.com/problems/prison-cells-after-n-days/) | — |
+| ⬜ | 필수 | 백준 | [RGB거리](https://www.acmicpc.net/problem/1149) | — |
+| ⬜ | 필수 | LeetCode | [House Robber](https://leetcode.com/problems/house-robber/) | — |
+| ⬜ | 후보 | 프로그래머스 | [땅따먹기](https://school.programmers.co.kr/learn/courses/30/lessons/12913) | — |
+| ⬜ | 후보 | LeetCode | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | — |
+| ⬜ | 후보 | 백준 | [오르막 수](https://www.acmicpc.net/problem/11057) | — |
 
 <a id="day-5"></a>
 
-## Day 5 · 자료구조로 시뮬레이션
+## Day 5 · 값의 누적
 
-**01/01 금　·　⬜ 미완료　·　목표 0/4**
+**01/08 금　·　⬜ 미완료　·　목표 0/4**
 
 필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [뱀](https://www.acmicpc.net/problem/3190) | — |
-| ⬜ | 필수 | 백준 | [트럭](https://www.acmicpc.net/problem/13335) | — |
-| ⬜ | 후보 | LeetCode | [Find The Winner Of The Circular Game](https://leetcode.com/problems/find-the-winner-of-the-circular-game/) | — |
-| ⬜ | 후보 | LeetCode | [Time Needed To Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | — |
-| ⬜ | 후보 | LeetCode | [Reveal Cards In Increasing Order](https://leetcode.com/problems/reveal-cards-in-increasing-order/) | — |
+| ⬜ | 필수 | 백준 | [정수 삼각형](https://www.acmicpc.net/problem/1932) | — |
+| ⬜ | 필수 | 백준 | [연속합](https://www.acmicpc.net/problem/1912) | — |
+| ⬜ | 후보 | LeetCode | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | — |
+| ⬜ | 후보 | LeetCode | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | — |
+| ⬜ | 후보 | LeetCode | [Triangle](https://leetcode.com/problems/triangle/) | — |
 
 <a id="day-6"></a>
 
-## Day 6 · 여러 단계 구현
+## Day 6 · 계산 순서
 
-**01/02 토　·　⬜ 미완료　·　목표 0/4**
+**01/09 토　·　⬜ 미완료　·　목표 0/4**
 
 필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [컨베이어 벨트 위의 로봇](https://www.acmicpc.net/problem/20055) | — |
-| ⬜ | 필수 | 백준 | [상어 초등학교](https://www.acmicpc.net/problem/21608) | — |
-| ⬜ | 후보 | 백준 | [이차원 배열과 연산](https://www.acmicpc.net/problem/17140) | — |
-| ⬜ | 후보 | 백준 | [원판 돌리기](https://www.acmicpc.net/problem/17822) | — |
-| ⬜ | 후보 | 백준 | [주사위 굴리기 2](https://www.acmicpc.net/problem/23288) | — |
+| ⬜ | 필수 | 백준 | [퇴사](https://www.acmicpc.net/problem/14501) | — |
+| ⬜ | 필수 | 백준 | [스티커](https://www.acmicpc.net/problem/9465) | — |
+| ⬜ | 후보 | 백준 | [퇴사 2](https://www.acmicpc.net/problem/15486) | — |
+| ⬜ | 후보 | 백준 | [카드 구매하기](https://www.acmicpc.net/problem/11052) | — |
+| ⬜ | 후보 | 백준 | [카드 구매하기 2](https://www.acmicpc.net/problem/16194) | — |
 
 <a id="day-7"></a>
 
 ## Day 7 · 주간 복습
 
-**01/03 일　·　⬜ 미완료　·　재풀이 0/6**
+**01/10 일　·　⬜ 미완료　·　재풀이 0/6**
 
 이번 주 핵심 4개와 어려웠던 2개를 기존 코드 없이 다시 풉니다.
 
-- [ ] 핵심 · 백준 · [스위치 켜고 끄기](https://www.acmicpc.net/problem/1244)
-- [ ] 핵심 · 백준 · [로봇 청소기](https://www.acmicpc.net/problem/14503)
-- [ ] 핵심 · 백준 · [뱀](https://www.acmicpc.net/problem/3190)
-- [ ] 핵심 · 백준 · [상어 초등학교](https://www.acmicpc.net/problem/21608)
+- [ ] 핵심 · 백준 · [1로 만들기](https://www.acmicpc.net/problem/1463)
+- [ ] 핵심 · 백준 · [계단 오르기](https://www.acmicpc.net/problem/2579)
+- [ ] 핵심 · 백준 · [정수 삼각형](https://www.acmicpc.net/problem/1932)
+- [ ] 핵심 · 백준 · [스티커](https://www.acmicpc.net/problem/9465)
 - [ ] 힌트를 보거나 실패했던 문제 한 개 재풀이
 - [ ] 앞의 다섯 개와 겹치지 않는 어려웠던 문제 한 개 재풀이
