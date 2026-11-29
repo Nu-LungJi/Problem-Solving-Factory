@@ -1,112 +1,120 @@
-# Week 1 · STL · 배열 · 문자열 · 정렬
+# Week 2 · 완전탐색 · 백트래킹
 
-**2026.11.30 ~ 2026.12.06** · 쉬움 · **주간 30문제**
+**2026.12.07 — 2026.12.13** · 중간 · 신규 목표 **24문제**
 
 ![월요일부터 일요일까지 주간 풀이 기록](assets/activity.svg)
 
-문제에서 자주 쓰는 연산을 찾고, 그 연산에 맞는 컨테이너와 비교 함수를 고른다.
+현재 선택과 복구할 상태를 구분하고 순열·조합에서 중복이 생기는 조건을 설명한다.
 
 [Day 1](#day-1) · [Day 2](#day-2) · [Day 3](#day-3) · [Day 4](#day-4) · [Day 5](#day-5) · [Day 6](#day-6) · [Day 7](#day-7)　|　[예비 문제 50개](reserve.md)
+
 <a id="day-1"></a>
-## Day 1 · 배열 순회와 위치 찾기
 
-**11/30 월　·　⬜ 미완료　·　목표 0/5**
+## Day 1 · 완전탐색
 
-필수 **0/2** · 후보 **0/4** 해결 · 후보 목표 **0/3** 반영
+**12/07 월　·　⬜ 미완료　·　목표 0/4**
 
-| 상태  | 구분  | 플랫폼      | 문제                                                                                | 풀이 기록 |
-| :-: | :-: | -------- | --------------------------------------------------------------------------------- | ----- |
-|  ⬜  | 필수  | 백준       | [최소, 최대](https://www.acmicpc.net/problem/10818)                                   | —     |
-|  ⬜  | 필수  | 백준       | [최댓값](https://www.acmicpc.net/problem/2562)                                       | —     |
-|  ⬜  | 후보  | 백준       | [개수 세기](https://www.acmicpc.net/problem/10807)                                    | —     |
-|  ⬜  | 후보  | 백준       | [X보다 작은 수](https://www.acmicpc.net/problem/10871)                                 | —     |
-|  ⬜  | 후보  | 백준       | [과제 안 내신 분..?](https://www.acmicpc.net/problem/5597)                              | —     |
-|  ⬜  | 후보  | LeetCode | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | —     |
+필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+
+| 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
+|:---:|:---:|---|---|---|
+| ⬜ | 필수 | 백준 | [블랙잭](https://www.acmicpc.net/problem/2798) | — |
+| ⬜ | 필수 | 백준 | [분해합](https://www.acmicpc.net/problem/2231) | — |
+| ⬜ | 후보 | 프로그래머스 | [모의고사](https://school.programmers.co.kr/learn/courses/30/lessons/42840) | — |
+| ⬜ | 후보 | 프로그래머스 | [소수 찾기](https://school.programmers.co.kr/learn/courses/30/lessons/42839) | — |
+| ⬜ | 후보 | LeetCode | [Combinations](https://leetcode.com/problems/combinations/) | — |
+
 <a id="day-2"></a>
-## Day 2 · 인덱스와 구간 뒤집기
 
-**12/01 화　·　⬜ 미완료　·　목표 0/5**
+## Day 2 · 순열 생성
 
-필수 **0/2** · 후보 **0/4** 해결 · 후보 목표 **0/3** 반영
+**12/08 화　·　⬜ 미완료　·　목표 0/4**
 
-| 상태  | 구분  | 플랫폼      | 문제                                                                              | 풀이 기록 |
-| :-: | :-: | -------- | ------------------------------------------------------------------------------- | ----- |
-|  ⬜  | 필수  | 백준       | [공 바꾸기](https://www.acmicpc.net/problem/10813)                                  | —     |
-|  ⬜  | 필수  | 백준       | [바구니 뒤집기](https://www.acmicpc.net/problem/10811)                                | —     |
-|  ⬜  | 후보  | 백준       | [공 넣기](https://www.acmicpc.net/problem/10810)                                   | —     |
-|  ⬜  | 후보  | 백준       | [평균](https://www.acmicpc.net/problem/1546)                                      | —     |
-|  ⬜  | 후보  | LeetCode | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | —     |
-|  ⬜  | 후보  | 프로그래머스   | [배열 뒤집기](https://school.programmers.co.kr/learn/courses/30/lessons/120821)      | —     |
+필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+
+| 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
+|:---:|:---:|---|---|---|
+| ⬜ | 필수 | 백준 | [N과 M (1)](https://www.acmicpc.net/problem/15649) | — |
+| ⬜ | 필수 | LeetCode | [Permutations](https://leetcode.com/problems/permutations/) | — |
+| ⬜ | 후보 | 백준 | [모든 순열](https://www.acmicpc.net/problem/10974) | — |
+| ⬜ | 후보 | 백준 | [N과 M (5)](https://www.acmicpc.net/problem/15654) | — |
+| ⬜ | 후보 | 백준 | [차이를 최대로](https://www.acmicpc.net/problem/10819) | — |
+
 <a id="day-3"></a>
-## Day 3 · 문자열 순회와 입력 분리
 
-**12/02 수　·　⬜ 미완료　·　목표 0/5**
+## Day 3 · 조합과 부분집합
 
-필수 **0/2** · 후보 **0/4** 해결 · 후보 목표 **0/3** 반영
+**12/09 수　·　⬜ 미완료　·　목표 0/4**
+
+필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [단어의 개수](https://www.acmicpc.net/problem/1152) | — |
-| ⬜ | 필수 | 백준 | [문자열 반복](https://www.acmicpc.net/problem/2675) | — |
-| ⬜ | 후보 | 백준 | [문자열](https://www.acmicpc.net/problem/9086) | — |
-| ⬜ | 후보 | 백준 | [상수](https://www.acmicpc.net/problem/2908) | — |
-| ⬜ | 후보 | 백준 | [숫자의 합](https://www.acmicpc.net/problem/11720) | — |
-| ⬜ | 후보 | LeetCode | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | — |
+| ⬜ | 필수 | 백준 | [N과 M (2)](https://www.acmicpc.net/problem/15650) | — |
+| ⬜ | 필수 | LeetCode | [Subsets](https://leetcode.com/problems/subsets/) | — |
+| ⬜ | 후보 | 백준 | [로또](https://www.acmicpc.net/problem/6603) | — |
+| ⬜ | 후보 | 백준 | [부분수열의 합](https://www.acmicpc.net/problem/1182) | — |
+| ⬜ | 후보 | LeetCode | [Combination Sum Iii](https://leetcode.com/problems/combination-sum-iii/) | — |
+
 <a id="day-4"></a>
-## Day 4 · 빈도 배열과 중복 제거
 
-**12/03 목　·　⬜ 미완료　·　목표 0/5**
+## Day 4 · 중복 선택과 중복 제거
 
-필수 **0/2** · 후보 **0/4** 해결 · 후보 목표 **0/3** 반영
+**12/10 목　·　⬜ 미완료　·　목표 0/4**
+
+필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [단어 공부](https://www.acmicpc.net/problem/1157) | — |
-| ⬜ | 필수 | 백준 | [나머지](https://www.acmicpc.net/problem/3052) | — |
-| ⬜ | 후보 | 백준 | [알파벳 찾기](https://www.acmicpc.net/problem/10809) | — |
-| ⬜ | 후보 | 백준 | [애너그램 만들기](https://www.acmicpc.net/problem/1919) | — |
-| ⬜ | 후보 | LeetCode | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | — |
-| ⬜ | 후보 | 프로그래머스 | [폰켓몬](https://school.programmers.co.kr/learn/courses/30/lessons/1845) | — |
+| ⬜ | 필수 | 백준 | [N과 M (4)](https://www.acmicpc.net/problem/15652) | — |
+| ⬜ | 필수 | 백준 | [N과 M (9)](https://www.acmicpc.net/problem/15663) | — |
+| ⬜ | 후보 | 백준 | [N과 M (3)](https://www.acmicpc.net/problem/15651) | — |
+| ⬜ | 후보 | LeetCode | [Permutations Ii](https://leetcode.com/problems/permutations-ii/) | — |
+| ⬜ | 후보 | LeetCode | [Subsets Ii](https://leetcode.com/problems/subsets-ii/) | — |
+
 <a id="day-5"></a>
-## Day 5 · 정렬 후 값 선택하기
 
-**12/04 금　·　⬜ 미완료　·　목표 0/5**
+## Day 5 · 선택과 상태 복구
 
-필수 **0/2** · 후보 **0/4** 해결 · 후보 목표 **0/3** 반영
+**12/11 금　·　⬜ 미완료　·　목표 0/4**
+
+필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [수 정렬하기 2](https://www.acmicpc.net/problem/2751) | — |
-| ⬜ | 필수 | 프로그래머스 | [K번째수](https://school.programmers.co.kr/learn/courses/30/lessons/42748) | — |
-| ⬜ | 후보 | 백준 | [수 정렬하기](https://www.acmicpc.net/problem/2750) | — |
-| ⬜ | 후보 | 백준 | [소트인사이드](https://www.acmicpc.net/problem/1427) | — |
-| ⬜ | 후보 | 백준 | [커트라인](https://www.acmicpc.net/problem/25305) | — |
-| ⬜ | 후보 | LeetCode | [Height Checker](https://leetcode.com/problems/height-checker/) | — |
+| ⬜ | 필수 | 백준 | [연산자 끼워넣기](https://www.acmicpc.net/problem/14888) | — |
+| ⬜ | 필수 | 프로그래머스 | [피로도](https://school.programmers.co.kr/learn/courses/30/lessons/87946) | — |
+| ⬜ | 후보 | 백준 | [암호 만들기](https://www.acmicpc.net/problem/1759) | — |
+| ⬜ | 후보 | LeetCode | [Letter Combinations Of A Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | — |
+| ⬜ | 후보 | 백준 | [도영이가 만든 맛있는 음식](https://www.acmicpc.net/problem/2961) | — |
+
 <a id="day-6"></a>
-## Day 6 · 복합 정렬과 동점 처리
 
-**12/05 토　·　⬜ 미완료　·　목표 0/5**
+## Day 6 · 가지치기
 
-필수 **0/2** · 후보 **0/4** 해결 · 후보 목표 **0/3** 반영
+**12/12 토　·　⬜ 미완료　·　목표 0/4**
+
+필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [좌표 정렬하기](https://www.acmicpc.net/problem/11650) | — |
-| ⬜ | 필수 | 백준 | [나이순 정렬](https://www.acmicpc.net/problem/10814) | — |
-| ⬜ | 후보 | 백준 | [좌표 정렬하기 2](https://www.acmicpc.net/problem/11651) | — |
-| ⬜ | 후보 | 백준 | [단어 정렬](https://www.acmicpc.net/problem/1181) | — |
-| ⬜ | 후보 | 백준 | [국영수](https://www.acmicpc.net/problem/10825) | — |
-| ⬜ | 후보 | 프로그래머스 | [문자열 내 마음대로 정렬하기](https://school.programmers.co.kr/learn/courses/30/lessons/12915) | — |
+| ⬜ | 필수 | 백준 | [N-Queen](https://www.acmicpc.net/problem/9663) | — |
+| ⬜ | 필수 | LeetCode | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | — |
+| ⬜ | 후보 | 백준 | [스타트와 링크](https://www.acmicpc.net/problem/14889) | — |
+| ⬜ | 후보 | 백준 | [부등호](https://www.acmicpc.net/problem/2529) | — |
+| ⬜ | 후보 | LeetCode | [Combination Sum](https://leetcode.com/problems/combination-sum/) | — |
+
 <a id="day-7"></a>
+
 ## Day 7 · 주간 복습
 
-**12/06 일　·　⬜ 미완료　·　재풀이 0/6**
+**12/13 일　·　⬜ 미완료　·　재풀이 0/6**
 
 이번 주 핵심 4개와 어려웠던 2개를 기존 코드 없이 다시 풉니다.
 
-- [ ] 핵심 · 백준 · [바구니 뒤집기](https://www.acmicpc.net/problem/10811)
-- [ ] 핵심 · 백준 · [단어의 개수](https://www.acmicpc.net/problem/1152)
-- [ ] 핵심 · 백준 · [단어 공부](https://www.acmicpc.net/problem/1157)
-- [ ] 핵심 · 백준 · [나이순 정렬](https://www.acmicpc.net/problem/10814)
+- [ ] 핵심 · 백준 · [블랙잭](https://www.acmicpc.net/problem/2798)
+- [ ] 핵심 · 백준 · [N과 M (2)](https://www.acmicpc.net/problem/15650)
+- [ ] 핵심 · 백준 · [연산자 끼워넣기](https://www.acmicpc.net/problem/14888)
+- [ ] 핵심 · LeetCode · [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/)
 - [ ] 힌트를 보거나 실패했던 문제 한 개 재풀이
 - [ ] 앞의 다섯 개와 겹치지 않는 어려웠던 문제 한 개 재풀이
