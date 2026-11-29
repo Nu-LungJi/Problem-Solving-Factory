@@ -1,35 +1,112 @@
-# Problem-Solving-Factory
+# Week 1 · STL · 배열 · 문자열 · 정렬
 
-C++ 코딩테스트 14주 / 98일
+**2026.11.30 ~ 2026.12.06** · 쉬움 · **주간 30문제**
 
-<!-- PSF_PROGRESS_START -->
-## Progress overall period
+![월요일부터 일요일까지 주간 풀이 기록](assets/activity.svg)
 
-🔥 **전체 목표 진도: 0/306 (00.00%) · 완료 Day 1/98 · Week 0/14**
-​
-​💡 **예비 문제 진도: 0/700 (00.00%)**
+문제에서 자주 쓰는 연산을 찾고, 그 연산에 맞는 컨테이너와 비교 함수를 고른다.
 
-🗓️​ **기본 문제 총 306문제 · 필수 문제 총 196문제 · 예비 문제 700문제**
+[Day 1](#day-1) · [Day 2](#day-2) · [Day 3](#day-3) · [Day 4](#day-4) · [Day 5](#day-5) · [Day 6](#day-6) · [Day 7](#day-7)　|　[예비 문제 50개](reserve.md)
+<a id="day-1"></a>
+## Day 1 · 배열 순회와 위치 찾기
 
-🚀​ **목표 풀이 기간 : 2026.11.30 — 2027.03.07**
+**11/30 월　·　⬜ 미완료　·　목표 0/5**
 
-<!-- PSF_PROGRESS_END -->
+필수 **0/2** · 후보 **0/4** 해결 · 후보 목표 **0/3** 반영
 
-<img src="Docs/AllRecord.svg" alt="Coding Grass" width="100%">
+| 상태  | 구분  | 플랫폼      | 문제                                                                                | 풀이 기록 |
+| :-: | :-: | -------- | --------------------------------------------------------------------------------- | ----- |
+|  ⬜  | 필수  | 백준       | [최소, 최대](https://www.acmicpc.net/problem/10818)                                   | —     |
+|  ⬜  | 필수  | 백준       | [최댓값](https://www.acmicpc.net/problem/2562)                                       | —     |
+|  ⬜  | 후보  | 백준       | [개수 세기](https://www.acmicpc.net/problem/10807)                                    | —     |
+|  ⬜  | 후보  | 백준       | [X보다 작은 수](https://www.acmicpc.net/problem/10871)                                 | —     |
+|  ⬜  | 후보  | 백준       | [과제 안 내신 분..?](https://www.acmicpc.net/problem/5597)                              | —     |
+|  ⬜  | 후보  | LeetCode | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | —     |
+<a id="day-2"></a>
+## Day 2 · 인덱스와 구간 뒤집기
 
-| 주차  |      기간       | 주제                                                                                                     | 학습 목표            | 신규 문제 |
-| :-: | :-----------: | ------------------------------------------------------------------------------------------------------ | ---------------- | ----: |
-| W01 | 11/30 – 12/06 | [STL · 정렬 · 해시](https://github.com/Nu-LungJi/Problem-Solving-Factory/tree/study/2026-11/week-01)       | 컨테이너와 정렬 기준 선택   |    30 |
-| W02 | 12/07 – 12/13 | [완전탐색 · 백트래킹](https://github.com/Nu-LungJi/Problem-Solving-Factory/tree/study/2026-11/week-02)         | 선택·재귀·상태 복구      |    24 |
-| W03 | 12/14 – 12/20 | [구간 연산 · 이분탐색 · 그리디](https://github.com/Nu-LungJi/Problem-Solving-Factory/tree/study/2026-11/week-03)  | 구간 조건과 단조성 판단    |    24 |
-| W04 | 12/21 – 12/27 | [DFS · BFS · 격자](https://github.com/Nu-LungJi/Problem-Solving-Factory/tree/study/2026-11/week-04)      | 방문 처리와 거리 계산     |    24 |
-| W05 | 12/28 – 01/03 | [구현 · 시뮬레이션](https://github.com/Nu-LungJi/Problem-Solving-Factory/tree/study/2026-11/week-05)          | 한 턴의 상태 갱신       |    24 |
-| W06 | 01/04 – 01/10 | [DP 기초](https://github.com/Nu-LungJi/Problem-Solving-Factory/tree/study/2026-11/week-06)               | 상태·점화식·초기값 정의    |    24 |
-| W07 | 01/11 – 01/17 | [DP 응용](https://github.com/Nu-LungJi/Problem-Solving-Factory/tree/study/2026-11/week-07)               | 배낭·부분수열·경로 복원    |    18 |
-| W08 | 01/18 – 01/24 | [트리 · DSU · 최소 신장 트리](https://github.com/Nu-LungJi/Problem-Solving-Factory/tree/study/2026-11/week-08) | 집합 병합과 최소 비용 연결  |    18 |
-| W09 | 01/25 – 01/31 | [가중치 최단경로](https://github.com/Nu-LungJi/Problem-Solving-Factory/tree/study/2026-11/week-09)            | 가중치에 맞는 최단경로 선택  |    18 |
-| W10 | 02/01 – 02/07 | [위상정렬 · 그래프 응용](https://github.com/Nu-LungJi/Problem-Solving-Factory/tree/study/2026-11/week-10)       | 선행 관계와 완료 시각 계산  |    18 |
-| W11 | 02/08 – 02/14 | [프로그래머스 복합 구현](https://github.com/Nu-LungJi/Problem-Solving-Factory/tree/study/2026-11/week-11)        | 파싱·상태 변경·결과 집계   |    24 |
-| W12 | 02/15 – 02/21 | [태그 비공개 혼합 연습](https://github.com/Nu-LungJi/Problem-Solving-Factory/tree/study/2026-11/week-12)        | 태그 없이 풀이 전략 선택   |    24 |
-| W13 | 02/22 – 02/28 | [시간제한 모의고사](https://github.com/Nu-LungJi/Problem-Solving-Factory/tree/study/2026-11/week-13)           | 시간 배분과 문제 선택     |    18 |
-| W14 | 03/01 – 03/07 | [약점 보완 · 최종 모의](https://github.com/Nu-LungJi/Problem-Solving-Factory/tree/study/2026-11/week-14)       | 취약 유형 재점검과 최종 모의 |    18 |
+**12/01 화　·　⬜ 미완료　·　목표 0/5**
+
+필수 **0/2** · 후보 **0/4** 해결 · 후보 목표 **0/3** 반영
+
+| 상태  | 구분  | 플랫폼      | 문제                                                                              | 풀이 기록 |
+| :-: | :-: | -------- | ------------------------------------------------------------------------------- | ----- |
+|  ⬜  | 필수  | 백준       | [공 바꾸기](https://www.acmicpc.net/problem/10813)                                  | —     |
+|  ⬜  | 필수  | 백준       | [바구니 뒤집기](https://www.acmicpc.net/problem/10811)                                | —     |
+|  ⬜  | 후보  | 백준       | [공 넣기](https://www.acmicpc.net/problem/10810)                                   | —     |
+|  ⬜  | 후보  | 백준       | [평균](https://www.acmicpc.net/problem/1546)                                      | —     |
+|  ⬜  | 후보  | LeetCode | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | —     |
+|  ⬜  | 후보  | 프로그래머스   | [배열 뒤집기](https://school.programmers.co.kr/learn/courses/30/lessons/120821)      | —     |
+<a id="day-3"></a>
+## Day 3 · 문자열 순회와 입력 분리
+
+**12/02 수　·　⬜ 미완료　·　목표 0/5**
+
+필수 **0/2** · 후보 **0/4** 해결 · 후보 목표 **0/3** 반영
+
+| 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
+|:---:|:---:|---|---|---|
+| ⬜ | 필수 | 백준 | [단어의 개수](https://www.acmicpc.net/problem/1152) | — |
+| ⬜ | 필수 | 백준 | [문자열 반복](https://www.acmicpc.net/problem/2675) | — |
+| ⬜ | 후보 | 백준 | [문자열](https://www.acmicpc.net/problem/9086) | — |
+| ⬜ | 후보 | 백준 | [상수](https://www.acmicpc.net/problem/2908) | — |
+| ⬜ | 후보 | 백준 | [숫자의 합](https://www.acmicpc.net/problem/11720) | — |
+| ⬜ | 후보 | LeetCode | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | — |
+<a id="day-4"></a>
+## Day 4 · 빈도 배열과 중복 제거
+
+**12/03 목　·　⬜ 미완료　·　목표 0/5**
+
+필수 **0/2** · 후보 **0/4** 해결 · 후보 목표 **0/3** 반영
+
+| 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
+|:---:|:---:|---|---|---|
+| ⬜ | 필수 | 백준 | [단어 공부](https://www.acmicpc.net/problem/1157) | — |
+| ⬜ | 필수 | 백준 | [나머지](https://www.acmicpc.net/problem/3052) | — |
+| ⬜ | 후보 | 백준 | [알파벳 찾기](https://www.acmicpc.net/problem/10809) | — |
+| ⬜ | 후보 | 백준 | [애너그램 만들기](https://www.acmicpc.net/problem/1919) | — |
+| ⬜ | 후보 | LeetCode | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | — |
+| ⬜ | 후보 | 프로그래머스 | [폰켓몬](https://school.programmers.co.kr/learn/courses/30/lessons/1845) | — |
+<a id="day-5"></a>
+## Day 5 · 정렬 후 값 선택하기
+
+**12/04 금　·　⬜ 미완료　·　목표 0/5**
+
+필수 **0/2** · 후보 **0/4** 해결 · 후보 목표 **0/3** 반영
+
+| 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
+|:---:|:---:|---|---|---|
+| ⬜ | 필수 | 백준 | [수 정렬하기 2](https://www.acmicpc.net/problem/2751) | — |
+| ⬜ | 필수 | 프로그래머스 | [K번째수](https://school.programmers.co.kr/learn/courses/30/lessons/42748) | — |
+| ⬜ | 후보 | 백준 | [수 정렬하기](https://www.acmicpc.net/problem/2750) | — |
+| ⬜ | 후보 | 백준 | [소트인사이드](https://www.acmicpc.net/problem/1427) | — |
+| ⬜ | 후보 | 백준 | [커트라인](https://www.acmicpc.net/problem/25305) | — |
+| ⬜ | 후보 | LeetCode | [Height Checker](https://leetcode.com/problems/height-checker/) | — |
+<a id="day-6"></a>
+## Day 6 · 복합 정렬과 동점 처리
+
+**12/05 토　·　⬜ 미완료　·　목표 0/5**
+
+필수 **0/2** · 후보 **0/4** 해결 · 후보 목표 **0/3** 반영
+
+| 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
+|:---:|:---:|---|---|---|
+| ⬜ | 필수 | 백준 | [좌표 정렬하기](https://www.acmicpc.net/problem/11650) | — |
+| ⬜ | 필수 | 백준 | [나이순 정렬](https://www.acmicpc.net/problem/10814) | — |
+| ⬜ | 후보 | 백준 | [좌표 정렬하기 2](https://www.acmicpc.net/problem/11651) | — |
+| ⬜ | 후보 | 백준 | [단어 정렬](https://www.acmicpc.net/problem/1181) | — |
+| ⬜ | 후보 | 백준 | [국영수](https://www.acmicpc.net/problem/10825) | — |
+| ⬜ | 후보 | 프로그래머스 | [문자열 내 마음대로 정렬하기](https://school.programmers.co.kr/learn/courses/30/lessons/12915) | — |
+<a id="day-7"></a>
+## Day 7 · 주간 복습
+
+**12/06 일　·　⬜ 미완료　·　재풀이 0/6**
+
+이번 주 핵심 4개와 어려웠던 2개를 기존 코드 없이 다시 풉니다.
+
+- [ ] 핵심 · 백준 · [바구니 뒤집기](https://www.acmicpc.net/problem/10811)
+- [ ] 핵심 · 백준 · [단어의 개수](https://www.acmicpc.net/problem/1152)
+- [ ] 핵심 · 백준 · [단어 공부](https://www.acmicpc.net/problem/1157)
+- [ ] 핵심 · 백준 · [나이순 정렬](https://www.acmicpc.net/problem/10814)
+- [ ] 힌트를 보거나 실패했던 문제 한 개 재풀이
+- [ ] 앞의 다섯 개와 겹치지 않는 어려웠던 문제 한 개 재풀이
