@@ -1,120 +1,120 @@
-# Week 3 · 구간 연산 · 이분탐색 · 그리디
+# Week 4 · DFS · BFS · 격자
 
-**2026.12.14 — 2026.12.20** · 중간 · 신규 목표 **24문제**
+**2026.12.21 — 2026.12.27** · 중간 · 신규 목표 **24문제**
 
 ![월요일부터 일요일까지 주간 풀이 기록](assets/activity.svg)
 
-구간의 합, 포인터 이동, 단조 조건을 구별하고 그리디가 성립하는 이유를 반례로 점검한다.
+연결 요소와 최단거리를 구별하고 방문 표시 시점, 여러 시작점, 경로 복원을 구현한다.
 
 [Day 1](#day-1) · [Day 2](#day-2) · [Day 3](#day-3) · [Day 4](#day-4) · [Day 5](#day-5) · [Day 6](#day-6) · [Day 7](#day-7)　|　[예비 문제 50개](reserve.md)
 
 <a id="day-1"></a>
 
-## Day 1 · 누적합
+## Day 1 · 그래프 순회
 
-**12/14 월　·　⬜ 미완료　·　목표 0/4**
+**12/21 월　·　⬜ 미완료　·　목표 0/4**
 
 필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [구간 합 구하기 4](https://www.acmicpc.net/problem/11659) | — |
-| ⬜ | 필수 | 백준 | [구간 합 구하기 5](https://www.acmicpc.net/problem/11660) | — |
-| ⬜ | 후보 | LeetCode | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | — |
-| ⬜ | 후보 | LeetCode | [Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/) | — |
-| ⬜ | 후보 | 백준 | [나머지 합](https://www.acmicpc.net/problem/10986) | — |
+| ⬜ | 필수 | 백준 | [DFS와 BFS](https://www.acmicpc.net/problem/1260) | — |
+| ⬜ | 필수 | 백준 | [바이러스](https://www.acmicpc.net/problem/2606) | — |
+| ⬜ | 후보 | LeetCode | [Find If Path Exists In Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | — |
+| ⬜ | 후보 | LeetCode | [Keys And Rooms](https://leetcode.com/problems/keys-and-rooms/) | — |
+| ⬜ | 후보 | 백준 | [연결 요소의 개수](https://www.acmicpc.net/problem/11724) | — |
 
 <a id="day-2"></a>
 
-## Day 2 · 연속 구간
+## Day 2 · 연결 요소
 
-**12/15 화　·　⬜ 미완료　·　목표 0/4**
+**12/22 화　·　⬜ 미완료　·　목표 0/4**
 
 필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [수들의 합 2](https://www.acmicpc.net/problem/2003) | — |
-| ⬜ | 필수 | 백준 | [부분합](https://www.acmicpc.net/problem/1806) | — |
-| ⬜ | 후보 | LeetCode | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | — |
-| ⬜ | 후보 | 백준 | [수열](https://www.acmicpc.net/problem/2559) | — |
-| ⬜ | 후보 | 백준 | [DNA 비밀번호](https://www.acmicpc.net/problem/12891) | — |
+| ⬜ | 필수 | 백준 | [단지번호붙이기](https://www.acmicpc.net/problem/2667) | — |
+| ⬜ | 필수 | 백준 | [유기농 배추](https://www.acmicpc.net/problem/1012) | — |
+| ⬜ | 후보 | LeetCode | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | — |
+| ⬜ | 후보 | 백준 | [섬의 개수](https://www.acmicpc.net/problem/4963) | — |
+| ⬜ | 후보 | LeetCode | [Max Area Of Island](https://leetcode.com/problems/max-area-of-island/) | — |
 
 <a id="day-3"></a>
 
-## Day 3 · 정렬과 양끝 포인터
+## Day 3 · 무가중 최단거리
 
-**12/16 수　·　⬜ 미완료　·　목표 0/4**
+**12/23 수　·　⬜ 미완료　·　목표 0/4**
 
 필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [두 용액](https://www.acmicpc.net/problem/2470) | — |
-| ⬜ | 필수 | LeetCode | [3sum](https://leetcode.com/problems/3sum/) | — |
-| ⬜ | 후보 | LeetCode | [Two Sum Ii Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | — |
-| ⬜ | 후보 | 백준 | [세 용액](https://www.acmicpc.net/problem/2473) | — |
-| ⬜ | 후보 | LeetCode | [Valid Triangle Number](https://leetcode.com/problems/valid-triangle-number/) | — |
+| ⬜ | 필수 | 백준 | [미로 탐색](https://www.acmicpc.net/problem/2178) | — |
+| ⬜ | 필수 | 프로그래머스 | [게임 맵 최단거리](https://school.programmers.co.kr/learn/courses/30/lessons/1844) | — |
+| ⬜ | 후보 | LeetCode | [Shortest Path in Binary Matrix](https://leetcode.com/problems/shortest-path-in-binary-matrix/) | — |
+| ⬜ | 후보 | LeetCode | [Nearest Exit From Entrance In Maze](https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/) | — |
+| ⬜ | 후보 | 백준 | [나이트의 이동](https://www.acmicpc.net/problem/7562) | — |
 
 <a id="day-4"></a>
 
-## Day 4 · 이분탐색 경계
+## Day 4 · 다중 시작점
 
-**12/17 목　·　⬜ 미완료　·　목표 0/4**
+**12/24 목　·　⬜ 미완료　·　목표 0/4**
 
 필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [수 찾기](https://www.acmicpc.net/problem/1920) | — |
-| ⬜ | 필수 | 백준 | [숫자 카드 2](https://www.acmicpc.net/problem/10816) | — |
-| ⬜ | 후보 | LeetCode | [Binary Search](https://leetcode.com/problems/binary-search/) | — |
-| ⬜ | 후보 | LeetCode | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | — |
-| ⬜ | 후보 | LeetCode | [Find First And Last Position Of Element In Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | — |
+| ⬜ | 필수 | 백준 | [토마토](https://www.acmicpc.net/problem/7576) | — |
+| ⬜ | 필수 | LeetCode | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | — |
+| ⬜ | 후보 | LeetCode | [01 Matrix](https://leetcode.com/problems/01-matrix/) | — |
+| ⬜ | 후보 | LeetCode | [As Far From Land As Possible](https://leetcode.com/problems/as-far-from-land-as-possible/) | — |
+| ⬜ | 후보 | LeetCode | [Map Of Highest Peak](https://leetcode.com/problems/map-of-highest-peak/) | — |
 
 <a id="day-5"></a>
 
-## Day 5 · 매개변수 탐색
+## Day 5 · 경로와 상태 복원
 
-**12/18 금　·　⬜ 미완료　·　목표 0/4**
+**12/25 금　·　⬜ 미완료　·　목표 0/4**
 
 필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [나무 자르기](https://www.acmicpc.net/problem/2805) | — |
-| ⬜ | 필수 | 프로그래머스 | [입국심사](https://school.programmers.co.kr/learn/courses/30/lessons/43238) | — |
-| ⬜ | 후보 | 백준 | [랜선 자르기](https://www.acmicpc.net/problem/1654) | — |
-| ⬜ | 후보 | 백준 | [공유기 설치](https://www.acmicpc.net/problem/2110) | — |
-| ⬜ | 후보 | LeetCode | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | — |
+| ⬜ | 필수 | 백준 | [숨바꼭질 4](https://www.acmicpc.net/problem/13913) | — |
+| ⬜ | 필수 | 백준 | [벽 부수고 이동하기](https://www.acmicpc.net/problem/2206) | — |
+| ⬜ | 후보 | LeetCode | [Shortest Path In A Grid With Obstacles Elimination](https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination/) | — |
+| ⬜ | 후보 | 백준 | [말이 되고픈 원숭이](https://www.acmicpc.net/problem/1600) | — |
+| ⬜ | 후보 | LeetCode | [Open The Lock](https://leetcode.com/problems/open-the-lock/) | — |
 
 <a id="day-6"></a>
 
-## Day 6 · 그리디 선택
+## Day 6 · 그래프 조건 판별
 
-**12/19 토　·　⬜ 미완료　·　목표 0/4**
+**12/26 토　·　⬜ 미완료　·　목표 0/4**
 
 필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [회의실 배정](https://www.acmicpc.net/problem/1931) | — |
-| ⬜ | 필수 | 프로그래머스 | [구명보트](https://school.programmers.co.kr/learn/courses/30/lessons/42885) | — |
-| ⬜ | 후보 | 백준 | [동전 0](https://www.acmicpc.net/problem/11047) | — |
-| ⬜ | 후보 | 백준 | [로프](https://www.acmicpc.net/problem/2217) | — |
-| ⬜ | 후보 | LeetCode | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | — |
+| ⬜ | 필수 | 백준 | [이분 그래프](https://www.acmicpc.net/problem/1707) | — |
+| ⬜ | 필수 | 프로그래머스 | [단어 변환](https://school.programmers.co.kr/learn/courses/30/lessons/43163) | — |
+| ⬜ | 후보 | LeetCode | [Possible Bipartition](https://leetcode.com/problems/possible-bipartition/) | — |
+| ⬜ | 후보 | LeetCode | [Is Graph Bipartite](https://leetcode.com/problems/is-graph-bipartite/) | — |
+| ⬜ | 후보 | LeetCode | [Minimum Genetic Mutation](https://leetcode.com/problems/minimum-genetic-mutation/) | — |
 
 <a id="day-7"></a>
 
 ## Day 7 · 주간 복습
 
-**12/20 일　·　⬜ 미완료　·　재풀이 0/6**
+**12/27 일　·　⬜ 미완료　·　재풀이 0/6**
 
 이번 주 핵심 4개와 어려웠던 2개를 기존 코드 없이 다시 풉니다.
 
-- [ ] 핵심 · 백준 · [구간 합 구하기 4](https://www.acmicpc.net/problem/11659)
-- [ ] 핵심 · 백준 · [두 용액](https://www.acmicpc.net/problem/2470)
-- [ ] 핵심 · 백준 · [나무 자르기](https://www.acmicpc.net/problem/2805)
-- [ ] 핵심 · 프로그래머스 · [구명보트](https://school.programmers.co.kr/learn/courses/30/lessons/42885)
+- [ ] 핵심 · 백준 · [DFS와 BFS](https://www.acmicpc.net/problem/1260)
+- [ ] 핵심 · 백준 · [미로 탐색](https://www.acmicpc.net/problem/2178)
+- [ ] 핵심 · 백준 · [숨바꼭질 4](https://www.acmicpc.net/problem/13913)
+- [ ] 핵심 · 프로그래머스 · [단어 변환](https://school.programmers.co.kr/learn/courses/30/lessons/43163)
 - [ ] 힌트를 보거나 실패했던 문제 한 개 재풀이
 - [ ] 앞의 다섯 개와 겹치지 않는 어려웠던 문제 한 개 재풀이
