@@ -17,6 +17,8 @@ C++ 코딩테스트 14주 / 98일
 
 <img src="Docs/AllRecord.svg" alt="Coding Grass" width="100%">
 
+## Weekly Detailed Curriculum
+
 | 주차  |      기간       | 주제                                                                                                     | 학습 목표            | 신규 문제 |
 | :-: | :-----------: | ------------------------------------------------------------------------------------------------------ | ---------------- | ----: |
 | W01 | 11/30 – 12/06 | [STL · 정렬 · 해시](https://github.com/Nu-LungJi/Problem-Solving-Factory/tree/study/2026-11/week-01)       | 컨테이너와 정렬 기준 선택   |    30 |
