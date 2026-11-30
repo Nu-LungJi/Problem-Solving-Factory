@@ -1,0 +1,80 @@
+[
+  {
+    "title": "최소, 최대",
+    "url": "https://www.acmicpc.net/problem/10818",
+    "platform": "BOJ",
+    "key": "BOJ_10818",
+    "type": "required",
+    "week": 1,
+    "day": 1,
+    "slot": null,
+    "name": "BOJ_10818",
+    "id": "Week01/Day01/BOJ_10818",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "최댓값",
+    "url": "https://www.acmicpc.net/problem/2562",
+    "platform": "BOJ",
+    "key": "BOJ_2562",
+    "type": "required",
+    "week": 1,
+    "day": 1,
+    "slot": null,
+    "name": "BOJ_2562",
+    "id": "Week01/Day01/BOJ_2562",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "개수 세기",
+    "url": "https://www.acmicpc.net/problem/10807",
+    "platform": "BOJ",
+    "key": "BOJ_10807",
+    "type": "optional",
+    "week": 1,
+    "day": 1,
+    "slot": null,
+    "name": "BOJ_10807",
+    "id": "Week01/Day01/BOJ_10807",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "X보다 작은 수",
+    "url": "https://www.acmicpc.net/problem/10871",
+    "platform": "BOJ",
+    "key": "BOJ_10871",
+    "type": "optional",
+    "week": 1,
+    "day": 1,
+    "slot": null,
+    "name": "BOJ_10871",
+    "id": "Week01/Day01/BOJ_10871",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "과제 안 내신 분..?",
+    "url": "https://www.acmicpc.net/problem/5597",
+    "platform": "BOJ",
+    "key": "BOJ_5597",
+    "type": "optional",
+    "week": 1,
+    "day": 1,
+    "slot": null,
+    "name": "BOJ_5597",
+    "id": "Week01/Day01/BOJ_5597",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Richest Customer Wealth",
+    "url": "https://leetcode.com/problems/richest-customer-wealth/",
+    "platform": "LC",
+    "key": "LC_richest_customer_wealth",
+    "type": "optional",
+    "week": 1,
+    "day": 1,
+    "slot": null,
+    "name": "LC_richest_customer_wealth",
+    "id": "Week01/Day01/LC_richest_customer_wealth",
+    "date": "2026-11-30"
+  }
+]
