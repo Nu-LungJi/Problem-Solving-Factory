@@ -6,22 +6,22 @@
 
 문제에서 자주 쓰는 연산을 찾고, 그 연산에 맞는 컨테이너와 비교 함수를 고른다.
 
-[Day 1](#day-1) · [Day 2](#day-2) · [Day 3](#day-3) · [Day 4](#day-4) · [Day 5](#day-5) · [Day 6](#day-6) · [Day 7](#day-7)　|　[예비 문제 50개](reserve.md)
+[Day 1](#day-1) · [Day 2](#day-2) · [Day 3](#day-3) · [Day 4](#day-4) · [Day 5](#day-5) · [Day 6](#day-6) · [Day 7](#day-7)　|　[예비 문제 50개](Extra.md)
 <a id="day-1"></a>
 ## Day 1 · 배열 순회와 위치 찾기
 
-**11/30 월　·　⬜ 미완료　·　목표 0/5**
+**11/30 월　·　✅ 완료　·　목표 5/5**
 
-필수 **0/2** · 후보 **0/4** 해결 · 후보 목표 **0/3** 반영
+필수 **2/2** · 후보 **4/4** 해결 · 후보 목표 **3/3** 반영
 
 | 상태  | 구분  | 플랫폼      | 문제                                                                                | 풀이 기록 |
 | :-: | :-: | -------- | --------------------------------------------------------------------------------- | ----- |
-|  ⬜  | 필수  | 백준       | [최소, 최대](https://www.acmicpc.net/problem/10818)                                   | —     |
-|  ⬜  | 필수  | 백준       | [최댓값](https://www.acmicpc.net/problem/2562)                                       | —     |
-|  ⬜  | 후보  | 백준       | [개수 세기](https://www.acmicpc.net/problem/10807)                                    | —     |
-|  ⬜  | 후보  | 백준       | [X보다 작은 수](https://www.acmicpc.net/problem/10871)                                 | —     |
-|  ⬜  | 후보  | 백준       | [과제 안 내신 분..?](https://www.acmicpc.net/problem/5597)                              | —     |
-|  ⬜  | 후보  | LeetCode | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | —     |
+| ✅ | 필수  | 백준       | [최소, 최대](https://www.acmicpc.net/problem/10818)                                   | [코드](Solutions/Day01/BOJ_10818.cpp) |
+| ✅ | 필수  | 백준       | [최댓값](https://www.acmicpc.net/problem/2562)                                       | [코드](Solutions/Day01/BOJ_2562.cpp) |
+| ✅ | 후보  | 백준       | [개수 세기](https://www.acmicpc.net/problem/10807)                                    | [코드](Solutions/Day01/BOJ_10807.cpp) |
+| ✅ | 후보  | 백준       | [X보다 작은 수](https://www.acmicpc.net/problem/10871)                                 | [코드](Solutions/Day01/BOJ_10871.cpp) |
+| ✅ | 후보  | 백준       | [과제 안 내신 분..?](https://www.acmicpc.net/problem/5597)                              | [코드](Solutions/Day01/BOJ_5597.cpp) |
+| ✅ | 후보  | LeetCode | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | [코드](Solutions/Day01/LC_richest_customer_wealth.cpp) |
 <a id="day-2"></a>
 ## Day 2 · 인덱스와 구간 뒤집기
 
