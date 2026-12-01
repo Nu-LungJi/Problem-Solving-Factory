@@ -154,5 +154,31 @@
     "name": "PG_120821",
     "id": "Week01/Day02/PG_120821",
     "date": "2026-12-01"
+  },
+  {
+    "title": "숫자의 개수",
+    "url": "https://www.acmicpc.net/problem/2577",
+    "platform": "BOJ",
+    "key": "BOJ_2577",
+    "type": "extra",
+    "week": 1,
+    "day": 0,
+    "slot": null,
+    "name": "BOJ_2577",
+    "id": "Week01/Extra/BOJ_2577",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "최댓값",
+    "url": "https://www.acmicpc.net/problem/2566",
+    "platform": "BOJ",
+    "key": "BOJ_2566",
+    "type": "extra",
+    "week": 1,
+    "day": 0,
+    "slot": null,
+    "name": "BOJ_2566",
+    "id": "Week01/Extra/BOJ_2566",
+    "date": "2026-12-01"
   }
 ]
