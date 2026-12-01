@@ -25,18 +25,18 @@
 <a id="day-2"></a>
 ## Day 2 · 인덱스와 구간 뒤집기
 
-**12/01 화　·　⬜ 미완료　·　목표 0/5**
+**12/01 화　·　✅ 완료　·　목표 5/5**
 
-필수 **0/2** · 후보 **0/4** 해결 · 후보 목표 **0/3** 반영
+필수 **2/2** · 후보 **4/4** 해결 · 후보 목표 **3/3** 반영
 
 | 상태  | 구분  | 플랫폼      | 문제                                                                              | 풀이 기록 |
 | :-: | :-: | -------- | ------------------------------------------------------------------------------- | ----- |
-|  ⬜  | 필수  | 백준       | [공 바꾸기](https://www.acmicpc.net/problem/10813)                                  | —     |
-|  ⬜  | 필수  | 백준       | [바구니 뒤집기](https://www.acmicpc.net/problem/10811)                                | —     |
-|  ⬜  | 후보  | 백준       | [공 넣기](https://www.acmicpc.net/problem/10810)                                   | —     |
-|  ⬜  | 후보  | 백준       | [평균](https://www.acmicpc.net/problem/1546)                                      | —     |
-|  ⬜  | 후보  | LeetCode | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | —     |
-|  ⬜  | 후보  | 프로그래머스   | [배열 뒤집기](https://school.programmers.co.kr/learn/courses/30/lessons/120821)      | —     |
+| ✅ | 필수  | 백준       | [공 바꾸기](https://www.acmicpc.net/problem/10813)                                  | [코드](Solutions/Day02/BOJ_10813.cpp) |
+| ✅ | 필수  | 백준       | [바구니 뒤집기](https://www.acmicpc.net/problem/10811)                                | [코드](Solutions/Day02/BOJ_10811.cpp) |
+| ✅ | 후보  | 백준       | [공 넣기](https://www.acmicpc.net/problem/10810)                                   | [코드](Solutions/Day02/BOJ_10810.cpp) |
+| ✅ | 후보  | 백준       | [평균](https://www.acmicpc.net/problem/1546)                                      | [코드](Solutions/Day02/BOJ_1546.cpp) |
+| ✅ | 후보  | LeetCode | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | [코드](Solutions/Day02/LC_concatenation_of_array.cpp) |
+| ✅ | 후보  | 프로그래머스   | [배열 뒤집기](https://school.programmers.co.kr/learn/courses/30/lessons/120821)      | [코드](Solutions/Day02/PG_120821.cpp) |
 <a id="day-3"></a>
 ## Day 3 · 문자열 순회와 입력 분리
 
