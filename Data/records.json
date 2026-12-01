@@ -180,5 +180,31 @@
     "name": "BOJ_2566",
     "id": "Week01/Extra/BOJ_2566",
     "date": "2026-12-01"
+  },
+  {
+    "title": "평균은 넘겠지",
+    "url": "https://www.acmicpc.net/problem/4344",
+    "platform": "BOJ",
+    "key": "BOJ_4344",
+    "type": "extra",
+    "week": 1,
+    "day": 0,
+    "slot": null,
+    "name": "BOJ_4344",
+    "id": "Week01/Extra/BOJ_4344",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "행렬 덧셈",
+    "url": "https://www.acmicpc.net/problem/2738",
+    "platform": "BOJ",
+    "key": "BOJ_2738",
+    "type": "extra",
+    "week": 1,
+    "day": 0,
+    "slot": null,
+    "name": "BOJ_2738",
+    "id": "Week01/Extra/BOJ_2738",
+    "date": "2026-12-02"
   }
 ]
