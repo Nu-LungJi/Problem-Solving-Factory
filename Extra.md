@@ -8,11 +8,11 @@
 
 - [ ] 백준 · [바구니 순서 바꾸기](https://www.acmicpc.net/problem/10812)
 - [ ] 백준 · [OX퀴즈](https://www.acmicpc.net/problem/8958)
-- [ ] 백준 · [평균은 넘겠지](https://www.acmicpc.net/problem/4344)
+- [x] 백준 · [평균은 넘겠지](https://www.acmicpc.net/problem/4344)
 - [x] 백준 · [숫자의 개수](https://www.acmicpc.net/problem/2577)
 - [ ] 백준 · [카드 역배치](https://www.acmicpc.net/problem/10804)
 - [x] 백준 · [최댓값](https://www.acmicpc.net/problem/2566)
-- [ ] 백준 · [행렬 덧셈](https://www.acmicpc.net/problem/2738)
+- [x] 백준 · [행렬 덧셈](https://www.acmicpc.net/problem/2738)
 - [ ] LeetCode · [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/)
 - [ ] LeetCode · [Move Zeroes](https://leetcode.com/problems/move-zeroes/)
 - [ ] 프로그래머스 · [행렬의 덧셈](https://school.programmers.co.kr/learn/courses/30/lessons/12950)
