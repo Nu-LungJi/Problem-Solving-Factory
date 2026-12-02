@@ -40,18 +40,18 @@
 <a id="day-3"></a>
 ## Day 3 · 문자열 순회와 입력 분리
 
-**12/02 수　·　⬜ 미완료　·　목표 0/5**
+**12/02 수　·　✅ 완료　·　목표 5/5**
 
-필수 **0/2** · 후보 **0/4** 해결 · 후보 목표 **0/3** 반영
+필수 **2/2** · 후보 **4/4** 해결 · 후보 목표 **3/3** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [단어의 개수](https://www.acmicpc.net/problem/1152) | — |
-| ⬜ | 필수 | 백준 | [문자열 반복](https://www.acmicpc.net/problem/2675) | — |
-| ⬜ | 후보 | 백준 | [문자열](https://www.acmicpc.net/problem/9086) | — |
-| ⬜ | 후보 | 백준 | [상수](https://www.acmicpc.net/problem/2908) | — |
-| ⬜ | 후보 | 백준 | [숫자의 합](https://www.acmicpc.net/problem/11720) | — |
-| ⬜ | 후보 | LeetCode | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | — |
+| ✅ | 필수 | 백준 | [단어의 개수](https://www.acmicpc.net/problem/1152) | [코드](Solutions/Day03/BOJ_1152.cpp) |
+| ✅ | 필수 | 백준 | [문자열 반복](https://www.acmicpc.net/problem/2675) | [코드](Solutions/Day03/BOJ_2675.cpp) |
+| ✅ | 후보 | 백준 | [문자열](https://www.acmicpc.net/problem/9086) | [코드](Solutions/Day03/BOJ_9086.cpp) |
+| ✅ | 후보 | 백준 | [상수](https://www.acmicpc.net/problem/2908) | [코드](Solutions/Day03/BOJ_2908.cpp) |
+| ✅ | 후보 | 백준 | [숫자의 합](https://www.acmicpc.net/problem/11720) | [코드](Solutions/Day03/BOJ_11720.cpp) |
+| ✅ | 후보 | LeetCode | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | [코드](Solutions/Day03/LC_length_of_last_word.cpp) |
 <a id="day-4"></a>
 ## Day 4 · 빈도 배열과 중복 제거
 
