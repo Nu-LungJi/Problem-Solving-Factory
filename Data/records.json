@@ -206,5 +206,83 @@
     "name": "BOJ_2738",
     "id": "Week01/Extra/BOJ_2738",
     "date": "2026-12-02"
+  },
+  {
+    "title": "단어의 개수",
+    "url": "https://www.acmicpc.net/problem/1152",
+    "platform": "BOJ",
+    "key": "BOJ_1152",
+    "type": "required",
+    "week": 1,
+    "day": 3,
+    "slot": null,
+    "name": "BOJ_1152",
+    "id": "Week01/Day03/BOJ_1152",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "문자열 반복",
+    "url": "https://www.acmicpc.net/problem/2675",
+    "platform": "BOJ",
+    "key": "BOJ_2675",
+    "type": "required",
+    "week": 1,
+    "day": 3,
+    "slot": null,
+    "name": "BOJ_2675",
+    "id": "Week01/Day03/BOJ_2675",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "문자열",
+    "url": "https://www.acmicpc.net/problem/9086",
+    "platform": "BOJ",
+    "key": "BOJ_9086",
+    "type": "optional",
+    "week": 1,
+    "day": 3,
+    "slot": null,
+    "name": "BOJ_9086",
+    "id": "Week01/Day03/BOJ_9086",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "상수",
+    "url": "https://www.acmicpc.net/problem/2908",
+    "platform": "BOJ",
+    "key": "BOJ_2908",
+    "type": "optional",
+    "week": 1,
+    "day": 3,
+    "slot": null,
+    "name": "BOJ_2908",
+    "id": "Week01/Day03/BOJ_2908",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "숫자의 합",
+    "url": "https://www.acmicpc.net/problem/11720",
+    "platform": "BOJ",
+    "key": "BOJ_11720",
+    "type": "optional",
+    "week": 1,
+    "day": 3,
+    "slot": null,
+    "name": "BOJ_11720",
+    "id": "Week01/Day03/BOJ_11720",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Length of Last Word",
+    "url": "https://leetcode.com/problems/length-of-last-word/",
+    "platform": "LC",
+    "key": "LC_length_of_last_word",
+    "type": "optional",
+    "week": 1,
+    "day": 3,
+    "slot": null,
+    "name": "LC_length_of_last_word",
+    "id": "Week01/Day03/LC_length_of_last_word",
+    "date": "2026-12-02"
   }
 ]
