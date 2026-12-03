@@ -55,18 +55,18 @@
 <a id="day-4"></a>
 ## Day 4 · 빈도 배열과 중복 제거
 
-**12/03 목　·　⬜ 미완료　·　목표 0/5**
+**12/03 목　·　✅ 완료　·　목표 5/5**
 
-필수 **0/2** · 후보 **0/4** 해결 · 후보 목표 **0/3** 반영
+필수 **2/2** · 후보 **4/4** 해결 · 후보 목표 **3/3** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [단어 공부](https://www.acmicpc.net/problem/1157) | — |
-| ⬜ | 필수 | 백준 | [나머지](https://www.acmicpc.net/problem/3052) | — |
-| ⬜ | 후보 | 백준 | [알파벳 찾기](https://www.acmicpc.net/problem/10809) | — |
-| ⬜ | 후보 | 백준 | [애너그램 만들기](https://www.acmicpc.net/problem/1919) | — |
-| ⬜ | 후보 | LeetCode | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | — |
-| ⬜ | 후보 | 프로그래머스 | [폰켓몬](https://school.programmers.co.kr/learn/courses/30/lessons/1845) | — |
+| ✅ | 필수 | 백준 | [단어 공부](https://www.acmicpc.net/problem/1157) | [코드](Solutions/Day04/BOJ_1157.cpp) |
+| ✅ | 필수 | 백준 | [나머지](https://www.acmicpc.net/problem/3052) | [코드](Solutions/Day04/BOJ_3052.cpp) |
+| ✅ | 후보 | 백준 | [알파벳 찾기](https://www.acmicpc.net/problem/10809) | [코드](Solutions/Day04/BOJ_10809.cpp) |
+| ✅ | 후보 | 백준 | [애너그램 만들기](https://www.acmicpc.net/problem/1919) | [코드](Solutions/Day04/BOJ_1919.cpp) |
+| ✅ | 후보 | LeetCode | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | [코드](Solutions/Day04/LC_contains_duplicate.cpp) |
+| ✅ | 후보 | 프로그래머스 | [폰켓몬](https://school.programmers.co.kr/learn/courses/30/lessons/1845) | [코드](Solutions/Day04/PG_1845.cpp) |
 <a id="day-5"></a>
 ## Day 5 · 정렬 후 값 선택하기
 
