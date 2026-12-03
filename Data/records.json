@@ -284,5 +284,83 @@
     "name": "LC_length_of_last_word",
     "id": "Week01/Day03/LC_length_of_last_word",
     "date": "2026-12-02"
+  },
+  {
+    "title": "단어 공부",
+    "url": "https://www.acmicpc.net/problem/1157",
+    "platform": "BOJ",
+    "key": "BOJ_1157",
+    "type": "required",
+    "week": 1,
+    "day": 4,
+    "slot": null,
+    "name": "BOJ_1157",
+    "id": "Week01/Day04/BOJ_1157",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "나머지",
+    "url": "https://www.acmicpc.net/problem/3052",
+    "platform": "BOJ",
+    "key": "BOJ_3052",
+    "type": "required",
+    "week": 1,
+    "day": 4,
+    "slot": null,
+    "name": "BOJ_3052",
+    "id": "Week01/Day04/BOJ_3052",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "알파벳 찾기",
+    "url": "https://www.acmicpc.net/problem/10809",
+    "platform": "BOJ",
+    "key": "BOJ_10809",
+    "type": "optional",
+    "week": 1,
+    "day": 4,
+    "slot": null,
+    "name": "BOJ_10809",
+    "id": "Week01/Day04/BOJ_10809",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "애너그램 만들기",
+    "url": "https://www.acmicpc.net/problem/1919",
+    "platform": "BOJ",
+    "key": "BOJ_1919",
+    "type": "optional",
+    "week": 1,
+    "day": 4,
+    "slot": null,
+    "name": "BOJ_1919",
+    "id": "Week01/Day04/BOJ_1919",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Contains Duplicate",
+    "url": "https://leetcode.com/problems/contains-duplicate/",
+    "platform": "LC",
+    "key": "LC_contains_duplicate",
+    "type": "optional",
+    "week": 1,
+    "day": 4,
+    "slot": null,
+    "name": "LC_contains_duplicate",
+    "id": "Week01/Day04/LC_contains_duplicate",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "폰켓몬",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/1845",
+    "platform": "PG",
+    "key": "PG_1845",
+    "type": "optional",
+    "week": 1,
+    "day": 4,
+    "slot": null,
+    "name": "PG_1845",
+    "id": "Week01/Day04/PG_1845",
+    "date": "2026-12-03"
   }
 ]
