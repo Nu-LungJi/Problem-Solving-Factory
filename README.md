@@ -70,18 +70,18 @@
 <a id="day-5"></a>
 ## Day 5 · 정렬 후 값 선택하기
 
-**12/04 금　·　⬜ 미완료　·　목표 0/5**
+**12/04 금　·　✅ 완료　·　목표 5/5**
 
-필수 **0/2** · 후보 **0/4** 해결 · 후보 목표 **0/3** 반영
+필수 **2/2** · 후보 **4/4** 해결 · 후보 목표 **3/3** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [수 정렬하기 2](https://www.acmicpc.net/problem/2751) | — |
-| ⬜ | 필수 | 프로그래머스 | [K번째수](https://school.programmers.co.kr/learn/courses/30/lessons/42748) | — |
-| ⬜ | 후보 | 백준 | [수 정렬하기](https://www.acmicpc.net/problem/2750) | — |
-| ⬜ | 후보 | 백준 | [소트인사이드](https://www.acmicpc.net/problem/1427) | — |
-| ⬜ | 후보 | 백준 | [커트라인](https://www.acmicpc.net/problem/25305) | — |
-| ⬜ | 후보 | LeetCode | [Height Checker](https://leetcode.com/problems/height-checker/) | — |
+| ✅ | 필수 | 백준 | [수 정렬하기 2](https://www.acmicpc.net/problem/2751) | [코드](Solutions/Day05/BOJ_2751.cpp) |
+| ✅ | 필수 | 프로그래머스 | [K번째수](https://school.programmers.co.kr/learn/courses/30/lessons/42748) | [코드](Solutions/Day05/PG_42748.cpp) |
+| ✅ | 후보 | 백준 | [수 정렬하기](https://www.acmicpc.net/problem/2750) | [코드](Solutions/Day05/BOJ_2750.cpp) |
+| ✅ | 후보 | 백준 | [소트인사이드](https://www.acmicpc.net/problem/1427) | [코드](Solutions/Day05/BOJ_1427.cpp) |
+| ✅ | 후보 | 백준 | [커트라인](https://www.acmicpc.net/problem/25305) | [코드](Solutions/Day05/BOJ_25305.cpp) |
+| ✅ | 후보 | LeetCode | [Height Checker](https://leetcode.com/problems/height-checker/) | [코드](Solutions/Day05/LC_height_checker.cpp) |
 <a id="day-6"></a>
 ## Day 6 · 복합 정렬과 동점 처리
 
