@@ -362,5 +362,83 @@
     "name": "PG_1845",
     "id": "Week01/Day04/PG_1845",
     "date": "2026-12-03"
+  },
+  {
+    "title": "수 정렬하기 2",
+    "url": "https://www.acmicpc.net/problem/2751",
+    "platform": "BOJ",
+    "key": "BOJ_2751",
+    "type": "required",
+    "week": 1,
+    "day": 5,
+    "slot": null,
+    "name": "BOJ_2751",
+    "id": "Week01/Day05/BOJ_2751",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "K번째수",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42748",
+    "platform": "PG",
+    "key": "PG_42748",
+    "type": "required",
+    "week": 1,
+    "day": 5,
+    "slot": null,
+    "name": "PG_42748",
+    "id": "Week01/Day05/PG_42748",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "수 정렬하기",
+    "url": "https://www.acmicpc.net/problem/2750",
+    "platform": "BOJ",
+    "key": "BOJ_2750",
+    "type": "optional",
+    "week": 1,
+    "day": 5,
+    "slot": null,
+    "name": "BOJ_2750",
+    "id": "Week01/Day05/BOJ_2750",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "소트인사이드",
+    "url": "https://www.acmicpc.net/problem/1427",
+    "platform": "BOJ",
+    "key": "BOJ_1427",
+    "type": "optional",
+    "week": 1,
+    "day": 5,
+    "slot": null,
+    "name": "BOJ_1427",
+    "id": "Week01/Day05/BOJ_1427",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "커트라인",
+    "url": "https://www.acmicpc.net/problem/25305",
+    "platform": "BOJ",
+    "key": "BOJ_25305",
+    "type": "optional",
+    "week": 1,
+    "day": 5,
+    "slot": null,
+    "name": "BOJ_25305",
+    "id": "Week01/Day05/BOJ_25305",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "Height Checker",
+    "url": "https://leetcode.com/problems/height-checker/",
+    "platform": "LC",
+    "key": "LC_height_checker",
+    "type": "optional",
+    "week": 1,
+    "day": 5,
+    "slot": null,
+    "name": "LC_height_checker",
+    "id": "Week01/Day05/LC_height_checker",
+    "date": "2026-12-05"
   }
 ]
