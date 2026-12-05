@@ -440,5 +440,83 @@
     "name": "LC_height_checker",
     "id": "Week01/Day05/LC_height_checker",
     "date": "2026-12-04"
+  },
+  {
+    "title": "좌표 정렬하기",
+    "url": "https://www.acmicpc.net/problem/11650",
+    "platform": "BOJ",
+    "key": "BOJ_11650",
+    "type": "required",
+    "week": 1,
+    "day": 6,
+    "slot": null,
+    "name": "BOJ_11650",
+    "id": "Week01/Day06/BOJ_11650",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "나이순 정렬",
+    "url": "https://www.acmicpc.net/problem/10814",
+    "platform": "BOJ",
+    "key": "BOJ_10814",
+    "type": "required",
+    "week": 1,
+    "day": 6,
+    "slot": null,
+    "name": "BOJ_10814",
+    "id": "Week01/Day06/BOJ_10814",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "좌표 정렬하기 2",
+    "url": "https://www.acmicpc.net/problem/11651",
+    "platform": "BOJ",
+    "key": "BOJ_11651",
+    "type": "optional",
+    "week": 1,
+    "day": 6,
+    "slot": null,
+    "name": "BOJ_11651",
+    "id": "Week01/Day06/BOJ_11651",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "단어 정렬",
+    "url": "https://www.acmicpc.net/problem/1181",
+    "platform": "BOJ",
+    "key": "BOJ_1181",
+    "type": "optional",
+    "week": 1,
+    "day": 6,
+    "slot": null,
+    "name": "BOJ_1181",
+    "id": "Week01/Day06/BOJ_1181",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "국영수",
+    "url": "https://www.acmicpc.net/problem/10825",
+    "platform": "BOJ",
+    "key": "BOJ_10825",
+    "type": "optional",
+    "week": 1,
+    "day": 6,
+    "slot": null,
+    "name": "BOJ_10825",
+    "id": "Week01/Day06/BOJ_10825",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "문자열 내 마음대로 정렬하기",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12915",
+    "platform": "PG",
+    "key": "PG_12915",
+    "type": "optional",
+    "week": 1,
+    "day": 6,
+    "slot": null,
+    "name": "PG_12915",
+    "id": "Week01/Day06/PG_12915",
+    "date": "2026-12-06"
   }
 ]
