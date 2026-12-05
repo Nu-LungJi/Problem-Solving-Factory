@@ -85,18 +85,18 @@
 <a id="day-6"></a>
 ## Day 6 · 복합 정렬과 동점 처리
 
-**12/05 토　·　⬜ 미완료　·　목표 0/5**
+**12/05 토　·　✅ 완료　·　목표 5/5**
 
-필수 **0/2** · 후보 **0/4** 해결 · 후보 목표 **0/3** 반영
+필수 **2/2** · 후보 **4/4** 해결 · 후보 목표 **3/3** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [좌표 정렬하기](https://www.acmicpc.net/problem/11650) | — |
-| ⬜ | 필수 | 백준 | [나이순 정렬](https://www.acmicpc.net/problem/10814) | — |
-| ⬜ | 후보 | 백준 | [좌표 정렬하기 2](https://www.acmicpc.net/problem/11651) | — |
-| ⬜ | 후보 | 백준 | [단어 정렬](https://www.acmicpc.net/problem/1181) | — |
-| ⬜ | 후보 | 백준 | [국영수](https://www.acmicpc.net/problem/10825) | — |
-| ⬜ | 후보 | 프로그래머스 | [문자열 내 마음대로 정렬하기](https://school.programmers.co.kr/learn/courses/30/lessons/12915) | — |
+| ✅ | 필수 | 백준 | [좌표 정렬하기](https://www.acmicpc.net/problem/11650) | [코드](Solutions/Day06/BOJ_11650.cpp) |
+| ✅ | 필수 | 백준 | [나이순 정렬](https://www.acmicpc.net/problem/10814) | [코드](Solutions/Day06/BOJ_10814.cpp) |
+| ✅ | 후보 | 백준 | [좌표 정렬하기 2](https://www.acmicpc.net/problem/11651) | [코드](Solutions/Day06/BOJ_11651.cpp) |
+| ✅ | 후보 | 백준 | [단어 정렬](https://www.acmicpc.net/problem/1181) | [코드](Solutions/Day06/BOJ_1181.cpp) |
+| ✅ | 후보 | 백준 | [국영수](https://www.acmicpc.net/problem/10825) | [코드](Solutions/Day06/BOJ_10825.cpp) |
+| ✅ | 후보 | 프로그래머스 | [문자열 내 마음대로 정렬하기](https://school.programmers.co.kr/learn/courses/30/lessons/12915) | [코드](Solutions/Day06/PG_12915.cpp) |
 <a id="day-7"></a>
 ## Day 7 · 주간 복습
 
