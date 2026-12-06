@@ -518,5 +518,57 @@
     "name": "PG_12915",
     "id": "Week01/Day06/PG_12915",
     "date": "2026-12-05"
+  },
+  {
+    "title": "바구니 뒤집기",
+    "url": "https://www.acmicpc.net/problem/10811",
+    "platform": "BOJ",
+    "key": "BOJ_10811",
+    "type": "retry",
+    "week": 1,
+    "day": 7,
+    "slot": null,
+    "name": "BOJ_10811_Retry",
+    "id": "Week01/Day07/BOJ_10811",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "단어의 개수",
+    "url": "https://www.acmicpc.net/problem/1152",
+    "platform": "BOJ",
+    "key": "BOJ_1152",
+    "type": "retry",
+    "week": 1,
+    "day": 7,
+    "slot": null,
+    "name": "BOJ_1152_Retry",
+    "id": "Week01/Day07/BOJ_1152",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "단어 공부",
+    "url": "https://www.acmicpc.net/problem/1157",
+    "platform": "BOJ",
+    "key": "BOJ_1157",
+    "type": "retry",
+    "week": 1,
+    "day": 7,
+    "slot": null,
+    "name": "BOJ_1157_Retry",
+    "id": "Week01/Day07/BOJ_1157",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "나이순 정렬",
+    "url": "https://www.acmicpc.net/problem/10814",
+    "platform": "BOJ",
+    "key": "BOJ_10814",
+    "type": "retry",
+    "week": 1,
+    "day": 7,
+    "slot": null,
+    "name": "BOJ_10814_Retry",
+    "id": "Week01/Day07/BOJ_10814",
+    "date": "2026-12-06"
   }
 ]

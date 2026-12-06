@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1536" height="3290" viewBox="0 0 1536 3290" role="img" aria-labelledby="title desc">
 <title id="title">PSFactory · 날짜별 풀이 기록</title>
-<desc id="desc">2026-11-30 — 2027-03-07 · 풀이 40회 · 활동일 6일.</desc>
+<desc id="desc">2026-11-30 — 2027-03-07 · 풀이 44회 · 활동일 7일.</desc>
 <defs>
   <radialGradient id="wine" gradientUnits="userSpaceOnUse" cx="1290" cy="-20" r="1050" gradientTransform="translate(0 0) scale(1 .66)"><stop offset="0" stop-color="#3b1021"/><stop offset=".46" stop-color="#210d19"/><stop offset="1" stop-color="#0b0b10"/></radialGradient>
   <linearGradient id="base" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0b0b10"/><stop offset="1" stop-color="#0c0b10"/></linearGradient>
@@ -24,8 +24,8 @@ text{font-family:Pretendard,"Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic N
 <text x="63" y="163" font-size="64" font-weight="700" letter-spacing="-1">날짜별 풀이 기록</text>
 <text x="63" y="210" class="mono">2026.11.30 — 2027.03.07</text>
 <path class="rule" d="M63 245H1475 M63 367H1475 M539 263V349 M1006 263V349"/>
-<text class="big" x="89" y="335">40</text><text class="note" x="224" y="306" letter-spacing="2">풀이 수</text><text x="224" y="335" font-size="18" fill="#b8aec7" letter-spacing="1">PROBLEMS SOLVED</text>
-<text class="big" x="593" y="335">6</text><text class="note" x="727" y="306" letter-spacing="2">활동일</text><text x="727" y="335" font-size="18" fill="#b8aec7" letter-spacing="1">ACTIVE DAYS</text>
+<text class="big" x="89" y="335">44</text><text class="note" x="224" y="306" letter-spacing="2">풀이 수</text><text x="224" y="335" font-size="18" fill="#b8aec7" letter-spacing="1">PROBLEMS SOLVED</text>
+<text class="big" x="593" y="335">7</text><text class="note" x="727" y="306" letter-spacing="2">활동일</text><text x="727" y="335" font-size="18" fill="#b8aec7" letter-spacing="1">ACTIVE DAYS</text>
 <text class="big" x="1066" y="335">14</text><text class="note" x="1206" y="306" letter-spacing="2">전체 주차</text><text x="1206" y="335" font-size="18" fill="#b8aec7" letter-spacing="1">TOTAL WEEKS</text>
 <text x="63" y="439" font-size="40" font-weight="700">1–14주차 풀이 기록</text>
 <g clip-path="url(#tableClip)">
@@ -47,7 +47,7 @@ text{font-family:Pretendard,"Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic N
 <g data-date="2026-12-03" data-count="6"><title>2026-12-03 · 신규 6 · 재풀이 0</title><rect x="748.14" y="538" width="184.71" height="185" fill="#921940"/><text class="date" x="767.14" y="576">12/03</text><text class="value" x="912.86" y="696" text-anchor="end">6</text></g>
 <g data-date="2026-12-04" data-count="6"><title>2026-12-04 · 신규 6 · 재풀이 0</title><rect x="932.86" y="538" width="184.71" height="185" fill="#921940"/><text class="date" x="951.86" y="576">12/04</text><text class="value" x="1097.57" y="696" text-anchor="end">6</text></g>
 <g data-date="2026-12-05" data-count="6"><title>2026-12-05 · 신규 6 · 재풀이 0</title><rect x="1117.57" y="538" width="184.71" height="185" fill="#921940"/><text class="date" x="1136.57" y="576">12/05</text><text class="value" x="1282.29" y="696" text-anchor="end">6</text></g>
-<g data-date="2026-12-06" data-count="0"><title>2026-12-06 · 신규 0 · 재풀이 0</title><rect x="1302.29" y="538" width="184.71" height="185" fill="#1a191e"/><text class="date" x="1321.29" y="576">12/06</text><text class="value" x="1467.00" y="696" text-anchor="end">0</text></g>
+<g data-date="2026-12-06" data-count="4"><title>2026-12-06 · 신규 0 · 재풀이 4</title><rect x="1302.29" y="538" width="184.71" height="185" fill="#5d142c"/><text class="date" x="1321.29" y="576">12/06</text><text class="value" x="1467.00" y="696" text-anchor="end">4</text></g>
 <text class="week" x="121.5" y="828" text-anchor="middle">W02</text>
 <g data-date="2026-12-07" data-count="0"><title>2026-12-07 · 신규 0 · 재풀이 0</title><rect x="194.00" y="723" width="184.71" height="185" fill="#1a191e"/><text class="date" x="213.00" y="761">12/07</text><text class="value" x="358.71" y="881" text-anchor="end">0</text></g>
 <g data-date="2026-12-08" data-count="0"><title>2026-12-08 · 신규 0 · 재풀이 0</title><rect x="378.71" y="723" width="184.71" height="185" fill="#1a191e"/><text class="date" x="397.71" y="761">12/08</text><text class="value" x="543.43" y="881" text-anchor="end">0</text></g>
