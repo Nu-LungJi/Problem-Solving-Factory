@@ -100,13 +100,13 @@
 <a id="day-7"></a>
 ## Day 7 · 주간 복습
 
-**12/06 일　·　⬜ 미완료　·　재풀이 0/6**
+**12/06 일　·　⬜ 미완료　·　재풀이 4/6**
 
 이번 주 핵심 4개와 어려웠던 2개를 기존 코드 없이 다시 풉니다.
 
-- [ ] 핵심 · 백준 · [바구니 뒤집기](https://www.acmicpc.net/problem/10811)
-- [ ] 핵심 · 백준 · [단어의 개수](https://www.acmicpc.net/problem/1152)
-- [ ] 핵심 · 백준 · [단어 공부](https://www.acmicpc.net/problem/1157)
-- [ ] 핵심 · 백준 · [나이순 정렬](https://www.acmicpc.net/problem/10814)
+- [x] 핵심 · 백준 · [바구니 뒤집기](https://www.acmicpc.net/problem/10811)
+- [x] 핵심 · 백준 · [단어의 개수](https://www.acmicpc.net/problem/1152)
+- [x] 핵심 · 백준 · [단어 공부](https://www.acmicpc.net/problem/1157)
+- [x] 핵심 · 백준 · [나이순 정렬](https://www.acmicpc.net/problem/10814)
 - [ ] 힌트를 보거나 실패했던 문제 한 개 재풀이
 - [ ] 앞의 다섯 개와 겹치지 않는 어려웠던 문제 한 개 재풀이
