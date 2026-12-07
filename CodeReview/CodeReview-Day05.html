@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week01 Day05 코드 리뷰 | PSFactory</title><style>
+  :root { color-scheme: dark; background: #101010; color: #f4f4f4; font: 16px/1.6 "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif; }
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; }
+  .masthead { position: relative; isolation: isolate; overflow: hidden; border-bottom: 1px solid #303030; }
+  .masthead::before, .masthead::after { content: ""; position: absolute; z-index: -1; pointer-events: none; width: 110%; height: 300%; border: 1px solid #383838; border-radius: 52%; transform: rotate(-13deg); }
+  .masthead::before { top: 53%; left: 48%; background: linear-gradient(155deg, #252525, #111 37%); }
+  .masthead::after { top: 75%; left: 34%; background: #141414; }
+  .wrap { width: min(100% - 64px, 1160px); margin-inline: auto; }
+  .brand { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding-top: 1.55rem; font-weight: 700; }
+  .week, .problem { color: #bbb; font-size: .8rem; letter-spacing: .12em; }
+  .heading { padding-block: 1.7rem 2rem; }
+  .problem { display: flex; align-items: center; gap: .6rem; margin: 0 0 .2rem; font-weight: 700; }
+  .problem::before { content: ""; width: 1.55rem; border-top: 1px solid #aaa; }
+  h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.2; letter-spacing: -.045em; }
+  .comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.45rem; padding-block: 1.4rem 1rem; }
+  summary { display: flex; align-items: center; justify-content: space-between; gap: .7rem; min-height: 2.1rem; margin-bottom: .65rem; list-style: none; cursor: pointer; font-size: 1.08rem; font-weight: 700; }
+  summary::-webkit-details-marker { display: none; }
+  .toggle { display: inline-flex; align-items: center; gap: .55rem; border: 1px solid #747474; border-radius: 999px; padding: .2rem .75rem; font-size: .78rem; white-space: nowrap; }
+  .improved .toggle { color: #111; border-color: #f2f2f2; background: #f2f2f2; }
+  .chevron { width: .4rem; height: .4rem; border: solid currentColor; border-width: 0 1px 1px 0; transform: translateY(-2px) rotate(45deg); }
+  details[open] .chevron { transform: translateY(2px) rotate(225deg); }
+  details:not([open]) .open-label, details[open] .closed-label { display: none; }
+  summary:focus-visible, .code-box:focus-visible, a:focus-visible { outline: 2px solid #eee; outline-offset: 3px; border-radius: 5px; }
+  .code-box { height: 17rem; overflow: auto; overscroll-behavior: contain; scrollbar-gutter: stable; scrollbar-color: #777 #202020; border: 1px solid #3b3b3b; border-radius: 10px; background: #191919; }
+  .code-content { display: flex; align-items: stretch; min-width: max-content; min-height: 100%; padding-block: .65rem; font: .875rem/1.68 Consolas, "Liberation Mono", monospace; }
+  .line-numbers { flex: 0 0 2.8rem; padding-inline: .65rem .6rem; border-right: 1px solid #3a3a3a; color: #adadad; text-align: right; white-space: pre; user-select: none; }
+  pre { margin: 0; padding-inline: .85rem 1rem; font: inherit; }
+  code { font: inherit; }
+  .notes { margin-top: 1rem; }
+  .notes h2 { margin: 0; font-size: 1rem; }
+  .notes p { margin: .35rem 0 .85rem; color: #d0d0d0; font-size: .9rem; }
+  .metrics { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .55rem; margin: 0; }
+  .metrics > div { padding: .52rem .68rem; background: #1b1b1b; border: 1px solid #3e3e3e; border-radius: 8px; }
+  dt { color: #bbb; font-size: .77rem; font-weight: 700; }
+  dd { display: flex; gap: .3rem .55rem; align-items: baseline; flex-wrap: wrap; margin: .12rem 0 0; }
+  dd strong { font-size: 1.12rem; }
+  dd span { font-size: .77rem; color: #ccc; }
+  .improved .space { background: #f2f2f2; color: #111; border-color: #f2f2f2; }
+  .improved .space :is(dt, dd span) { color: #363636; }
+  footer { border-top: 1px solid #363636; padding-block: .72rem 1.25rem; color: #bbb; font-size: .8rem; }
+  a { color: inherit; text-underline-offset: .22em; }
+  @media (max-width: 780px) { .wrap { width: min(100% - 34px, 600px); } .comparison { grid-template-columns: 1fr; gap: 1.65rem; } .heading { padding-block: 1.2rem 1.55rem; } }
+
+  .masthead .heading { padding-bottom: 1.35rem; }
+  .index { padding: 1.15rem 0 1.4rem; }
+  .index ul { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .5rem; }
+  .index a { display: block; padding: .55rem .8rem; height: 100%; background: #191919; border: 1px solid #383838; border-radius: 7px; text-decoration: none; font-size: .89rem; }
+  .index a:hover { background: #262626; color: #fff; }
+  .index a span { display: block; color: #b9b9b9; font-size: .7rem; }
+  .reading-note { margin: .8rem 0 0; color: #b9b9b9; font-size: .8rem; }
+  .problem-section { border-top: 1px solid #383838; padding: 1.8rem 0 2rem; scroll-margin-top: .8rem; }
+  .source { color: #ccc; font-size: .8rem; font-weight: 700; }
+  .source:hover { color: #fff; }
+  .problem-head h2 { margin: .24rem 0 0; line-height: 1.25; font-size: clamp(1.55rem, 4vw, 2.35rem); letter-spacing: -.035em; }
+  .comparison { padding-bottom: 0; }
+  .notes h3 { margin: 0; font-size: 1rem; }
+  .code-box { max-height: 17rem; height: auto; }
+  details:not([open]) summary { margin-bottom: 0; }
+  @media (max-width: 780px) { .index ul { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+
+  .index .no-improvement { background: #f2f2f2; color: #171717; border-color: #f2f2f2; }
+  
+  .index .no-improvement span { color: #474747; }
+  .index .no-improvement .card-status { margin-top: .25rem; font-weight: 700; }
+
+.index .no-improvement { display: block; height: 100%; padding: .55rem .8rem;
+  border: 1px solid #f2f2f2; border-radius: 7px; font-size: .89rem; }
+.index .no-improvement span { display: block; font-size: .7rem; }
+.code-box { overscroll-behavior: contain; }
+</style></head><body id="top">
+<header class="masthead"><div class="wrap"><div class="brand"><span>PSFactory</span><span class="week">WEEK 01 / DAY 05</span></div>
+<div class="heading"><p class="problem">DAY 05</p><h1>정렬과 순위 선택</h1></div></div></header>
+<nav class="wrap index" aria-label="Day05 문제 목록"><ul><li><div class="no-improvement"><span>BOJ 2750</span>수 정렬하기<span class="card-status">개선 사항 없음</span></div></li><li><div class="no-improvement"><span>BOJ 2751</span>수 정렬하기 2<span class="card-status">개선 사항 없음</span></div></li><li><div class="no-improvement"><span>BOJ 1427</span>소트인사이드<span class="card-status">개선 사항 없음</span></div></li><li><a href="#boj-25305"><span>BOJ 25305</span>커트라인</a></li><li><a href="#lc-height-checker"><span>LeetCode</span>Height Checker</a></li><li><a href="#pg-42748"><span>Programmers 42748</span>K번째수</a></li></ul><p class="reading-note">흰색 카드는 개선 사항이 없는 문제예요. 비교용 BOJ 코드에서는 공통 입출력 설정을 생략했어요.</p></nav>
+<main class="wrap"><section class="problem-section" id="boj-25305" aria-labelledby="boj-25305-title">
+  <header class="problem-head"><a class="source" href="https://www.acmicpc.net/problem/25305">BOJ 25305 · 문제 원문 <span aria-hidden="true">↗</span></a>
+  <h2 id="boj-25305-title">커트라인</h2></header><div class="comparison"><article class="review">
+<details>
+  <summary><span>기존 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+  <div class="code-box" tabindex="0" role="region" aria-label="기존 코드 스크롤 영역"><div class="code-content">
+    <div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19</div><pre><code>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;algorithm&gt;
+
+int main() {
+    int32_t Person, Award;
+    std::cin &gt;&gt; Person &gt;&gt; Award;
+
+    std::vector&lt;int32_t&gt; vec(Person);
+    for (int i = 0; i &lt; Person; ++i) {
+        std::cin &gt;&gt; vec[i];
+    }
+
+    std::sort(vec.begin(), vec.end());
+
+    std::cout &lt;&lt; vec[Person - Award];
+
+    return 0;
+}</code></pre>
+  </div></div>
+</details>
+<section class="notes" aria-labelledby="boj-25305-old-notes">
+  <h3 id="boj-25305-old-notes">기존 코드 리뷰</h3><p>커트라인 하나를 찾기 위해 전체 점수를 정렬해요.</p>
+  <dl class="metrics">
+    <div><dt>시간 복잡도</dt><dd><strong>O(N log N)</strong><span>전체 정렬</span></dd></div>
+    <div class="space"><dt>공간 복잡도</dt><dd><strong>O(N)</strong><span>점수 배열</span></dd></div>
+  </dl>
+</section>
+</article><article class="review improved">
+<details open>
+  <summary><span>개선된 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+  <div class="code-box" tabindex="0" role="region" aria-label="개선된 코드 스크롤 영역"><div class="code-content">
+    <div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16</div><pre><code>#include &lt;algorithm&gt;
+#include &lt;iostream&gt;
+#include &lt;vector&gt;
+
+int main() {
+    int n, k;
+    std::cin &gt;&gt; n &gt;&gt; k;
+    std::vector&lt;int&gt; scores(n);
+    for (int&amp; score : scores) {
+        std::cin &gt;&gt; score;
+    }
+
+    auto cutoff = scores.begin() + (n - k);
+    std::nth_element(scores.begin(), cutoff, scores.end());
+    std::cout &lt;&lt; *cutoff &lt;&lt; &#x27;\n&#x27;;
+}</code></pre>
+  </div></div>
+</details>
+<section class="notes" aria-labelledby="boj-25305-new-notes">
+  <h3 id="boj-25305-new-notes">개선된 코드 설명</h3><p>오름차순 인덱스 <code>n - k</code>에 해당하는 점수만 <code>nth_element</code>로 찾아요.</p>
+  <dl class="metrics">
+    <div><dt>시간 복잡도</dt><dd><strong>평균 O(N)</strong><span>지정 순위만 선택</span></dd></div>
+    <div class="space-neutral"><dt>공간 복잡도</dt><dd><strong>O(N)</strong><span>점수 배열</span></dd></div>
+  </dl>
+</section>
+</article></div>
+</section><section class="problem-section" id="lc-height-checker" aria-labelledby="lc-height-checker-title">
+  <header class="problem-head"><a class="source" href="https://leetcode.com/problems/height-checker/">LeetCode · 문제 원문 <span aria-hidden="true">↗</span></a>
+  <h2 id="lc-height-checker-title">Height Checker</h2></header><div class="comparison"><article class="review">
+<details>
+  <summary><span>기존 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+  <div class="code-box" tabindex="0" role="region" aria-label="기존 코드 스크롤 영역"><div class="code-content">
+    <div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30</div><pre><code>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;string&gt;
+#include &lt;algorithm&gt;
+using namespace std;
+
+class Solution {
+public:
+    int heightChecker(vector&lt;int&gt;&amp; heights) {
+        int Size = static_cast&lt;int&gt;(heights.size());
+        vector&lt;int&gt; Origin(Size);
+        std::copy(heights.begin(), heights.end(), Origin.begin());
+        std::sort(heights.begin(), heights.end());
+
+        int NotMatchCount = 0;
+        for (int i = 0; i &lt; Size; ++i) {
+            if (Origin[i] != heights[i]) NotMatchCount++;
+        }
+
+        return NotMatchCount;
+    }
+};
+
+#ifdef PSF_LOCAL
+int main()
+{
+    // Local tests
+    return 0;
+}
+#endif</code></pre>
+  </div></div>
+</details>
+<section class="notes" aria-labelledby="lc-height-checker-old-notes">
+  <h3 id="lc-height-checker-old-notes">기존 코드 리뷰</h3><p>원래 순서를 복사하고 입력 배열을 정렬한 뒤 두 배열을 비교해요.</p>
+  <dl class="metrics">
+    <div><dt>시간 복잡도</dt><dd><strong>O(N log N)</strong><span>복사 후 전체 정렬</span></dd></div>
+    <div class="space"><dt>공간 복잡도</dt><dd><strong>O(N)</strong><span>원래 순서 복사</span></dd></div>
+  </dl>
+</section>
+</article><article class="review improved">
+<details open>
+  <summary><span>개선된 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+  <div class="code-box" tabindex="0" role="region" aria-label="개선된 코드 스크롤 영역"><div class="code-content">
+    <div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23</div><pre><code>#include &lt;array&gt;
+#include &lt;vector&gt;
+
+class Solution {
+public:
+    int heightChecker(std::vector&lt;int&gt;&amp; heights) {
+        std::array&lt;int, 101&gt; counts{};
+        for (int height : heights) {
+            ++counts[height];
+        }
+
+        int expected = 1;
+        int mismatches = 0;
+        for (int actual : heights) {
+            while (counts[expected] == 0) {
+                ++expected;
+            }
+            mismatches += actual != expected;
+            --counts[expected];
+        }
+        return mismatches;
+    }
+};</code></pre>
+  </div></div>
+</details>
+<section class="notes" aria-labelledby="lc-height-checker-new-notes">
+  <h3 id="lc-height-checker-new-notes">개선된 코드 설명</h3><p>키가 1~100이므로 빈도를 세고, 작은 키부터 기대 순서를 하나씩 꺼내 원래 배열과 비교해요.</p>
+  <dl class="metrics">
+    <div><dt>시간 복잡도</dt><dd><strong>O(N + K)</strong><span>K는 키 범위 100</span></dd></div>
+    <div class="space"><dt>공간 복잡도</dt><dd><strong>O(K)</strong><span>키 범위만큼 빈도 저장</span></dd></div>
+  </dl>
+</section>
+</article></div>
+</section><section class="problem-section" id="pg-42748" aria-labelledby="pg-42748-title">
+  <header class="problem-head"><a class="source" href="https://school.programmers.co.kr/learn/courses/30/lessons/42748">Programmers 42748 · 문제 원문 <span aria-hidden="true">↗</span></a>
+  <h2 id="pg-42748-title">K번째수</h2></header><div class="comparison"><article class="review">
+<details>
+  <summary><span>기존 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+  <div class="code-box" tabindex="0" role="region" aria-label="기존 코드 스크롤 영역"><div class="code-content">
+    <div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41</div><pre><code>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;string&gt;
+#include &lt;algorithm&gt;
+using namespace std;
+
+// Paste the solution function signature from Programmers.
+#include &lt;string&gt;
+#include &lt;vector&gt;
+#include &lt;algorithm&gt;
+
+using namespace std;
+
+vector&lt;int&gt; solution(vector&lt;int&gt; array, vector&lt;vector&lt;int&gt;&gt; commands) {
+    vector&lt;int&gt; vec;
+    for (const auto&amp; com : commands) {
+        if (com[0] == com[1]) {
+            vec.push_back(array[com[0] - 1]);
+            continue;
+        }
+
+        auto begin = array.begin() + (com[0] - 1);
+        auto end = array.begin() + (com[1]);
+
+        std::vector&lt;int&gt; temp(com[1] - com[0] + 1);
+        std::copy(begin, end, temp.begin());
+
+        std::sort(temp.begin(), temp.end());
+        vec.push_back(temp[com[2] - 1]);
+    }
+
+    return vec;
+}
+
+#ifdef PSF_LOCAL
+int main()
+{
+    // Local tests
+    return 0;
+}
+#endif</code></pre>
+  </div></div>
+</details>
+<section class="notes" aria-labelledby="pg-42748-old-notes">
+  <h3 id="pg-42748-old-notes">기존 코드 리뷰</h3><p>각 명령에서 잘라낸 구간을 전부 정렬하지만, 필요한 값은 k번째 원소 하나예요.</p>
+  <dl class="metrics">
+    <div><dt>시간 복잡도</dt><dd><strong>명령당 O(L log L)</strong><span>구간 전체 정렬</span></dd></div>
+    <div class="space"><dt>공간 복잡도</dt><dd><strong>O(L)</strong><span>구간 복사, 입력·결과 제외</span></dd></div>
+  </dl>
+</section>
+</article><article class="review improved">
+<details open>
+  <summary><span>개선된 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+  <div class="code-box" tabindex="0" role="region" aria-label="개선된 코드 스크롤 영역"><div class="code-content">
+    <div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14</div><pre><code>#include &lt;algorithm&gt;
+#include &lt;vector&gt;
+
+std::vector&lt;int&gt; solution(std::vector&lt;int&gt; array, std::vector&lt;std::vector&lt;int&gt;&gt; commands) {
+    std::vector&lt;int&gt; answer;
+    for (const auto&amp; command : commands) {
+        std::vector&lt;int&gt; slice(array.begin() + command[0] - 1,
+                               array.begin() + command[1]);
+        auto kth = slice.begin() + command[2] - 1;
+        std::nth_element(slice.begin(), kth, slice.end());
+        answer.push_back(*kth);
+    }
+    return answer;
+}</code></pre>
+  </div></div>
+</details>
+<section class="notes" aria-labelledby="pg-42748-new-notes">
+  <h3 id="pg-42748-new-notes">개선된 코드 설명</h3><p>구간을 복사한 뒤 <code>nth_element</code>로 k번째 원소만 찾아요. L은 해당 명령에서 잘라낸 길이예요.</p>
+  <dl class="metrics">
+    <div><dt>시간 복잡도</dt><dd><strong>명령당 평균 O(L)</strong><span>k번째 값만 선택</span></dd></div>
+    <div class="space-neutral"><dt>공간 복잡도</dt><dd><strong>O(L)</strong><span>구간 복사, 입력·결과 제외</span></dd></div>
+  </dl>
+</section>
+</article></div>
+</section></main><footer class="wrap"><a href="#top">맨 위로</a></footer>
+</body></html>
