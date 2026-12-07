@@ -570,5 +570,70 @@
     "name": "BOJ_10814_Retry",
     "id": "Week01/Day07/BOJ_10814",
     "date": "2026-12-06"
+  },
+  {
+    "title": "블랙잭",
+    "url": "https://www.acmicpc.net/problem/2798",
+    "platform": "BOJ",
+    "key": "BOJ_2798",
+    "type": "required",
+    "week": 2,
+    "day": 1,
+    "slot": null,
+    "name": "BOJ_2798",
+    "id": "Week02/Day01/BOJ_2798",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "분해합",
+    "url": "https://www.acmicpc.net/problem/2231",
+    "platform": "BOJ",
+    "key": "BOJ_2231",
+    "type": "required",
+    "week": 2,
+    "day": 1,
+    "slot": null,
+    "name": "BOJ_2231",
+    "id": "Week02/Day01/BOJ_2231",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "모의고사",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42840",
+    "platform": "PG",
+    "key": "PG_42840",
+    "type": "optional",
+    "week": 2,
+    "day": 1,
+    "slot": null,
+    "name": "PG_42840",
+    "id": "Week02/Day01/PG_42840",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "소수 찾기",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42839",
+    "platform": "PG",
+    "key": "PG_42839",
+    "type": "optional",
+    "week": 2,
+    "day": 1,
+    "slot": null,
+    "name": "PG_42839",
+    "id": "Week02/Day01/PG_42839",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Combinations",
+    "url": "https://leetcode.com/problems/combinations/",
+    "platform": "LC",
+    "key": "LC_combinations",
+    "type": "optional",
+    "week": 2,
+    "day": 1,
+    "slot": null,
+    "name": "LC_combinations",
+    "id": "Week02/Day01/LC_combinations",
+    "date": "2026-12-07"
   }
 ]
