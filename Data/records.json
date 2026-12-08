@@ -635,5 +635,70 @@
     "name": "LC_combinations",
     "id": "Week02/Day01/LC_combinations",
     "date": "2026-12-07"
+  },
+  {
+    "title": "N과 M (1)",
+    "url": "https://www.acmicpc.net/problem/15649",
+    "platform": "BOJ",
+    "key": "BOJ_15649",
+    "type": "required",
+    "week": 2,
+    "day": 2,
+    "slot": null,
+    "name": "BOJ_15649",
+    "id": "Week02/Day02/BOJ_15649",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Permutations",
+    "url": "https://leetcode.com/problems/permutations/",
+    "platform": "LC",
+    "key": "LC_permutations",
+    "type": "required",
+    "week": 2,
+    "day": 2,
+    "slot": null,
+    "name": "LC_permutations",
+    "id": "Week02/Day02/LC_permutations",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "모든 순열",
+    "url": "https://www.acmicpc.net/problem/10974",
+    "platform": "BOJ",
+    "key": "BOJ_10974",
+    "type": "optional",
+    "week": 2,
+    "day": 2,
+    "slot": null,
+    "name": "BOJ_10974",
+    "id": "Week02/Day02/BOJ_10974",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "N과 M (5)",
+    "url": "https://www.acmicpc.net/problem/15654",
+    "platform": "BOJ",
+    "key": "BOJ_15654",
+    "type": "optional",
+    "week": 2,
+    "day": 2,
+    "slot": null,
+    "name": "BOJ_15654",
+    "id": "Week02/Day02/BOJ_15654",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "차이를 최대로",
+    "url": "https://www.acmicpc.net/problem/10819",
+    "platform": "BOJ",
+    "key": "BOJ_10819",
+    "type": "optional",
+    "week": 2,
+    "day": 2,
+    "slot": null,
+    "name": "BOJ_10819",
+    "id": "Week02/Day02/BOJ_10819",
+    "date": "2026-12-08"
   }
 ]
