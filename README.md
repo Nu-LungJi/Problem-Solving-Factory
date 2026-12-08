@@ -28,17 +28,17 @@
 
 ## Day 2 · 순열 생성
 
-**12/08 화　·　⬜ 미완료　·　목표 0/4**
+**12/08 화　·　✅ 완료　·　목표 4/4**
 
-필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+필수 **2/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [N과 M (1)](https://www.acmicpc.net/problem/15649) | — |
-| ⬜ | 필수 | LeetCode | [Permutations](https://leetcode.com/problems/permutations/) | — |
-| ⬜ | 후보 | 백준 | [모든 순열](https://www.acmicpc.net/problem/10974) | — |
-| ⬜ | 후보 | 백준 | [N과 M (5)](https://www.acmicpc.net/problem/15654) | — |
-| ⬜ | 후보 | 백준 | [차이를 최대로](https://www.acmicpc.net/problem/10819) | — |
+| ✅ | 필수 | 백준 | [N과 M (1)](https://www.acmicpc.net/problem/15649) | [코드](Solutions/Day02/BOJ_15649.cpp) |
+| ✅ | 필수 | LeetCode | [Permutations](https://leetcode.com/problems/permutations/) | [코드](Solutions/Day02/LC_permutations.cpp) |
+| ✅ | 후보 | 백준 | [모든 순열](https://www.acmicpc.net/problem/10974) | [코드](Solutions/Day02/BOJ_10974.cpp) |
+| ✅ | 후보 | 백준 | [N과 M (5)](https://www.acmicpc.net/problem/15654) | [코드](Solutions/Day02/BOJ_15654.cpp) |
+| ✅ | 후보 | 백준 | [차이를 최대로](https://www.acmicpc.net/problem/10819) | [코드](Solutions/Day02/BOJ_10819.cpp) |
 
 <a id="day-3"></a>
 
