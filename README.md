@@ -44,17 +44,17 @@
 
 ## Day 3 · 조합과 부분집합
 
-**12/09 수　·　⬜ 미완료　·　목표 0/4**
+**12/09 수　·　✅ 완료　·　목표 4/4**
 
-필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+필수 **2/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [N과 M (2)](https://www.acmicpc.net/problem/15650) | — |
-| ⬜ | 필수 | LeetCode | [Subsets](https://leetcode.com/problems/subsets/) | — |
-| ⬜ | 후보 | 백준 | [로또](https://www.acmicpc.net/problem/6603) | — |
-| ⬜ | 후보 | 백준 | [부분수열의 합](https://www.acmicpc.net/problem/1182) | — |
-| ⬜ | 후보 | LeetCode | [Combination Sum Iii](https://leetcode.com/problems/combination-sum-iii/) | — |
+| ✅ | 필수 | 백준 | [N과 M (2)](https://www.acmicpc.net/problem/15650) | [코드](Solutions/Day03/BOJ_15650.cpp) |
+| ✅ | 필수 | LeetCode | [Subsets](https://leetcode.com/problems/subsets/) | [코드](Solutions/Day03/LC_subsets.cpp) |
+| ✅ | 후보 | 백준 | [로또](https://www.acmicpc.net/problem/6603) | [코드](Solutions/Day03/BOJ_6603.cpp) |
+| ✅ | 후보 | 백준 | [부분수열의 합](https://www.acmicpc.net/problem/1182) | [코드](Solutions/Day03/BOJ_1182.cpp) |
+| ✅ | 후보 | LeetCode | [Combination Sum Iii](https://leetcode.com/problems/combination-sum-iii/) | [코드](Solutions/Day03/LC_combination_sum_iii.cpp) |
 
 <a id="day-4"></a>
 
