@@ -700,5 +700,70 @@
     "name": "BOJ_10819",
     "id": "Week02/Day02/BOJ_10819",
     "date": "2026-12-08"
+  },
+  {
+    "title": "N과 M (2)",
+    "url": "https://www.acmicpc.net/problem/15650",
+    "platform": "BOJ",
+    "key": "BOJ_15650",
+    "type": "required",
+    "week": 2,
+    "day": 3,
+    "slot": null,
+    "name": "BOJ_15650",
+    "id": "Week02/Day03/BOJ_15650",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Subsets",
+    "url": "https://leetcode.com/problems/subsets/",
+    "platform": "LC",
+    "key": "LC_subsets",
+    "type": "required",
+    "week": 2,
+    "day": 3,
+    "slot": null,
+    "name": "LC_subsets",
+    "id": "Week02/Day03/LC_subsets",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "로또",
+    "url": "https://www.acmicpc.net/problem/6603",
+    "platform": "BOJ",
+    "key": "BOJ_6603",
+    "type": "optional",
+    "week": 2,
+    "day": 3,
+    "slot": null,
+    "name": "BOJ_6603",
+    "id": "Week02/Day03/BOJ_6603",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "부분수열의 합",
+    "url": "https://www.acmicpc.net/problem/1182",
+    "platform": "BOJ",
+    "key": "BOJ_1182",
+    "type": "optional",
+    "week": 2,
+    "day": 3,
+    "slot": null,
+    "name": "BOJ_1182",
+    "id": "Week02/Day03/BOJ_1182",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Combination Sum Iii",
+    "url": "https://leetcode.com/problems/combination-sum-iii/",
+    "platform": "LC",
+    "key": "LC_combination_sum_iii",
+    "type": "optional",
+    "week": 2,
+    "day": 3,
+    "slot": null,
+    "name": "LC_combination_sum_iii",
+    "id": "Week02/Day03/LC_combination_sum_iii",
+    "date": "2026-12-09"
   }
 ]
