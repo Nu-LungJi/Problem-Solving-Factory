@@ -765,5 +765,70 @@
     "name": "LC_combination_sum_iii",
     "id": "Week02/Day03/LC_combination_sum_iii",
     "date": "2026-12-09"
+  },
+  {
+    "title": "N과 M (4)",
+    "url": "https://www.acmicpc.net/problem/15652",
+    "platform": "BOJ",
+    "key": "BOJ_15652",
+    "type": "required",
+    "week": 2,
+    "day": 4,
+    "slot": null,
+    "name": "BOJ_15652",
+    "id": "Week02/Day04/BOJ_15652",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "N과 M (9)",
+    "url": "https://www.acmicpc.net/problem/15663",
+    "platform": "BOJ",
+    "key": "BOJ_15663",
+    "type": "required",
+    "week": 2,
+    "day": 4,
+    "slot": null,
+    "name": "BOJ_15663",
+    "id": "Week02/Day04/BOJ_15663",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "N과 M (3)",
+    "url": "https://www.acmicpc.net/problem/15651",
+    "platform": "BOJ",
+    "key": "BOJ_15651",
+    "type": "optional",
+    "week": 2,
+    "day": 4,
+    "slot": null,
+    "name": "BOJ_15651",
+    "id": "Week02/Day04/BOJ_15651",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Permutations Ii",
+    "url": "https://leetcode.com/problems/permutations-ii/",
+    "platform": "LC",
+    "key": "LC_permutations_ii",
+    "type": "optional",
+    "week": 2,
+    "day": 4,
+    "slot": null,
+    "name": "LC_permutations_ii",
+    "id": "Week02/Day04/LC_permutations_ii",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Subsets Ii",
+    "url": "https://leetcode.com/problems/subsets-ii/",
+    "platform": "LC",
+    "key": "LC_subsets_ii",
+    "type": "optional",
+    "week": 2,
+    "day": 4,
+    "slot": null,
+    "name": "LC_subsets_ii",
+    "id": "Week02/Day04/LC_subsets_ii",
+    "date": "2026-12-10"
   }
 ]
