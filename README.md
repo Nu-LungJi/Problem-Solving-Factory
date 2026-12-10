@@ -60,17 +60,17 @@
 
 ## Day 4 · 중복 선택과 중복 제거
 
-**12/10 목　·　⬜ 미완료　·　목표 0/4**
+**12/10 목　·　✅ 완료　·　목표 4/4**
 
-필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+필수 **2/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [N과 M (4)](https://www.acmicpc.net/problem/15652) | — |
-| ⬜ | 필수 | 백준 | [N과 M (9)](https://www.acmicpc.net/problem/15663) | — |
-| ⬜ | 후보 | 백준 | [N과 M (3)](https://www.acmicpc.net/problem/15651) | — |
-| ⬜ | 후보 | LeetCode | [Permutations Ii](https://leetcode.com/problems/permutations-ii/) | — |
-| ⬜ | 후보 | LeetCode | [Subsets Ii](https://leetcode.com/problems/subsets-ii/) | — |
+| ✅ | 필수 | 백준 | [N과 M (4)](https://www.acmicpc.net/problem/15652) | [코드](Solutions/Day04/BOJ_15652.cpp) |
+| ✅ | 필수 | 백준 | [N과 M (9)](https://www.acmicpc.net/problem/15663) | [코드](Solutions/Day04/BOJ_15663.cpp) |
+| ✅ | 후보 | 백준 | [N과 M (3)](https://www.acmicpc.net/problem/15651) | [코드](Solutions/Day04/BOJ_15651.cpp) |
+| ✅ | 후보 | LeetCode | [Permutations Ii](https://leetcode.com/problems/permutations-ii/) | [코드](Solutions/Day04/LC_permutations_ii.cpp) |
+| ✅ | 후보 | LeetCode | [Subsets Ii](https://leetcode.com/problems/subsets-ii/) | [코드](Solutions/Day04/LC_subsets_ii.cpp) |
 
 <a id="day-5"></a>
 
