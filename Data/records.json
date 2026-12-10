@@ -830,5 +830,44 @@
     "name": "LC_subsets_ii",
     "id": "Week02/Day04/LC_subsets_ii",
     "date": "2026-12-10"
+  },
+  {
+    "title": "바구니 순서 바꾸기",
+    "url": "https://www.acmicpc.net/problem/10812",
+    "platform": "BOJ",
+    "key": "BOJ_10812",
+    "type": "extra",
+    "week": 1,
+    "day": 0,
+    "slot": null,
+    "name": "BOJ_10812",
+    "id": "Week01/Extra/BOJ_10812",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "OX퀴즈",
+    "url": "https://www.acmicpc.net/problem/8958",
+    "platform": "BOJ",
+    "key": "BOJ_8958",
+    "type": "extra",
+    "week": 1,
+    "day": 0,
+    "slot": null,
+    "name": "BOJ_8958",
+    "id": "Week01/Extra/BOJ_8958",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "카드 역배치",
+    "url": "https://www.acmicpc.net/problem/10804",
+    "platform": "BOJ",
+    "key": "BOJ_10804",
+    "type": "extra",
+    "week": 1,
+    "day": 0,
+    "slot": null,
+    "name": "BOJ_10804",
+    "id": "Week01/Extra/BOJ_10804",
+    "date": "2026-12-10"
   }
 ]
