@@ -76,17 +76,17 @@
 
 ## Day 5 · 선택과 상태 복구
 
-**12/11 금　·　⬜ 미완료　·　목표 0/4**
+**12/11 금　·　✅ 완료　·　목표 4/4**
 
-필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+필수 **2/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [연산자 끼워넣기](https://www.acmicpc.net/problem/14888) | — |
-| ⬜ | 필수 | 프로그래머스 | [피로도](https://school.programmers.co.kr/learn/courses/30/lessons/87946) | — |
-| ⬜ | 후보 | 백준 | [암호 만들기](https://www.acmicpc.net/problem/1759) | — |
-| ⬜ | 후보 | LeetCode | [Letter Combinations Of A Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | — |
-| ⬜ | 후보 | 백준 | [도영이가 만든 맛있는 음식](https://www.acmicpc.net/problem/2961) | — |
+| ✅ | 필수 | 백준 | [연산자 끼워넣기](https://www.acmicpc.net/problem/14888) | [코드](Solutions/Day05/BOJ_14888.cpp) |
+| ✅ | 필수 | 프로그래머스 | [피로도](https://school.programmers.co.kr/learn/courses/30/lessons/87946) | [코드](Solutions/Day05/PG_87946.cpp) |
+| ✅ | 후보 | 백준 | [암호 만들기](https://www.acmicpc.net/problem/1759) | [코드](Solutions/Day05/BOJ_1759.cpp) |
+| ✅ | 후보 | LeetCode | [Letter Combinations Of A Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | [코드](Solutions/Day05/LC_letter_combinations_of_a_phone_number.cpp) |
+| ✅ | 후보 | 백준 | [도영이가 만든 맛있는 음식](https://www.acmicpc.net/problem/2961) | [코드](Solutions/Day05/BOJ_2961.cpp) |
 
 <a id="day-6"></a>
 
