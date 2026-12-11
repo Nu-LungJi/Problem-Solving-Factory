@@ -934,5 +934,44 @@
     "name": "BOJ_2961",
     "id": "Week02/Day05/BOJ_2961",
     "date": "2026-12-11"
+  },
+  {
+    "title": "Transpose Matrix",
+    "url": "https://leetcode.com/problems/transpose-matrix/",
+    "platform": "LC",
+    "key": "LC_transpose_matrix",
+    "type": "extra",
+    "week": 1,
+    "day": 0,
+    "slot": null,
+    "name": "LC_transpose_matrix",
+    "id": "Week01/Extra/LC_transpose_matrix",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Move Zeroes",
+    "url": "https://leetcode.com/problems/move-zeroes/",
+    "platform": "LC",
+    "key": "LC_move_zeroes",
+    "type": "extra",
+    "week": 1,
+    "day": 0,
+    "slot": null,
+    "name": "LC_move_zeroes",
+    "id": "Week01/Extra/LC_move_zeroes",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "행렬의 덧셈",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12950",
+    "platform": "PG",
+    "key": "PG_12950",
+    "type": "extra",
+    "week": 1,
+    "day": 0,
+    "slot": null,
+    "name": "PG_12950",
+    "id": "Week01/Extra/PG_12950",
+    "date": "2026-12-11"
   }
 ]
