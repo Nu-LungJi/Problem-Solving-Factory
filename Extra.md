@@ -13,9 +13,9 @@
 - [x] 백준 · [카드 역배치](https://www.acmicpc.net/problem/10804)
 - [x] 백준 · [최댓값](https://www.acmicpc.net/problem/2566)
 - [x] 백준 · [행렬 덧셈](https://www.acmicpc.net/problem/2738)
-- [ ] LeetCode · [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/)
-- [ ] LeetCode · [Move Zeroes](https://leetcode.com/problems/move-zeroes/)
-- [ ] 프로그래머스 · [행렬의 덧셈](https://school.programmers.co.kr/learn/courses/30/lessons/12950)
+- [x] LeetCode · [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/)
+- [x] LeetCode · [Move Zeroes](https://leetcode.com/problems/move-zeroes/)
+- [x] 프로그래머스 · [행렬의 덧셈](https://school.programmers.co.kr/learn/courses/30/lessons/12950)
 
 ## 문자열 처리
 
