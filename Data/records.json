@@ -869,5 +869,70 @@
     "name": "BOJ_10804",
     "id": "Week01/Extra/BOJ_10804",
     "date": "2026-12-10"
+  },
+  {
+    "title": "연산자 끼워넣기",
+    "url": "https://www.acmicpc.net/problem/14888",
+    "platform": "BOJ",
+    "key": "BOJ_14888",
+    "type": "required",
+    "week": 2,
+    "day": 5,
+    "slot": null,
+    "name": "BOJ_14888",
+    "id": "Week02/Day05/BOJ_14888",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "피로도",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/87946",
+    "platform": "PG",
+    "key": "PG_87946",
+    "type": "required",
+    "week": 2,
+    "day": 5,
+    "slot": null,
+    "name": "PG_87946",
+    "id": "Week02/Day05/PG_87946",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "암호 만들기",
+    "url": "https://www.acmicpc.net/problem/1759",
+    "platform": "BOJ",
+    "key": "BOJ_1759",
+    "type": "optional",
+    "week": 2,
+    "day": 5,
+    "slot": null,
+    "name": "BOJ_1759",
+    "id": "Week02/Day05/BOJ_1759",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Letter Combinations Of A Phone Number",
+    "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+    "platform": "LC",
+    "key": "LC_letter_combinations_of_a_phone_number",
+    "type": "optional",
+    "week": 2,
+    "day": 5,
+    "slot": null,
+    "name": "LC_letter_combinations_of_a_phone_number",
+    "id": "Week02/Day05/LC_letter_combinations_of_a_phone_number",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "도영이가 만든 맛있는 음식",
+    "url": "https://www.acmicpc.net/problem/2961",
+    "platform": "BOJ",
+    "key": "BOJ_2961",
+    "type": "optional",
+    "week": 2,
+    "day": 5,
+    "slot": null,
+    "name": "BOJ_2961",
+    "id": "Week02/Day05/BOJ_2961",
+    "date": "2026-12-11"
   }
 ]
