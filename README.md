@@ -92,17 +92,17 @@
 
 ## Day 6 · 가지치기
 
-**12/12 토　·　⬜ 미완료　·　목표 0/4**
+**12/12 토　·　✅ 완료　·　목표 4/4**
 
-필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+필수 **2/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [N-Queen](https://www.acmicpc.net/problem/9663) | — |
-| ⬜ | 필수 | LeetCode | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | — |
-| ⬜ | 후보 | 백준 | [스타트와 링크](https://www.acmicpc.net/problem/14889) | — |
-| ⬜ | 후보 | 백준 | [부등호](https://www.acmicpc.net/problem/2529) | — |
-| ⬜ | 후보 | LeetCode | [Combination Sum](https://leetcode.com/problems/combination-sum/) | — |
+| ✅ | 필수 | 백준 | [N-Queen](https://www.acmicpc.net/problem/9663) | [코드](Solutions/Day06/BOJ_9663.cpp) |
+| ✅ | 필수 | LeetCode | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | [코드](Solutions/Day06/LC_generate_parentheses.cpp) |
+| ✅ | 후보 | 백준 | [스타트와 링크](https://www.acmicpc.net/problem/14889) | [코드](Solutions/Day06/BOJ_14889.cpp) |
+| ✅ | 후보 | 백준 | [부등호](https://www.acmicpc.net/problem/2529) | [코드](Solutions/Day06/BOJ_2529.cpp) |
+| ✅ | 후보 | LeetCode | [Combination Sum](https://leetcode.com/problems/combination-sum/) | [코드](Solutions/Day06/LC_combination_sum.cpp) |
 
 <a id="day-7"></a>
 
