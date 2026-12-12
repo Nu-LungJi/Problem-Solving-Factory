@@ -2,7 +2,7 @@
 
 [주차 체크리스트](README.md) · 주간 목표와 별도로, 원하는 날 다시 열어 풀 수 있습니다.
 
-- [ ] 01 · LeetCode · [Combination Sum Ii](https://leetcode.com/problems/combination-sum-ii/)
+- [x] 01 · LeetCode · [Combination Sum Ii](https://leetcode.com/problems/combination-sum-ii/)
 - [ ] 02 · LeetCode · [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/)
 - [ ] 03 · LeetCode · [Restore Ip Addresses](https://leetcode.com/problems/restore-ip-addresses/)
 - [ ] 04 · LeetCode · [Word Search](https://leetcode.com/problems/word-search/)
@@ -43,8 +43,8 @@
 - [ ] 39 · LeetCode · [Find The K Th Lexicographical String Of All Happy Strings Of Length N](https://leetcode.com/problems/find-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/)
 - [ ] 40 · LeetCode · [Word Break Ii](https://leetcode.com/problems/word-break-ii/)
 - [ ] 41 · LeetCode · [Kth Symbol In Grammar](https://leetcode.com/problems/kth-symbol-in-grammar/)
-- [ ] 42 · 백준 · [N과 M (6)](https://www.acmicpc.net/problem/15655)
-- [ ] 43 · 백준 · [N과 M (7)](https://www.acmicpc.net/problem/15656)
+- [x] 42 · 백준 · [N과 M (6)](https://www.acmicpc.net/problem/15655)
+- [x] 43 · 백준 · [N과 M (7)](https://www.acmicpc.net/problem/15656)
 - [ ] 44 · 백준 · [N과 M (8)](https://www.acmicpc.net/problem/15657)
 - [ ] 45 · 백준 · [N과 M (10)](https://www.acmicpc.net/problem/15664)
 - [ ] 46 · 백준 · [N과 M (11)](https://www.acmicpc.net/problem/15665)
