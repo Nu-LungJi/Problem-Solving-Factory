@@ -973,5 +973,70 @@
     "name": "PG_12950",
     "id": "Week01/Extra/PG_12950",
     "date": "2026-12-11"
+  },
+  {
+    "title": "N-Queen",
+    "url": "https://www.acmicpc.net/problem/9663",
+    "platform": "BOJ",
+    "key": "BOJ_9663",
+    "type": "required",
+    "week": 2,
+    "day": 6,
+    "slot": null,
+    "name": "BOJ_9663",
+    "id": "Week02/Day06/BOJ_9663",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Generate Parentheses",
+    "url": "https://leetcode.com/problems/generate-parentheses/",
+    "platform": "LC",
+    "key": "LC_generate_parentheses",
+    "type": "required",
+    "week": 2,
+    "day": 6,
+    "slot": null,
+    "name": "LC_generate_parentheses",
+    "id": "Week02/Day06/LC_generate_parentheses",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "스타트와 링크",
+    "url": "https://www.acmicpc.net/problem/14889",
+    "platform": "BOJ",
+    "key": "BOJ_14889",
+    "type": "optional",
+    "week": 2,
+    "day": 6,
+    "slot": null,
+    "name": "BOJ_14889",
+    "id": "Week02/Day06/BOJ_14889",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "부등호",
+    "url": "https://www.acmicpc.net/problem/2529",
+    "platform": "BOJ",
+    "key": "BOJ_2529",
+    "type": "optional",
+    "week": 2,
+    "day": 6,
+    "slot": null,
+    "name": "BOJ_2529",
+    "id": "Week02/Day06/BOJ_2529",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Combination Sum",
+    "url": "https://leetcode.com/problems/combination-sum/",
+    "platform": "LC",
+    "key": "LC_combination_sum",
+    "type": "optional",
+    "week": 2,
+    "day": 6,
+    "slot": null,
+    "name": "LC_combination_sum",
+    "id": "Week02/Day06/LC_combination_sum",
+    "date": "2026-12-12"
   }
 ]
