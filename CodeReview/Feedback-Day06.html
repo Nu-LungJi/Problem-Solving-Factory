@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>조합의 중복을 어디서 막을까 | PSFactory</title><style>
+  :root { color-scheme: dark; background: #101010; color: #f4f4f4; font: 16px/1.6 "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif; }
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; }
+  .masthead { position: relative; isolation: isolate; overflow: hidden; border-bottom: 1px solid #303030; }
+  .masthead::before, .masthead::after { content: ""; position: absolute; z-index: -1; pointer-events: none; width: 110%; height: 300%; border: 1px solid #383838; border-radius: 52%; transform: rotate(-13deg); }
+  .masthead::before { top: 53%; left: 48%; background: linear-gradient(155deg, #252525, #111 37%); }
+  .masthead::after { top: 75%; left: 34%; background: #141414; }
+  .wrap { width: min(100% - 64px, 1160px); margin-inline: auto; }
+  .brand { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding-top: 1.55rem; font-weight: 700; }
+  .week, .problem { color: #bbb; font-size: .8rem; letter-spacing: .12em; }
+  .heading { padding-block: 1.7rem 2rem; }
+  .problem { display: flex; align-items: center; gap: .6rem; margin: 0 0 .2rem; font-weight: 700; }
+  .problem::before { content: ""; width: 1.55rem; border-top: 1px solid #aaa; }
+  h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.2; letter-spacing: -.045em; }
+  .comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.45rem; padding-block: 1.4rem 1rem; }
+  summary { display: flex; align-items: center; justify-content: space-between; gap: .7rem; min-height: 2.1rem; margin-bottom: .65rem; list-style: none; cursor: pointer; font-size: 1.08rem; font-weight: 700; }
+  summary::-webkit-details-marker { display: none; }
+  .toggle { display: inline-flex; align-items: center; gap: .55rem; border: 1px solid #747474; border-radius: 999px; padding: .2rem .75rem; font-size: .78rem; white-space: nowrap; }
+  .improved .toggle { color: #111; border-color: #f2f2f2; background: #f2f2f2; }
+  .chevron { width: .4rem; height: .4rem; border: solid currentColor; border-width: 0 1px 1px 0; transform: translateY(-2px) rotate(45deg); }
+  details[open] .chevron { transform: translateY(2px) rotate(225deg); }
+  details:not([open]) .open-label, details[open] .closed-label { display: none; }
+  summary:focus-visible, .code-box:focus-visible, a:focus-visible { outline: 2px solid #eee; outline-offset: 3px; border-radius: 5px; }
+  .code-box { height: 17rem; overflow: auto; overscroll-behavior: contain; scrollbar-gutter: stable; scrollbar-color: #777 #202020; border: 1px solid #3b3b3b; border-radius: 10px; background: #191919; }
+  .code-content { display: flex; align-items: stretch; min-width: max-content; min-height: 100%; padding-block: .65rem; font: .875rem/1.68 Consolas, "Liberation Mono", monospace; }
+  .line-numbers { flex: 0 0 2.8rem; padding-inline: .65rem .6rem; border-right: 1px solid #3a3a3a; color: #adadad; text-align: right; white-space: pre; user-select: none; }
+  pre { margin: 0; padding-inline: .85rem 1rem; font: inherit; }
+  code { font: inherit; }
+  .notes { margin-top: 1rem; }
+  .notes h2 { margin: 0; font-size: 1rem; }
+  .notes p { margin: .35rem 0 .85rem; color: #d0d0d0; font-size: .9rem; }
+  .metrics { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .55rem; margin: 0; }
+  .metrics > div { padding: .52rem .68rem; background: #1b1b1b; border: 1px solid #3e3e3e; border-radius: 8px; }
+  dt { color: #bbb; font-size: .77rem; font-weight: 700; }
+  dd { display: flex; gap: .3rem .55rem; align-items: baseline; flex-wrap: wrap; margin: .12rem 0 0; }
+  dd strong { font-size: 1.12rem; }
+  dd span { font-size: .77rem; color: #ccc; }
+  .improved .space { background: #f2f2f2; color: #111; border-color: #f2f2f2; }
+  .improved .space :is(dt, dd span) { color: #363636; }
+  footer { border-top: 1px solid #363636; padding-block: .72rem 1.25rem; color: #bbb; font-size: .8rem; }
+  a { color: inherit; text-underline-offset: .22em; }
+  @media (max-width: 780px) { .wrap { width: min(100% - 34px, 600px); } .comparison { grid-template-columns: 1fr; gap: 1.65rem; } .heading { padding-block: 1.2rem 1.55rem; } }
+
+  .masthead .heading { padding-bottom: 1.35rem; }
+  .index { padding: 1.15rem 0 1.4rem; }
+  .index ul { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .5rem; }
+  .index a { display: block; padding: .55rem .8rem; height: 100%; background: #191919; border: 1px solid #383838; border-radius: 7px; text-decoration: none; font-size: .89rem; }
+  .index a:hover { background: #262626; color: #fff; }
+  .index a span { display: block; color: #b9b9b9; font-size: .7rem; }
+  .reading-note { margin: .8rem 0 0; color: #b9b9b9; font-size: .8rem; }
+  .problem-section { border-top: 1px solid #383838; padding: 1.8rem 0 2rem; scroll-margin-top: .8rem; }
+  .source { color: #ccc; font-size: .8rem; font-weight: 700; }
+  .source:hover { color: #fff; }
+  .problem-head h2 { margin: .24rem 0 0; line-height: 1.25; font-size: clamp(1.55rem, 4vw, 2.35rem); letter-spacing: -.035em; }
+  .comparison { padding-bottom: 0; }
+  .notes h3 { margin: 0; font-size: 1rem; }
+  .code-box { max-height: 17rem; height: auto; }
+  details:not([open]) summary { margin-bottom: 0; }
+  @media (max-width: 780px) { .index ul { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+
+  .index .no-improvement { background: #f2f2f2; color: #171717; border-color: #f2f2f2; }
+  
+  .index .no-improvement span { color: #474747; }
+  .index .no-improvement .card-status { margin-top: .25rem; font-weight: 700; }
+
+.index .no-improvement { display: block; height: 100%; padding: .55rem .8rem;
+  border: 1px solid #f2f2f2; border-radius: 7px; font-size: .89rem; }
+.index .no-improvement span { display: block; font-size: .7rem; }
+.code-box { overscroll-behavior: contain; }
+
+  .day-nav { display:flex; flex-wrap:wrap; gap:.45rem; margin: .95rem 0 .3rem; }
+  .day-nav a { padding:.2rem .62rem; border:1px solid #555; border-radius:6px; font-size:.8rem; text-decoration:none; }
+  .day-nav [aria-current] { color:#151515; background:#f4f4f4; border-color:#f4f4f4; font-weight:700; }
+  .supplement { margin:.45rem 0 .15rem; padding:.8rem .95rem; border:1px solid #a8a8a8; border-radius:8px; background:#1c1c1c; }
+  .supplement a { font-weight:700; }
+  .symbol { margin:.65rem 0 0; color:#bbb; font-size:.8rem; }
+  .study { padding:1.25rem 0 2rem; }
+  .study section { border-top:1px solid #383838; padding:1rem 0 1.35rem; scroll-margin-top:1rem; }
+  .study h2 { font-size:1.4rem; margin:.25rem 0 .65rem; }
+  .study h3 { margin:1rem 0 .3rem; }
+  .study p,.study li { max-width:82ch; }
+  .study p { margin:.45rem 0; }
+  .study pre { background:#1d1d1d; border:1px solid #383838; border-radius:6px; overflow:auto; padding:.75rem; margin:.55rem 0; }
+  .study p code,.study td code,.study li code { font-family:Consolas,monospace; color:#fff; }
+  .table-wrap { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; font-size:.91rem; }
+  th,td { border-bottom:1px solid #3a3a3a; padding:.55rem; text-align:left; vertical-align:top; }
+  th { background:#232323; }
+  .study details { margin:.65rem 0; padding:.65rem .8rem; border:1px solid #444; border-radius:6px; }
+  .study details summary { display:list-item; list-style:revert; margin:0; font-size:1rem; }
+</style></head><body id="top">
+<header class="masthead"><div class="wrap"><div class="brand"><span>PSFactory</span><span class="week">WEEK 02 / DAY 06</span></div>
+<div class="heading"><p class="problem">DAY 06</p><h1>조합의 중복을 어디서 막을까</h1></div></div></header>
+<div class="wrap"><nav class="day-nav" aria-label="일차 이동"><a href="CodeReview-Day01.html">Day01</a><a href="CodeReview-Day02.html">Day02</a><a href="CodeReview-Day03.html">Day03</a><a href="CodeReview-Day04.html">Day04</a><a href="CodeReview-Day05.html">Day05</a><a href="CodeReview-Day06.html">Day06</a><a href="Feedback-Day06.html" aria-current="page">Day06 보충 피드백</a></nav></div>
+<main class="wrap study">
+<nav class="day-nav" aria-label="보충 피드백 목차"><a href="#rules">중복 제거 규칙</a><a href="#trace">[1, 1, 2] 추적</a><a href="#day06">Day06 문제별 피드백</a><a href="#practice">다시 풀기</a></nav>
+
+<section id="rules"><h2>1. 무엇이 같으면 같은 답인지 먼저 정하기</h2>
+<p><strong>인덱스를 다시 쓸 수 있는지, 답의 순서가 중요한지, 입력에 같은 값이 들어오는지</strong>를 구분하면 중복을 어디서 막을지 정할 수 있어요.</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">조건</th><th scope="col">선택 규칙</th><th scope="col">내 풀이에서 확인</th></tr></thead><tbody>
+<tr><td>순서 없이 각 인덱스 한 번</td><td>재귀에 <code>i + 1</code></td><td><a href="CodeReview-Day03.html#boj-15650">15650</a>에서 [1,2]와 [2,1] 중 [1,2]만 생성</td></tr>
+<tr><td>순서 없이 같은 후보 재사용 허용</td><td>재귀에 <code>i</code></td><td><a href="CodeReview-Day06.html#lc-combination-sum">Combination Sum</a>에서 [2,2,3] 허용</td></tr>
+<tr><td>같은 값이 있는 부분집합</td><td>정렬 + <code>i &gt; start &amp;&amp; a[i] == a[i-1]</code></td><td><a href="https://leetcode.com/problems/subsets-ii/">Subsets II</a> 원본이 이미 이 규칙을 적용</td></tr>
+<tr><td>같은 값이 있는 순열</td><td>정렬 + <code>used[i]</code> + 현재 깊이에서 이미 시도한 값 건너뛰기</td><td><a href="CodeReview-Day04.html#boj-15663">15663</a>의 <code>set</code>을 생성 전 중복 제거로 교체</td></tr>
+<tr><td>값이 같아도 인덱스가 다르면 별도 정답</td><td><code>i + 1</code>로 순서만 고정하고 같은 값은 건너뛰지 않기</td><td><a href="https://www.acmicpc.net/problem/1182">1182</a>에서 [1,1], 목표 1의 정답은 2</td></tr>
+<tr><td>선택 집합과 그 여집합이 같은 답</td><td>기준 원소 하나를 한쪽에 고정</td><td><a href="CodeReview-Day06.html#boj-14889">14889</a>에서 0번을 한 팀에 고정</td></tr>
+</tbody></table></div></section>
+
+<section id="trace"><h2>2. [1₀, 1₁, 2₂]에서 두 개 고르기</h2>
+<p>아래 첨자는 인덱스예요. <code>start</code>가 0인 처음 깊이에서 <code>1₁</code>을 첫 값으로 시도하면 <code>1₀</code>에서 이미 만든 [1,2]가 다시 나와요. 그래서 첫 깊이의 두 번째 1을 건너뛰어요.</p>
+<pre>path=[]  start=0
+  i=0, 1₀ 선택 → path=[1], start=1
+    i=1, 1₁ 선택 → [1,1]  (i == start라서 허용)
+    i=2, 2₂ 선택 → [1,2]
+  i=1, 1₁ 건너뜀          (i &gt; start이고 직전 값과 같음)
+  i=2, 2₂ 선택 → 다음 인덱스 없음</pre>
+<p><strong>[1,1]은 유효해요.</strong> 같은 값의 서로 다른 카드 두 장을 썼기 때문이에요. <code>i &gt; 0</code>으로 검사하면 아래 깊이의 첫 번째 1까지 지워버려요.</p>
+<h3>순열에서는 검사 기준이 달라져요</h3>
+<p>순열은 다음 깊이도 배열 처음부터 볼 수 있어서 <code>start</code> 대신 <code>used</code>를 써요. 먼저 사용한 인덱스를 걸러내고, 그 깊이의 지역 변수 <code>previous</code>로 같은 값을 두 번 시도하지 않아요. [1,1], [1,2], [2,1]은 각각 한 번만 나와요.</p>
+<pre>if (used[i] || previous == values[i]) continue;
+previous = values[i];  // 사용할 수 있는 후보를 실제로 시도할 때만 기록</pre>
+<p><code>previous</code>를 재귀 함수 밖에 두면 부모와 자식이 같은 값을 공유해서 [1,1]을 잃을 수 있어요.</p>
+</section>
+
+<section id="day06"><h2>3. Day06 문제별로 다시 볼 지점</h2>
+<h3><a href="CodeReview-Day06.html#boj-14889">14889 · 스타트와 링크</a></h3>
+<p>0번을 고정했으니 팀 A와 B를 맞바꾸는 중복은 이미 해결했어요. 남은 문제는 초기값이에요. N=4에서 1·2·3번 선수끼리의 능력치가 방향마다 100이고, 4번이 낀 쌍은 방향마다 1이면 어떤 분할이든 차이는 <strong>200 − 2 = 198</strong>이에요. 초기값이 100이면 100을 출력해요.</p>
+<pre>4
+0 100 100 1
+100 0 100 1
+100 100 0 1
+1 1 1 0
+기대 출력: 198</pre>
+<p>두 팀의 차이만 필요하면 각 선수의 가중치를 미리 만들 수 있어요. 선택한 팀에 속한 가중치를 더하면 내부 쌍은 두 번, 교차 쌍은 한 번 들어가요. 모든 쌍의 합을 한 번 빼면 <code>내부 A − 내부 B</code>가 남아요.</p>
+
+<h3><a href="CodeReview-Day06.html#boj-2529">2529 · 부등호</a></h3>
+<p>첫 부등호가 &lt;인데 접두사가 93이면 이후에 뭘 붙여도 살아날 수 없어요. 숫자를 추가할 때 직전 부등호만 검사하고 바로 돌아가세요. 오름차순 DFS 첫 답과 내림차순 DFS 첫 답을 각각 얻으면 결과 배열도 필요 없어요. <code>0 &lt; 1</code>을 나타내는 최솟값 <code>01</code>은 문자열로 유지하세요.</p>
+
+<h3><a href="CodeReview-Day06.html#boj-9663">9663 · N-Queen</a></h3>
+<p>한 행에 퀸 하나를 놓으므로 행 사용 여부는 재귀 깊이가 담당해요. 열은 <code>col</code>, 대각선은 <code>r+c</code>와 <code>r−c+N−1</code>로 표시하세요. 예를 들어 (0,1)과 (1,0)은 합이 1이라 같은 대각선이에요. N=1 → 1, N=4 → 2, N=8 → 92로 복구 동작을 점검할 수 있어요.</p>
+
+<h3><a href="CodeReview-Day06.html#lc-combination-sum">Combination Sum</a></h3>
+<p>후보는 서로 다르고 각 후보를 반복해서 쓸 수 있어요. <code>[2,3,6,7]</code>, 목표 7에서 2를 고른 뒤 같은 인덱스에서 다시 시작해야 [2,2,3]이 나와요. 3을 먼저 고른 가지는 앞선 2로 돌아가지 않으므로 [3,2,2]를 다시 만들지 않아요. <a href="https://leetcode.com/problems/combination-sum-ii/">Combination Sum II</a>라면 인덱스 재사용이 금지되므로 <code>i+1</code>을 넘기고, 입력의 중복 값은 같은 깊이에서 건너뛰어요.</p>
+
+<h3><a href="CodeReview-Day06.html#lc-generate-parentheses">Generate Parentheses</a></h3>
+<p>기존의 <code>Back &gt; Front</code>는 남은 개수로 쓴 조건이에요. 사용한 개수로 쓰면 <code>close &lt; open</code>이 돼요. 중복 제거보다 잘못된 접두사를 거르는 문제가 핵심이에요. <code>()</code> 다음에 닫는 괄호를 붙이면 <code>())</code>가 되어 즉시 탈락해요.</p>
+</section>
+
+<section id="practice"><h2>4. 다시 풀면서 확인하기</h2>
+<ol><li>15663에서 <code>set</code>을 지우고 같은 깊이 중복을 막아보세요.</li><li>Combination Sum에서 다음 시작을 <code>i</code>와 <code>i+1</code>으로 바꿔 결과를 비교하세요.</li><li>14889는 위 반례를 넣어보고, 2529는 부등호를 붙이는 순간 검사하도록 바꿔보세요.</li></ol>
+<details><summary>자가 점검 1 · [1,1,2]로 만든 길이 2의 수열에는 무엇이 들어갈까?</summary><p>[1,1], [1,2], [2,1]이에요. [2,2]는 2가 한 장이라 불가능해요.</p></details>
+<details><summary>자가 점검 2 · [2,3], 목표 7에서 i+1을 넘기면 어떤 답이 빠질까?</summary><p>[2,2,3]이 빠져요. 첫 2를 고른 뒤 2의 인덱스를 다시 사용할 수 없기 때문이에요.</p></details>
+<details><summary>자가 점검 3 · 2529에서 부등호 하나가 &lt;일 때 최댓값과 최솟값은?</summary><p>최댓값은 <code>89</code>, 최솟값은 <code>01</code>이에요. 문자열로 저장하면 앞의 0이 유지돼요.</p></details>
+</section></main>
+
+<footer class="wrap"><a href="#top">맨 위로</a></footer></body></html>

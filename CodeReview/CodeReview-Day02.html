@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>순열과 방문 표시 | PSFactory</title><style>
+  :root { color-scheme: dark; background: #101010; color: #f4f4f4; font: 16px/1.6 "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif; }
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; }
+  .masthead { position: relative; isolation: isolate; overflow: hidden; border-bottom: 1px solid #303030; }
+  .masthead::before, .masthead::after { content: ""; position: absolute; z-index: -1; pointer-events: none; width: 110%; height: 300%; border: 1px solid #383838; border-radius: 52%; transform: rotate(-13deg); }
+  .masthead::before { top: 53%; left: 48%; background: linear-gradient(155deg, #252525, #111 37%); }
+  .masthead::after { top: 75%; left: 34%; background: #141414; }
+  .wrap { width: min(100% - 64px, 1160px); margin-inline: auto; }
+  .brand { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding-top: 1.55rem; font-weight: 700; }
+  .week, .problem { color: #bbb; font-size: .8rem; letter-spacing: .12em; }
+  .heading { padding-block: 1.7rem 2rem; }
+  .problem { display: flex; align-items: center; gap: .6rem; margin: 0 0 .2rem; font-weight: 700; }
+  .problem::before { content: ""; width: 1.55rem; border-top: 1px solid #aaa; }
+  h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.2; letter-spacing: -.045em; }
+  .comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.45rem; padding-block: 1.4rem 1rem; }
+  summary { display: flex; align-items: center; justify-content: space-between; gap: .7rem; min-height: 2.1rem; margin-bottom: .65rem; list-style: none; cursor: pointer; font-size: 1.08rem; font-weight: 700; }
+  summary::-webkit-details-marker { display: none; }
+  .toggle { display: inline-flex; align-items: center; gap: .55rem; border: 1px solid #747474; border-radius: 999px; padding: .2rem .75rem; font-size: .78rem; white-space: nowrap; }
+  .improved .toggle { color: #111; border-color: #f2f2f2; background: #f2f2f2; }
+  .chevron { width: .4rem; height: .4rem; border: solid currentColor; border-width: 0 1px 1px 0; transform: translateY(-2px) rotate(45deg); }
+  details[open] .chevron { transform: translateY(2px) rotate(225deg); }
+  details:not([open]) .open-label, details[open] .closed-label { display: none; }
+  summary:focus-visible, .code-box:focus-visible, a:focus-visible { outline: 2px solid #eee; outline-offset: 3px; border-radius: 5px; }
+  .code-box { height: 17rem; overflow: auto; overscroll-behavior: contain; scrollbar-gutter: stable; scrollbar-color: #777 #202020; border: 1px solid #3b3b3b; border-radius: 10px; background: #191919; }
+  .code-content { display: flex; align-items: stretch; min-width: max-content; min-height: 100%; padding-block: .65rem; font: .875rem/1.68 Consolas, "Liberation Mono", monospace; }
+  .line-numbers { flex: 0 0 2.8rem; padding-inline: .65rem .6rem; border-right: 1px solid #3a3a3a; color: #adadad; text-align: right; white-space: pre; user-select: none; }
+  pre { margin: 0; padding-inline: .85rem 1rem; font: inherit; }
+  code { font: inherit; }
+  .notes { margin-top: 1rem; }
+  .notes h2 { margin: 0; font-size: 1rem; }
+  .notes p { margin: .35rem 0 .85rem; color: #d0d0d0; font-size: .9rem; }
+  .metrics { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .55rem; margin: 0; }
+  .metrics > div { padding: .52rem .68rem; background: #1b1b1b; border: 1px solid #3e3e3e; border-radius: 8px; }
+  dt { color: #bbb; font-size: .77rem; font-weight: 700; }
+  dd { display: flex; gap: .3rem .55rem; align-items: baseline; flex-wrap: wrap; margin: .12rem 0 0; }
+  dd strong { font-size: 1.12rem; }
+  dd span { font-size: .77rem; color: #ccc; }
+  .improved .space { background: #f2f2f2; color: #111; border-color: #f2f2f2; }
+  .improved .space :is(dt, dd span) { color: #363636; }
+  footer { border-top: 1px solid #363636; padding-block: .72rem 1.25rem; color: #bbb; font-size: .8rem; }
+  a { color: inherit; text-underline-offset: .22em; }
+  @media (max-width: 780px) { .wrap { width: min(100% - 34px, 600px); } .comparison { grid-template-columns: 1fr; gap: 1.65rem; } .heading { padding-block: 1.2rem 1.55rem; } }
+
+  .masthead .heading { padding-bottom: 1.35rem; }
+  .index { padding: 1.15rem 0 1.4rem; }
+  .index ul { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .5rem; }
+  .index a { display: block; padding: .55rem .8rem; height: 100%; background: #191919; border: 1px solid #383838; border-radius: 7px; text-decoration: none; font-size: .89rem; }
+  .index a:hover { background: #262626; color: #fff; }
+  .index a span { display: block; color: #b9b9b9; font-size: .7rem; }
+  .reading-note { margin: .8rem 0 0; color: #b9b9b9; font-size: .8rem; }
+  .problem-section { border-top: 1px solid #383838; padding: 1.8rem 0 2rem; scroll-margin-top: .8rem; }
+  .source { color: #ccc; font-size: .8rem; font-weight: 700; }
+  .source:hover { color: #fff; }
+  .problem-head h2 { margin: .24rem 0 0; line-height: 1.25; font-size: clamp(1.55rem, 4vw, 2.35rem); letter-spacing: -.035em; }
+  .comparison { padding-bottom: 0; }
+  .notes h3 { margin: 0; font-size: 1rem; }
+  .code-box { max-height: 17rem; height: auto; }
+  details:not([open]) summary { margin-bottom: 0; }
+  @media (max-width: 780px) { .index ul { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+
+  .index .no-improvement { background: #f2f2f2; color: #171717; border-color: #f2f2f2; }
+  
+  .index .no-improvement span { color: #474747; }
+  .index .no-improvement .card-status { margin-top: .25rem; font-weight: 700; }
+
+.index .no-improvement { display: block; height: 100%; padding: .55rem .8rem;
+  border: 1px solid #f2f2f2; border-radius: 7px; font-size: .89rem; }
+.index .no-improvement span { display: block; font-size: .7rem; }
+.code-box { overscroll-behavior: contain; }
+
+  .day-nav { display:flex; flex-wrap:wrap; gap:.45rem; margin: .95rem 0 .3rem; }
+  .day-nav a { padding:.2rem .62rem; border:1px solid #555; border-radius:6px; font-size:.8rem; text-decoration:none; }
+  .day-nav [aria-current] { color:#151515; background:#f4f4f4; border-color:#f4f4f4; font-weight:700; }
+  .supplement { margin:.45rem 0 .15rem; padding:.8rem .95rem; border:1px solid #a8a8a8; border-radius:8px; background:#1c1c1c; }
+  .supplement a { font-weight:700; }
+  .symbol { margin:.65rem 0 0; color:#bbb; font-size:.8rem; }
+  .study { padding:1.25rem 0 2rem; }
+  .study section { border-top:1px solid #383838; padding:1rem 0 1.35rem; scroll-margin-top:1rem; }
+  .study h2 { font-size:1.4rem; margin:.25rem 0 .65rem; }
+  .study h3 { margin:1rem 0 .3rem; }
+  .study p,.study li { max-width:82ch; }
+  .study p { margin:.45rem 0; }
+  .study pre { background:#1d1d1d; border:1px solid #383838; border-radius:6px; overflow:auto; padding:.75rem; margin:.55rem 0; }
+  .study p code,.study td code,.study li code { font-family:Consolas,monospace; color:#fff; }
+  .table-wrap { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; font-size:.91rem; }
+  th,td { border-bottom:1px solid #3a3a3a; padding:.55rem; text-align:left; vertical-align:top; }
+  th { background:#232323; }
+  .study details { margin:.65rem 0; padding:.65rem .8rem; border:1px solid #444; border-radius:6px; }
+  .study details summary { display:list-item; list-style:revert; margin:0; font-size:1rem; }
+</style></head><body id="top">
+<header class="masthead"><div class="wrap"><div class="brand"><span>PSFactory</span><span class="week">WEEK 02 / DAY 02</span></div>
+<div class="heading"><p class="problem">DAY 02</p><h1>순열과 방문 표시</h1></div></div></header>
+<div class="wrap"><nav class="day-nav" aria-label="일차 이동"><a href="CodeReview-Day01.html">Day01</a><a href="CodeReview-Day02.html" aria-current="page">Day02</a><a href="CodeReview-Day03.html">Day03</a><a href="CodeReview-Day04.html">Day04</a><a href="CodeReview-Day05.html">Day05</a><a href="CodeReview-Day06.html">Day06</a><a href="Feedback-Day06.html">Day06 보충 피드백</a></nav></div>
+<nav class="wrap index" aria-label="문제 목록"><ul><li><div class="no-improvement"><span>BOJ 15649</span>N과 M (1)<span class="card-status">개선 사항 없음</span></div></li><li><div class="no-improvement"><span>LeetCode</span>Permutations<span class="card-status">개선 사항 없음</span></div></li><li><a href="#boj-10819"><span>BOJ 10819</span>차이를 최대로</a></li><li><div class="no-improvement"><span>BOJ 10974</span>모든 순열<span class="card-status">개선 사항 없음</span></div></li><li><div class="no-improvement"><span>BOJ 15654</span>N과 M (5)<span class="card-status">개선 사항 없음</span></div></li></ul><p class="reading-note">비교용 BOJ 코드에서는 공통 입출력 설정을 생략했어요.</p></nav>
+<main class="wrap"><section class="problem-section" id="boj-10819" aria-labelledby="boj-10819-title">
+<header class="problem-head"><a class="source" href="https://www.acmicpc.net/problem/10819">BOJ 10819 · 문제 원문 <span aria-hidden="true">↗</span></a><h2 id="boj-10819-title">차이를 최대로</h2></header><div class="comparison"><article class="review">
+<details><summary><span>기존 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+<div class="code-box" tabindex="0" role="region" aria-label="기존 코드 스크롤 영역"><div class="code-content"><div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43</div><pre><code>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+
+int32_t MaxValue = -100;
+void Recur(std::vector&lt;int32_t&gt;&amp; vec, std::vector&lt;int32_t&gt;&amp; Comb,
+           std::vector&lt;bool&gt;&amp; Flags, int32_t N) {
+    if (Comb.size() == vec.size()) {
+        int32_t CurValue = 0;
+        for (int i = 1; i &lt; N; ++i) {
+            CurValue += std::abs(Comb[i-1] - Comb[i]);
+        }
+        MaxValue = std::max(CurValue, MaxValue);
+    }
+
+    for (int i = 0; i &lt; vec.size(); ++i) {
+        if (Flags[i]) {
+            Flags[i] = false;
+            Comb.push_back(vec[i]);
+
+            Recur(vec, Comb, Flags, N);
+
+            Comb.pop_back();
+            Flags[i] = true;
+        }
+    }
+}
+
+int main() {
+    int32_t N;
+    std::cin &gt;&gt; N;
+
+    std::vector&lt;int32_t&gt; vec(N);
+    std::vector&lt;int32_t&gt; Comb;
+    std::vector&lt;bool&gt; Flags(N, true);
+
+    for (int i = 0; i &lt; N; ++i) std::cin &gt;&gt; vec[i];
+
+    Recur(vec, Comb, Flags, N);
+
+    std::cout &lt;&lt; MaxValue;
+
+    return 0;
+}</code></pre></div></div></details>
+<section class="notes"><h3>기존 코드 리뷰</h3><p>같은 값이 든 인덱스를 바꿔도 같은 순열을 재방문해요. 완성될 때마다 인접 차이 합을 처음부터 계산해요.</p><dl class="metrics"><div><dt>시간 복잡도</dt><dd>O(N·N!)</dd></div>
+<div><dt>공간 복잡도</dt><dd>O(N), 입력 제외</dd></div></dl></section></article><article class="review improved">
+<details open><summary><span>개선된 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+<div class="code-box" tabindex="0" role="region" aria-label="개선된 코드 스크롤 영역"><div class="code-content"><div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22</div><pre><code>#include &lt;algorithm&gt;
+#include &lt;cstdlib&gt;
+#include &lt;iostream&gt;
+#include &lt;vector&gt;
+
+int main() {
+    int n;
+    std::cin &gt;&gt; n;
+    std::vector&lt;int&gt; values(n);
+    for (int&amp; value : values) std::cin &gt;&gt; value;
+    std::sort(values.begin(), values.end());
+
+    int best = 0;
+    do {
+        int sum = 0;
+        for (int i = 1; i &lt; n; ++i) {
+            sum += std::abs(values[i - 1] - values[i]);
+        }
+        best = std::max(best, sum);
+    } while (std::next_permutation(values.begin(), values.end()));
+    std::cout &lt;&lt; best &lt;&lt; &#x27;\n&#x27;;
+}</code></pre></div></div></details>
+<section class="notes"><h3>개선된 코드 설명</h3><p>정렬 후 next_permutation을 쓰면 같은 값으로 생기는 동일 순열을 한 번씩만 방문해요. 완성마다 합은 여전히 순회하므로 개선은 방문 수와 공간에 있어요.</p><dl class="metrics"><div><dt>시간 복잡도</dt><dd>O(N·U + N log N)</dd></div>
+<div><dt>공간 복잡도</dt><dd>정렬 스택 통상 O(log N)</dd></div></dl></section></article></div><p class="symbol">U: 중복을 제외한 순열의 수. 값이 모두 다르면 U=N!이고 시간 차수는 같아요.</p></section></main>
+<footer class="wrap"><a href="#top">맨 위로</a></footer></body></html>

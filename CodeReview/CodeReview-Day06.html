@@ -1,0 +1,917 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>가지치기와 탐색 최적화 | PSFactory</title><style>
+  :root { color-scheme: dark; background: #101010; color: #f4f4f4; font: 16px/1.6 "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif; }
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; }
+  .masthead { position: relative; isolation: isolate; overflow: hidden; border-bottom: 1px solid #303030; }
+  .masthead::before, .masthead::after { content: ""; position: absolute; z-index: -1; pointer-events: none; width: 110%; height: 300%; border: 1px solid #383838; border-radius: 52%; transform: rotate(-13deg); }
+  .masthead::before { top: 53%; left: 48%; background: linear-gradient(155deg, #252525, #111 37%); }
+  .masthead::after { top: 75%; left: 34%; background: #141414; }
+  .wrap { width: min(100% - 64px, 1160px); margin-inline: auto; }
+  .brand { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding-top: 1.55rem; font-weight: 700; }
+  .week, .problem { color: #bbb; font-size: .8rem; letter-spacing: .12em; }
+  .heading { padding-block: 1.7rem 2rem; }
+  .problem { display: flex; align-items: center; gap: .6rem; margin: 0 0 .2rem; font-weight: 700; }
+  .problem::before { content: ""; width: 1.55rem; border-top: 1px solid #aaa; }
+  h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.2; letter-spacing: -.045em; }
+  .comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.45rem; padding-block: 1.4rem 1rem; }
+  summary { display: flex; align-items: center; justify-content: space-between; gap: .7rem; min-height: 2.1rem; margin-bottom: .65rem; list-style: none; cursor: pointer; font-size: 1.08rem; font-weight: 700; }
+  summary::-webkit-details-marker { display: none; }
+  .toggle { display: inline-flex; align-items: center; gap: .55rem; border: 1px solid #747474; border-radius: 999px; padding: .2rem .75rem; font-size: .78rem; white-space: nowrap; }
+  .improved .toggle { color: #111; border-color: #f2f2f2; background: #f2f2f2; }
+  .chevron { width: .4rem; height: .4rem; border: solid currentColor; border-width: 0 1px 1px 0; transform: translateY(-2px) rotate(45deg); }
+  details[open] .chevron { transform: translateY(2px) rotate(225deg); }
+  details:not([open]) .open-label, details[open] .closed-label { display: none; }
+  summary:focus-visible, .code-box:focus-visible, a:focus-visible { outline: 2px solid #eee; outline-offset: 3px; border-radius: 5px; }
+  .code-box { height: 17rem; overflow: auto; overscroll-behavior: contain; scrollbar-gutter: stable; scrollbar-color: #777 #202020; border: 1px solid #3b3b3b; border-radius: 10px; background: #191919; }
+  .code-content { display: flex; align-items: stretch; min-width: max-content; min-height: 100%; padding-block: .65rem; font: .875rem/1.68 Consolas, "Liberation Mono", monospace; }
+  .line-numbers { flex: 0 0 2.8rem; padding-inline: .65rem .6rem; border-right: 1px solid #3a3a3a; color: #adadad; text-align: right; white-space: pre; user-select: none; }
+  pre { margin: 0; padding-inline: .85rem 1rem; font: inherit; }
+  code { font: inherit; }
+  .notes { margin-top: 1rem; }
+  .notes h2 { margin: 0; font-size: 1rem; }
+  .notes p { margin: .35rem 0 .85rem; color: #d0d0d0; font-size: .9rem; }
+  .metrics { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .55rem; margin: 0; }
+  .metrics > div { padding: .52rem .68rem; background: #1b1b1b; border: 1px solid #3e3e3e; border-radius: 8px; }
+  dt { color: #bbb; font-size: .77rem; font-weight: 700; }
+  dd { display: flex; gap: .3rem .55rem; align-items: baseline; flex-wrap: wrap; margin: .12rem 0 0; }
+  dd strong { font-size: 1.12rem; }
+  dd span { font-size: .77rem; color: #ccc; }
+  .improved .space { background: #f2f2f2; color: #111; border-color: #f2f2f2; }
+  .improved .space :is(dt, dd span) { color: #363636; }
+  footer { border-top: 1px solid #363636; padding-block: .72rem 1.25rem; color: #bbb; font-size: .8rem; }
+  a { color: inherit; text-underline-offset: .22em; }
+  @media (max-width: 780px) { .wrap { width: min(100% - 34px, 600px); } .comparison { grid-template-columns: 1fr; gap: 1.65rem; } .heading { padding-block: 1.2rem 1.55rem; } }
+
+  .masthead .heading { padding-bottom: 1.35rem; }
+  .index { padding: 1.15rem 0 1.4rem; }
+  .index ul { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .5rem; }
+  .index a { display: block; padding: .55rem .8rem; height: 100%; background: #191919; border: 1px solid #383838; border-radius: 7px; text-decoration: none; font-size: .89rem; }
+  .index a:hover { background: #262626; color: #fff; }
+  .index a span { display: block; color: #b9b9b9; font-size: .7rem; }
+  .reading-note { margin: .8rem 0 0; color: #b9b9b9; font-size: .8rem; }
+  .problem-section { border-top: 1px solid #383838; padding: 1.8rem 0 2rem; scroll-margin-top: .8rem; }
+  .source { color: #ccc; font-size: .8rem; font-weight: 700; }
+  .source:hover { color: #fff; }
+  .problem-head h2 { margin: .24rem 0 0; line-height: 1.25; font-size: clamp(1.55rem, 4vw, 2.35rem); letter-spacing: -.035em; }
+  .comparison { padding-bottom: 0; }
+  .notes h3 { margin: 0; font-size: 1rem; }
+  .code-box { max-height: 17rem; height: auto; }
+  details:not([open]) summary { margin-bottom: 0; }
+  @media (max-width: 780px) { .index ul { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+
+  .index .no-improvement { background: #f2f2f2; color: #171717; border-color: #f2f2f2; }
+  
+  .index .no-improvement span { color: #474747; }
+  .index .no-improvement .card-status { margin-top: .25rem; font-weight: 700; }
+
+.index .no-improvement { display: block; height: 100%; padding: .55rem .8rem;
+  border: 1px solid #f2f2f2; border-radius: 7px; font-size: .89rem; }
+.index .no-improvement span { display: block; font-size: .7rem; }
+.code-box { overscroll-behavior: contain; }
+
+  .day-nav { display:flex; flex-wrap:wrap; gap:.45rem; margin: .95rem 0 .3rem; }
+  .day-nav a { padding:.2rem .62rem; border:1px solid #555; border-radius:6px; font-size:.8rem; text-decoration:none; }
+  .day-nav [aria-current] { color:#151515; background:#f4f4f4; border-color:#f4f4f4; font-weight:700; }
+  .supplement { margin:.45rem 0 .15rem; padding:.8rem .95rem; border:1px solid #a8a8a8; border-radius:8px; background:#1c1c1c; }
+  .supplement a { font-weight:700; }
+  .symbol { margin:.65rem 0 0; color:#bbb; font-size:.8rem; }
+  .study { padding:1.25rem 0 2rem; }
+  .study section { border-top:1px solid #383838; padding:1rem 0 1.35rem; scroll-margin-top:1rem; }
+  .study h2 { font-size:1.4rem; margin:.25rem 0 .65rem; }
+  .study h3 { margin:1rem 0 .3rem; }
+  .study p,.study li { max-width:82ch; }
+  .study p { margin:.45rem 0; }
+  .study pre { background:#1d1d1d; border:1px solid #383838; border-radius:6px; overflow:auto; padding:.75rem; margin:.55rem 0; }
+  .study p code,.study td code,.study li code { font-family:Consolas,monospace; color:#fff; }
+  .table-wrap { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; font-size:.91rem; }
+  th,td { border-bottom:1px solid #3a3a3a; padding:.55rem; text-align:left; vertical-align:top; }
+  th { background:#232323; }
+  .study details { margin:.65rem 0; padding:.65rem .8rem; border:1px solid #444; border-radius:6px; }
+  .study details summary { display:list-item; list-style:revert; margin:0; font-size:1rem; }
+</style></head><body id="top">
+<header class="masthead"><div class="wrap"><div class="brand"><span>PSFactory</span><span class="week">WEEK 02 / DAY 06</span></div>
+<div class="heading"><p class="problem">DAY 06</p><h1>가지치기와 탐색 최적화</h1></div></div></header>
+<div class="wrap"><nav class="day-nav" aria-label="일차 이동"><a href="CodeReview-Day01.html">Day01</a><a href="CodeReview-Day02.html">Day02</a><a href="CodeReview-Day03.html">Day03</a><a href="CodeReview-Day04.html">Day04</a><a href="CodeReview-Day05.html">Day05</a><a href="CodeReview-Day06.html" aria-current="page">Day06</a><a href="Feedback-Day06.html">Day06 보충 피드백</a></nav></div>
+<nav class="wrap index" aria-label="문제 목록"><ul><li><a href="#boj-9663"><span>BOJ 9663</span>N-Queen</a></li><li><a href="#lc-generate-parentheses"><span>LeetCode</span>Generate Parentheses</a></li><li><a href="#boj-14889"><span>BOJ 14889</span>스타트와 링크</a></li><li><a href="#boj-2529"><span>BOJ 2529</span>부등호</a></li><li><a href="#lc-combination-sum"><span>LeetCode</span>Combination Sum</a></li></ul><p class="reading-note">비교용 BOJ 코드에서는 공통 입출력 설정을 생략했어요.</p><p class="supplement"><a href="Feedback-Day06.html">Day06 보충 피드백</a> · 중복 제거 기준, 분기 추적, 반례, 다시 풀기</p></nav>
+<main class="wrap"><section class="problem-section" id="boj-9663" aria-labelledby="boj-9663-title">
+<header class="problem-head"><a class="source" href="https://www.acmicpc.net/problem/9663">BOJ 9663 · 문제 원문 <span aria-hidden="true">↗</span></a><h2 id="boj-9663-title">N-Queen</h2></header><div class="comparison"><article class="review">
+<details><summary><span>기존 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+<div class="code-box" tabindex="0" role="region" aria-label="기존 코드 스크롤 영역"><div class="code-content"><div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50</div><pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
+#include &lt;vector&gt;
+#include &lt;algorithm&gt;
+
+int32_t N, Result = 0;
+
+bool Place(std::vector&lt;std::vector&lt;bool&gt;&gt;&amp; Board, int r, int c) {
+    // 1. 같은 열 위쪽 확인
+    for (int i = r - 1; i &gt;= 0; --i) {
+        if (Board[i][c]) return false;
+    }
+
+    // 2. 왼쪽 위 대각선(↖) 확인
+    for (int i = r - 1, j = c - 1; i &gt;= 0 &amp;&amp; j &gt;= 0; --i, --j) {
+        if (Board[i][j]) return false;
+    }
+
+    // 3. 오른쪽 위 대각선(↗) 확인
+    for (int i = r - 1, j = c + 1; i &gt;= 0 &amp;&amp; j &lt; N; --i, ++j) {
+        if (Board[i][j]) return false;
+    }
+
+    return true;
+}
+
+void Recur(std::vector&lt;std::vector&lt;bool&gt;&gt;&amp; Board, int32_t Row) {
+    if (Row == N) {
+        Result++;
+        return ;
+    }
+
+    for (int i = 0; i &lt; N; ++i) {
+        if (!Place(Board, Row, i)) continue;
+        Board[Row][i] = true;
+        Recur(Board, Row + 1);
+        Board[Row][i] = false;
+    }
+}
+
+int main() {
+    std::cin &gt;&gt; N;
+
+    std::vector&lt;std::vector&lt;bool&gt;&gt; Board(N, std::vector&lt;bool&gt;(N, false));
+
+    Recur(Board, 0);
+    std::cout &lt;&lt; Result;
+
+    return 0;
+}</code></pre></div></div></details>
+<section class="notes"><h3>기존 코드 리뷰</h3><p>행을 하나씩 내려가는 재귀는 적절해요. 후보 칸마다 같은 열·두 대각선을 위로 훑어서 검사 한 번에 O(N)이 들어요.</p><dl class="metrics"><div><dt>시간 복잡도</dt><dd>O(N²·S) 상계</dd></div>
+<div><dt>공간 복잡도</dt><dd>O(N²)</dd></div></dl></section></article><article class="review improved">
+<details open><summary><span>개선된 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+<div class="code-box" tabindex="0" role="region" aria-label="개선된 코드 스크롤 영역"><div class="code-content"><div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26</div><pre><code>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+
+int main() {
+    int n;
+    std::cin &gt;&gt; n;
+    std::vector&lt;bool&gt; columns(n), sumDiag(2 * n - 1), diffDiag(2 * n - 1);
+    int answer = 0;
+
+    auto dfs = [&amp;](auto&amp;&amp; self, int row) -&gt; void {
+        if (row == n) {
+            ++answer;
+            return;
+        }
+        for (int col = 0; col &lt; n; ++col) {
+            int sum = row + col;
+            int diff = row - col + n - 1;
+            if (columns[col] || sumDiag[sum] || diffDiag[diff]) continue;
+            columns[col] = sumDiag[sum] = diffDiag[diff] = true;
+            self(self, row + 1);
+            columns[col] = sumDiag[sum] = diffDiag[diff] = false;
+        }
+    };
+    dfs(dfs, 0);
+    std::cout &lt;&lt; answer &lt;&lt; &#x27;\n&#x27;;
+}</code></pre></div></div></details>
+<section class="notes"><h3>개선된 코드 설명</h3><p>같은 열은 col, 대각선은 r+c와 r−c+(N−1)로 표시하면 후보를 O(1)에 검사할 수 있어요. 재귀가 끝나면 세 표시를 모두 복구해요.</p><dl class="metrics"><div><dt>시간 복잡도</dt><dd>O(N·S) 상계</dd></div>
+<div class="space"><dt>공간 복잡도</dt><dd>O(N)</dd></div></dl></section></article></div><p class="symbol">S: 행을 따라 방문한 유효한 부분 배치 상태 수. 같은 탐색 트리에서 후보 검사 비용이 달라져요.</p></section><section class="problem-section" id="lc-generate-parentheses" aria-labelledby="lc-generate-parentheses-title">
+<header class="problem-head"><a class="source" href="https://leetcode.com/problems/generate-parentheses/">LeetCode · 문제 원문 <span aria-hidden="true">↗</span></a><h2 id="lc-generate-parentheses-title">Generate Parentheses</h2></header><div class="comparison"><article class="review">
+<details><summary><span>기존 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+<div class="code-box" tabindex="0" role="region" aria-label="기존 코드 스크롤 영역"><div class="code-content"><div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40</div><pre><code>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;string&gt;
+#include &lt;algorithm&gt;
+using namespace std;
+
+class Solution {
+public:
+    vector&lt;string&gt; Result;
+    void Recur(string&amp; str, int Front, int Back) {
+        if (Front == 0 &amp;&amp; Back == 0) {
+            Result.emplace_back(str);
+            return ;
+        }
+        if (Front &gt; 0) {
+            str += &#x27;(&#x27;;
+            Recur(str, Front - 1, Back);
+            str.pop_back();
+        }
+        if (Back &gt; Front) {
+            str += &#x27;)&#x27;;
+            Recur(str, Front, Back - 1);
+            str.pop_back();
+        }
+    }
+
+    vector&lt;string&gt; generateParenthesis(int n) {
+        string str;
+        Recur(str, n, n);
+        return Result;
+    }
+};
+
+#ifdef PSF_LOCAL
+int main()
+{
+    // Local tests
+    return 0;
+}
+#endif</code></pre></div></div></details>
+<section class="notes"><h3>기존 코드 리뷰</h3><p>Back &gt; Front 조건으로 닫을 수 있는 경우만 고른 건 정확해요. 남은 닫는 괄호가 더 많다는 것은 열린 채 남은 괄호가 있다는 뜻이에요. Result 멤버는 재호출 때 이전 결과를 포함해요.</p><dl class="metrics"><div><dt>시간 복잡도</dt><dd>O(N·Cat(N))</dd></div>
+<div><dt>공간 복잡도</dt><dd>O(N), 반환 제외</dd></div></dl></section></article><article class="review improved">
+<details open><summary><span>개선된 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+<div class="code-box" tabindex="0" role="region" aria-label="개선된 코드 스크롤 영역"><div class="code-content"><div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28</div><pre><code>#include &lt;string&gt;
+#include &lt;vector&gt;
+
+class Solution {
+public:
+    std::vector&lt;std::string&gt; generateParenthesis(int n) {
+        std::vector&lt;std::string&gt; result;
+        std::string path;
+        auto dfs = [&amp;](auto&amp;&amp; self, int open, int close) -&gt; void {
+            if (close == n) {
+                result.push_back(path);
+                return;
+            }
+            if (open &lt; n) {
+                path.push_back(&#x27;(&#x27;);
+                self(self, open + 1, close);
+                path.pop_back();
+            }
+            if (close &lt; open) {
+                path.push_back(&#x27;)&#x27;);
+                self(self, open, close + 1);
+                path.pop_back();
+            }
+        };
+        dfs(dfs, 0, 0);
+        return result;
+    }
+};</code></pre></div></div></details>
+<section class="notes"><h3>개선된 코드 설명</h3><p>쓴 괄호 수로 표현하면 close &lt; open일 때만 닫을 수 있어요. 조건 자체는 기존과 같고, 결과를 호출 안에 두어 재호출을 안전하게 만들어요.</p><dl class="metrics"><div><dt>시간 복잡도</dt><dd>O(N·Cat(N))</dd></div>
+<div><dt>공간 복잡도</dt><dd>O(N), 반환 제외</dd></div></dl></section></article></div><p class="symbol">Cat(N): 괄호 N쌍으로 만들 수 있는 올바른 문자열 수</p></section><section class="problem-section" id="boj-14889" aria-labelledby="boj-14889-title">
+<header class="problem-head"><a class="source" href="https://www.acmicpc.net/problem/14889">BOJ 14889 · 문제 원문 <span aria-hidden="true">↗</span></a><h2 id="boj-14889-title">스타트와 링크</h2></header><div class="comparison"><article class="review">
+<details><summary><span>기존 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+<div class="code-box" tabindex="0" role="region" aria-label="기존 코드 스크롤 영역"><div class="code-content"><div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50</div><pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
+#include &lt;vector&gt;
+#include &lt;algorithm&gt;
+
+std::vector&lt;bool&gt; Flags;
+int32_t N, Result = 100;
+
+void Recur(std::vector&lt;std::vector&lt;int32_t&gt;&gt;&amp; Board, int Start, int Pick) {
+    if (Pick == N / 2) {
+        int Front = 0, Back = 0;
+        for (int i = 0; i &lt; N; ++i) {
+            for (int j = i + 1; j &lt; N; ++j) {
+                if (Flags[i] &amp;&amp; Flags[j])
+                    Front += (Board[i][j] + Board[j][i]);
+                else if (!Flags[i] &amp;&amp; !Flags[j])
+                    Back += (Board[i][j] + Board[j][i]);
+            }
+        }
+
+        Result = std::min(Result, std::abs(Front - Back));
+
+        return;
+    }
+
+    for (int i = Start; i &lt; N; ++i) {
+        Flags[i] = true;
+        Recur(Board, i + 1, Pick + 1);
+        Flags[i] = false;
+    }
+}
+
+int main() {
+    std::cin &gt;&gt; N;
+
+    std::vector&lt;std::vector&lt;int32_t&gt;&gt; Board(N, std::vector&lt;int32_t&gt;(N));
+    for (int i = 0; i &lt; N; ++i) {
+        for (int j = 0; j &lt; N; ++j) {
+            std::cin &gt;&gt; Board[i][j];
+        }
+    }
+
+    Flags.resize(N, false);
+    Flags[0] = true;
+
+    Recur(Board, 1, 1);
+    std::cout &lt;&lt; Result;
+
+    return 0;
+}</code></pre></div></div></details>
+<section class="notes"><h3>기존 코드 리뷰</h3><p>Flags[0]으로 팀 교환 중복을 이미 잘 막았어요. 다만 최솟값을 100으로 시작해 실제 최솟값이 100보다 크면 그대로 틀린 값이 남아요. 조합마다 N×N 표도 다시 검사해요.</p><dl class="metrics"><div><dt>시간 복잡도</dt><dd>O(N²·C) 상계</dd></div>
+<div><dt>공간 복잡도</dt><dd>O(N²), 입력 표 포함</dd></div></dl></section></article><article class="review improved">
+<details open><summary><span>개선된 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+<div class="code-box" tabindex="0" role="region" aria-label="개선된 코드 스크롤 영역"><div class="code-content"><div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35</div><pre><code>#include &lt;algorithm&gt;
+#include &lt;cstdlib&gt;
+#include &lt;iostream&gt;
+#include &lt;limits&gt;
+#include &lt;vector&gt;
+
+int main() {
+    int n;
+    std::cin &gt;&gt; n;
+    std::vector&lt;int&gt; weight(n);
+    int total = 0;
+    for (int i = 0; i &lt; n; ++i) {
+        for (int j = 0; j &lt; n; ++j) {
+            int score;
+            std::cin &gt;&gt; score;
+            weight[i] += score;
+            weight[j] += score;
+            total += score;
+        }
+    }
+
+    int best = std::numeric_limits&lt;int&gt;::max();
+    auto dfs = [&amp;](auto&amp;&amp; self, int start, int need, int sum) -&gt; void {
+        if (best == 0) return;
+        if (need == 0) {
+            best = std::min(best, std::abs(sum - total));
+            return;
+        }
+        for (int i = start; i &lt;= n - need; ++i) {
+            self(self, i + 1, need - 1, sum + weight[i]);
+        }
+    };
+    dfs(dfs, 1, n / 2 - 1, weight[0]);
+    std::cout &lt;&lt; best &lt;&lt; &#x27;\n&#x27;;
+}</code></pre></div></div></details>
+<section class="notes"><h3>개선된 코드 설명</h3><p>상한 대신 INT_MAX에서 시작해요. 선수 i의 가중치를 Σⱼ(Sᵢⱼ+Sⱼᵢ)로 두면, 팀 차이(부호 포함)는 선택한 선수 가중치 합 − 모든 쌍의 가중치 합이에요. 내부 쌍은 두 번, 교차 쌍은 한 번 집계되는 차이에서 나와요.</p><dl class="metrics"><div><dt>시간 복잡도</dt><dd>O(N² + N·C) 상계</dd></div>
+<div class="space"><dt>공간 복잡도</dt><dd>O(N), 입력 표 저장 생략</dd></div></dl></section></article></div><p class="symbol">C = C(N−1, N/2−1): 0번을 포함하는 팀 후보 수. 개선 코드는 후보별 차이를 O(1)에 계산하고 부분 상태는 후보당 최대 O(N)개로 잡았어요.</p></section><section class="problem-section" id="boj-2529" aria-labelledby="boj-2529-title">
+<header class="problem-head"><a class="source" href="https://www.acmicpc.net/problem/2529">BOJ 2529 · 문제 원문 <span aria-hidden="true">↗</span></a><h2 id="boj-2529-title">부등호</h2></header><div class="comparison"><article class="review">
+<details><summary><span>기존 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+<div class="code-box" tabindex="0" role="region" aria-label="기존 코드 스크롤 영역"><div class="code-content"><div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62</div><pre><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
+#include &lt;vector&gt;
+#include &lt;algorithm&gt;
+
+std::vector&lt;std::string&gt; Result;
+std::vector&lt;bool&gt; Flags;
+
+bool CheckCorrection(std::vector&lt;char&gt;&amp; vec, std::string&amp; Storage) {
+    for (int i = 1; i &lt; Storage.size(); ++i) {
+        if (vec[i - 1] == &#x27;&lt;&#x27;) {
+            if (Storage[i - 1] &gt; Storage[i]) return false;
+        }
+        else {
+            if (Storage[i - 1] &lt; Storage[i]) return false;
+        }
+    }
+
+    return true;
+}
+
+void Recur(std::vector&lt;char&gt;&amp; vec, std::string&amp; Storage,
+           int32_t NumberCount) {
+    if (NumberCount == 0) {
+        if (CheckCorrection(vec, Storage))
+            Result.emplace_back(Storage);
+
+        return ;
+    }
+
+    for (int i = 0; i &lt; 10; ++i) {
+        if (!Flags[i]) continue;
+
+        Flags[i] = false;
+        Storage += (&#x27;0&#x27; + i);
+
+        Recur(vec, Storage, NumberCount - 1);
+
+        Storage.pop_back();
+        Flags[i] = true;
+    }
+}
+
+int main() {
+    int32_t Count;
+    std::cin &gt;&gt; Count;
+
+    std::vector&lt;char&gt; vec(Count);
+    for (int i = 0; i &lt; Count; ++i) std::cin &gt;&gt; vec[i];
+
+    Flags.resize(10, true);
+
+    std::string Storage;
+    Recur(vec, Storage, Count + 1);
+
+    auto Max = *std::max_element(Result.begin(), Result.end());
+    auto Min = *std::min_element(Result.begin(), Result.end());
+
+    std::cout &lt;&lt; Max &lt;&lt; &#x27;\n&#x27; &lt;&lt; Min;
+
+    return 0;
+}</code></pre></div></div></details>
+<section class="notes"><h3>기존 코드 리뷰</h3><p>서로 다른 숫자를 고르는 조건은 탐색 중에 확인하지만, 부등호는 숫자를 모두 채운 뒤 검사해요. 유효한 문자열을 전부 보관해요.</p><dl class="metrics"><div><dt>시간 복잡도</dt><dd>O(L·P) 상계</dd></div>
+<div><dt>공간 복잡도</dt><dd>O(L + L·R)</dd></div></dl></section></article><article class="review improved">
+<details open><summary><span>개선된 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+<div class="code-box" tabindex="0" role="region" aria-label="개선된 코드 스크롤 영역"><div class="code-content"><div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40</div><pre><code>#include &lt;array&gt;
+#include &lt;iostream&gt;
+#include &lt;string&gt;
+#include &lt;vector&gt;
+
+int main() {
+    int k;
+    std::cin &gt;&gt; k;
+    std::vector&lt;char&gt; signs(k);
+    for (char&amp; sign : signs) std::cin &gt;&gt; sign;
+
+    auto find = [&amp;](bool descending) {
+        std::array&lt;bool, 10&gt; used{};
+        std::string path;
+        auto dfs = [&amp;](auto&amp;&amp; self) -&gt; bool {
+            const int pos = static_cast&lt;int&gt;(path.size());
+            if (pos == k + 1) return true;
+            for (int i = 0; i &lt; 10; ++i) {
+                const int digit = descending ? 9 - i : i;
+                if (used[digit]) continue;
+                const char ch = static_cast&lt;char&gt;(&#x27;0&#x27; + digit);
+                if (pos &gt; 0) {
+                    const bool fits = signs[pos - 1] == &#x27;&lt;&#x27; ? path.back() &lt; ch : path.back() &gt; ch;
+                    if (!fits) continue;
+                }
+
+                used[digit] = true;
+                path.push_back(ch);
+                if (self(self)) return true;
+                path.pop_back();
+                used[digit] = false;
+            }
+            return false;
+        };
+        dfs(dfs);
+        return path;
+    };
+
+    std::cout &lt;&lt; find(true) &lt;&lt; &#x27;\n&#x27; &lt;&lt; find(false) &lt;&lt; &#x27;\n&#x27;;
+}</code></pre></div></div></details>
+<section class="notes"><h3>개선된 코드 설명</h3><p>새 숫자를 붙일 때 직전 부등호 하나만 확인해요. 오름차순으로 처음 찾은 값은 최솟값, 내림차순으로 처음 찾은 값은 최댓값이에요. 문자열로 0도 보존해요.</p><dl class="metrics"><div><dt>시간 복잡도</dt><dd>O(E + L), E는 두 탐색의 후보 시도 횟수</dd></div>
+<div class="space"><dt>공간 복잡도</dt><dd>O(L), 고정 10칸 제외</dd></div></dl></section></article></div><p class="symbol">L: 문자열 길이 · P: 길이 L의 10개 숫자 순열 수 · R: 조건을 만족하는 문자열 수</p></section><section class="problem-section" id="lc-combination-sum" aria-labelledby="lc-combination-sum-title">
+<header class="problem-head"><a class="source" href="https://leetcode.com/problems/combination-sum/">LeetCode · 문제 원문 <span aria-hidden="true">↗</span></a><h2 id="lc-combination-sum-title">Combination Sum</h2></header><div class="comparison"><article class="review">
+<details><summary><span>기존 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+<div class="code-box" tabindex="0" role="region" aria-label="기존 코드 스크롤 영역"><div class="code-content"><div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38</div><pre><code>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;string&gt;
+#include &lt;algorithm&gt;
+using namespace std;
+
+class Solution {
+public:
+    vector&lt;vector&lt;int&gt;&gt; Result;
+    void Recur(vector&lt;int&gt;&amp; candidates, vector&lt;int&gt;&amp; Storage,
+        int target, int Sum, int Start) {
+        if (Sum &gt;= target) {
+            if (Sum == target) Result.emplace_back(Storage);
+
+            return;
+        }
+        for (int i = Start; i &lt; candidates.size(); ++i) {
+            if (Sum + candidates[i] &gt; target) continue;
+
+            Storage.push_back(candidates[i]);
+            Recur(candidates, Storage, target, Sum + candidates[i], i);
+            Storage.pop_back();
+        }
+    }
+    vector&lt;vector&lt;int&gt;&gt; combinationSum(vector&lt;int&gt;&amp; candidates, int target) {
+        vector&lt;int&gt; Storage;
+        Recur(candidates, Storage, target, 0, 0);
+        return Result;
+    }
+};
+
+#ifdef PSF_LOCAL
+int main()
+{
+    // Local tests
+    return 0;
+}
+#endif</code></pre></div></div></details>
+<section class="notes"><h3>기존 코드 리뷰</h3><p>재귀에 i를 넘긴 부분이 맞아요. 같은 후보를 재사용하고, 앞 인덱스로 돌아가지 않아 [2,2,3]을 [3,2,2]로 다시 만들지 않아요. 멤버 Result는 재호출 때 남아요.</p><dl class="metrics"><div><dt>시간 복잡도</dt><dd>O(E + 출력 크기)</dd></div>
+<div><dt>공간 복잡도</dt><dd>O(D), 반환 제외</dd></div></dl></section></article><article class="review improved">
+<details open><summary><span>개선된 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+<div class="code-box" tabindex="0" role="region" aria-label="개선된 코드 스크롤 영역"><div class="code-content"><div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27</div><pre><code>#include &lt;algorithm&gt;
+#include &lt;vector&gt;
+
+class Solution {
+public:
+    std::vector&lt;std::vector&lt;int&gt;&gt; combinationSum(std::vector&lt;int&gt;&amp; candidates, int target) {
+        auto values = candidates;
+        std::sort(values.begin(), values.end());
+        std::vector&lt;std::vector&lt;int&gt;&gt; result;
+        std::vector&lt;int&gt; path;
+
+        auto dfs = [&amp;](auto&amp;&amp; self, int start, int remain) -&gt; void {
+            if (remain == 0) {
+                result.push_back(path);
+                return;
+            }
+            for (int i = start; i &lt; static_cast&lt;int&gt;(values.size()); ++i) {
+                if (values[i] &gt; remain) break;
+                path.push_back(values[i]);
+                self(self, i, remain - values[i]);
+                path.pop_back();
+            }
+        };
+        dfs(dfs, 0, target);
+        return result;
+    }
+};</code></pre></div></div></details>
+<section class="notes"><h3>개선된 코드 설명</h3><p>다음 시작 인덱스 i는 유지해요. 정렬하면 현재 값이 남은 합보다 큰 순간 뒤 후보도 모두 커서 break할 수 있어요. 결과는 호출마다 생성해요.</p><dl class="metrics"><div><dt>시간 복잡도</dt><dd>O(N log N + E′ + 출력 크기)</dd></div>
+<div><dt>공간 복잡도</dt><dd>O(D+N), 입력 복사·정렬 포함</dd></div></dl></section></article></div><p class="symbol">D: 최대 경로 길이 · N: 후보 수 · E/E′: 각 버전의 후보 시도 횟수. 가지치기가 빨라지는 대신 입력 복사와 정렬 비용이 추가돼요.</p></section></main>
+<footer class="wrap"><a href="#top">맨 위로</a></footer></body></html>

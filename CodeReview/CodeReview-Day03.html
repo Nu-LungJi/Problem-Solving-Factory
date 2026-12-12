@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>조합과 부분집합 | PSFactory</title><style>
+  :root { color-scheme: dark; background: #101010; color: #f4f4f4; font: 16px/1.6 "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif; }
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; }
+  .masthead { position: relative; isolation: isolate; overflow: hidden; border-bottom: 1px solid #303030; }
+  .masthead::before, .masthead::after { content: ""; position: absolute; z-index: -1; pointer-events: none; width: 110%; height: 300%; border: 1px solid #383838; border-radius: 52%; transform: rotate(-13deg); }
+  .masthead::before { top: 53%; left: 48%; background: linear-gradient(155deg, #252525, #111 37%); }
+  .masthead::after { top: 75%; left: 34%; background: #141414; }
+  .wrap { width: min(100% - 64px, 1160px); margin-inline: auto; }
+  .brand { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding-top: 1.55rem; font-weight: 700; }
+  .week, .problem { color: #bbb; font-size: .8rem; letter-spacing: .12em; }
+  .heading { padding-block: 1.7rem 2rem; }
+  .problem { display: flex; align-items: center; gap: .6rem; margin: 0 0 .2rem; font-weight: 700; }
+  .problem::before { content: ""; width: 1.55rem; border-top: 1px solid #aaa; }
+  h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.2; letter-spacing: -.045em; }
+  .comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.45rem; padding-block: 1.4rem 1rem; }
+  summary { display: flex; align-items: center; justify-content: space-between; gap: .7rem; min-height: 2.1rem; margin-bottom: .65rem; list-style: none; cursor: pointer; font-size: 1.08rem; font-weight: 700; }
+  summary::-webkit-details-marker { display: none; }
+  .toggle { display: inline-flex; align-items: center; gap: .55rem; border: 1px solid #747474; border-radius: 999px; padding: .2rem .75rem; font-size: .78rem; white-space: nowrap; }
+  .improved .toggle { color: #111; border-color: #f2f2f2; background: #f2f2f2; }
+  .chevron { width: .4rem; height: .4rem; border: solid currentColor; border-width: 0 1px 1px 0; transform: translateY(-2px) rotate(45deg); }
+  details[open] .chevron { transform: translateY(2px) rotate(225deg); }
+  details:not([open]) .open-label, details[open] .closed-label { display: none; }
+  summary:focus-visible, .code-box:focus-visible, a:focus-visible { outline: 2px solid #eee; outline-offset: 3px; border-radius: 5px; }
+  .code-box { height: 17rem; overflow: auto; overscroll-behavior: contain; scrollbar-gutter: stable; scrollbar-color: #777 #202020; border: 1px solid #3b3b3b; border-radius: 10px; background: #191919; }
+  .code-content { display: flex; align-items: stretch; min-width: max-content; min-height: 100%; padding-block: .65rem; font: .875rem/1.68 Consolas, "Liberation Mono", monospace; }
+  .line-numbers { flex: 0 0 2.8rem; padding-inline: .65rem .6rem; border-right: 1px solid #3a3a3a; color: #adadad; text-align: right; white-space: pre; user-select: none; }
+  pre { margin: 0; padding-inline: .85rem 1rem; font: inherit; }
+  code { font: inherit; }
+  .notes { margin-top: 1rem; }
+  .notes h2 { margin: 0; font-size: 1rem; }
+  .notes p { margin: .35rem 0 .85rem; color: #d0d0d0; font-size: .9rem; }
+  .metrics { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .55rem; margin: 0; }
+  .metrics > div { padding: .52rem .68rem; background: #1b1b1b; border: 1px solid #3e3e3e; border-radius: 8px; }
+  dt { color: #bbb; font-size: .77rem; font-weight: 700; }
+  dd { display: flex; gap: .3rem .55rem; align-items: baseline; flex-wrap: wrap; margin: .12rem 0 0; }
+  dd strong { font-size: 1.12rem; }
+  dd span { font-size: .77rem; color: #ccc; }
+  .improved .space { background: #f2f2f2; color: #111; border-color: #f2f2f2; }
+  .improved .space :is(dt, dd span) { color: #363636; }
+  footer { border-top: 1px solid #363636; padding-block: .72rem 1.25rem; color: #bbb; font-size: .8rem; }
+  a { color: inherit; text-underline-offset: .22em; }
+  @media (max-width: 780px) { .wrap { width: min(100% - 34px, 600px); } .comparison { grid-template-columns: 1fr; gap: 1.65rem; } .heading { padding-block: 1.2rem 1.55rem; } }
+
+  .masthead .heading { padding-bottom: 1.35rem; }
+  .index { padding: 1.15rem 0 1.4rem; }
+  .index ul { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .5rem; }
+  .index a { display: block; padding: .55rem .8rem; height: 100%; background: #191919; border: 1px solid #383838; border-radius: 7px; text-decoration: none; font-size: .89rem; }
+  .index a:hover { background: #262626; color: #fff; }
+  .index a span { display: block; color: #b9b9b9; font-size: .7rem; }
+  .reading-note { margin: .8rem 0 0; color: #b9b9b9; font-size: .8rem; }
+  .problem-section { border-top: 1px solid #383838; padding: 1.8rem 0 2rem; scroll-margin-top: .8rem; }
+  .source { color: #ccc; font-size: .8rem; font-weight: 700; }
+  .source:hover { color: #fff; }
+  .problem-head h2 { margin: .24rem 0 0; line-height: 1.25; font-size: clamp(1.55rem, 4vw, 2.35rem); letter-spacing: -.035em; }
+  .comparison { padding-bottom: 0; }
+  .notes h3 { margin: 0; font-size: 1rem; }
+  .code-box { max-height: 17rem; height: auto; }
+  details:not([open]) summary { margin-bottom: 0; }
+  @media (max-width: 780px) { .index ul { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+
+  .index .no-improvement { background: #f2f2f2; color: #171717; border-color: #f2f2f2; }
+  
+  .index .no-improvement span { color: #474747; }
+  .index .no-improvement .card-status { margin-top: .25rem; font-weight: 700; }
+
+.index .no-improvement { display: block; height: 100%; padding: .55rem .8rem;
+  border: 1px solid #f2f2f2; border-radius: 7px; font-size: .89rem; }
+.index .no-improvement span { display: block; font-size: .7rem; }
+.code-box { overscroll-behavior: contain; }
+
+  .day-nav { display:flex; flex-wrap:wrap; gap:.45rem; margin: .95rem 0 .3rem; }
+  .day-nav a { padding:.2rem .62rem; border:1px solid #555; border-radius:6px; font-size:.8rem; text-decoration:none; }
+  .day-nav [aria-current] { color:#151515; background:#f4f4f4; border-color:#f4f4f4; font-weight:700; }
+  .supplement { margin:.45rem 0 .15rem; padding:.8rem .95rem; border:1px solid #a8a8a8; border-radius:8px; background:#1c1c1c; }
+  .supplement a { font-weight:700; }
+  .symbol { margin:.65rem 0 0; color:#bbb; font-size:.8rem; }
+  .study { padding:1.25rem 0 2rem; }
+  .study section { border-top:1px solid #383838; padding:1rem 0 1.35rem; scroll-margin-top:1rem; }
+  .study h2 { font-size:1.4rem; margin:.25rem 0 .65rem; }
+  .study h3 { margin:1rem 0 .3rem; }
+  .study p,.study li { max-width:82ch; }
+  .study p { margin:.45rem 0; }
+  .study pre { background:#1d1d1d; border:1px solid #383838; border-radius:6px; overflow:auto; padding:.75rem; margin:.55rem 0; }
+  .study p code,.study td code,.study li code { font-family:Consolas,monospace; color:#fff; }
+  .table-wrap { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; font-size:.91rem; }
+  th,td { border-bottom:1px solid #3a3a3a; padding:.55rem; text-align:left; vertical-align:top; }
+  th { background:#232323; }
+  .study details { margin:.65rem 0; padding:.65rem .8rem; border:1px solid #444; border-radius:6px; }
+  .study details summary { display:list-item; list-style:revert; margin:0; font-size:1rem; }
+</style></head><body id="top">
+<header class="masthead"><div class="wrap"><div class="brand"><span>PSFactory</span><span class="week">WEEK 02 / DAY 03</span></div>
+<div class="heading"><p class="problem">DAY 03</p><h1>조합과 부분집합</h1></div></div></header>
+<div class="wrap"><nav class="day-nav" aria-label="일차 이동"><a href="CodeReview-Day01.html">Day01</a><a href="CodeReview-Day02.html">Day02</a><a href="CodeReview-Day03.html" aria-current="page">Day03</a><a href="CodeReview-Day04.html">Day04</a><a href="CodeReview-Day05.html">Day05</a><a href="CodeReview-Day06.html">Day06</a><a href="Feedback-Day06.html">Day06 보충 피드백</a></nav></div>
+<nav class="wrap index" aria-label="문제 목록"><ul><li><a href="#boj-15650"><span>BOJ 15650</span>N과 M (2)</a></li><li><div class="no-improvement"><span>LeetCode</span>Subsets<span class="card-status">개선 사항 없음</span></div></li><li><div class="no-improvement"><span>BOJ 1182</span>부분수열의 합<span class="card-status">개선 사항 없음</span></div></li><li><a href="#boj-6603"><span>BOJ 6603</span>로또</a></li><li><a href="#lc-combination-sum-iii"><span>LeetCode</span>Combination Sum III</a></li></ul><p class="reading-note">비교용 BOJ 코드에서는 공통 입출력 설정을 생략했어요.</p></nav>
+<main class="wrap"><section class="problem-section" id="boj-15650" aria-labelledby="boj-15650-title">
+<header class="problem-head"><a class="source" href="https://www.acmicpc.net/problem/15650">BOJ 15650 · 문제 원문 <span aria-hidden="true">↗</span></a><h2 id="boj-15650-title">N과 M (2)</h2></header><div class="comparison"><article class="review">
+<details><summary><span>기존 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+<div class="code-box" tabindex="0" role="region" aria-label="기존 코드 스크롤 영역"><div class="code-content"><div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30</div><pre><code>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+
+void Recur(std::vector&lt;int32_t&gt;&amp; vec, int32_t N, int32_t M, int32_t Start) {
+    if (vec.size() == M) {
+        for (const auto&amp; val : vec) std::cout &lt;&lt; val &lt;&lt; &quot; &quot;;
+        std::cout &lt;&lt; &#x27;\n&#x27;;
+    }
+
+    for (int i = Start; i &lt;= N; ++i) {
+        vec.push_back(i);
+        Recur(vec, N, M, i + 1);
+        vec.pop_back();
+    }
+}
+
+int main() {
+    int32_t N, M;
+    std::cin &gt;&gt; N &gt;&gt; M;
+
+    if (N == M) {
+        for (int i = 1; i &lt;= N; ++i) std::cout &lt;&lt; i &lt;&lt; &quot; &quot;;
+        return 0;
+    }
+
+    std::vector&lt;int32_t&gt; Storage;
+    Recur(Storage, N, M, 1);
+
+    return 0;
+}</code></pre></div></div></details>
+<section class="notes"><h3>기존 코드 리뷰</h3><p>M개를 출력한 뒤 return이 없어 더 긴 조합까지 탐색해요.</p><dl class="metrics"><div><dt>시간 복잡도</dt><dd>O(2^N + M·C(N,M)) 상계</dd></div>
+<div><dt>공간 복잡도</dt><dd>O(N)</dd></div></dl></section></article><article class="review improved">
+<details open><summary><span>개선된 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+<div class="code-box" tabindex="0" role="region" aria-label="개선된 코드 스크롤 영역"><div class="code-content"><div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23</div><pre><code>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+
+int main() {
+    int n, m;
+    std::cin &gt;&gt; n &gt;&gt; m;
+    std::vector&lt;int&gt; path;
+
+    auto dfs = [&amp;](auto&amp;&amp; self, int start) -&gt; void {
+        int need = m - static_cast&lt;int&gt;(path.size());
+        if (need == 0) {
+            for (int value : path) std::cout &lt;&lt; value &lt;&lt; &#x27; &#x27;;
+            std::cout &lt;&lt; &#x27;\n&#x27;;
+            return;
+        }
+        for (int value = start; value &lt;= n - need + 1; ++value) {
+            path.push_back(value);
+            self(self, value + 1);
+            path.pop_back();
+        }
+    };
+    dfs(dfs, 1);
+}</code></pre></div></div></details>
+<section class="notes"><h3>개선된 코드 설명</h3><p>정답을 출력한 순간 종료하고, 아직 고를 수가 부족한 가지는 루프 경계에서 제외해요.</p><dl class="metrics"><div><dt>시간 복잡도</dt><dd>O(M·C(N,M))</dd></div>
+<div class="space"><dt>공간 복잡도</dt><dd>O(M)</dd></div></dl></section></article></div></section><section class="problem-section" id="boj-6603" aria-labelledby="boj-6603-title">
+<header class="problem-head"><a class="source" href="https://www.acmicpc.net/problem/6603">BOJ 6603 · 문제 원문 <span aria-hidden="true">↗</span></a><h2 id="boj-6603-title">로또</h2></header><div class="comparison"><article class="review">
+<details><summary><span>기존 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+<div class="code-box" tabindex="0" role="region" aria-label="기존 코드 스크롤 영역"><div class="code-content"><div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42</div><pre><code>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;algorithm&gt;
+
+void Recur(std::vector&lt;int32_t&gt;&amp; vec, std::vector&lt;int32_t&gt;&amp; Storage,
+          int Start) {
+    if (Storage.size() == 6) {
+        std::sort(Storage.begin(), Storage.end());
+        for (const auto&amp; val : Storage) std::cout &lt;&lt; val &lt;&lt; &quot; &quot;;
+        std::cout &lt;&lt; &#x27;\n&#x27;;
+        return ;
+    }
+
+    for (int i = Start; i &lt; vec.size(); ++i) {
+        //if (vec.size() - i &lt; 6 - Storage.size()) break;
+        Storage.push_back(vec[i]);
+        Recur(vec, Storage, i + 1);
+        Storage.pop_back();
+    }
+}
+
+int main() {
+    int32_t N;
+    while (std::cin &gt;&gt; N) {
+        std::vector&lt;int32_t&gt; vec(N);
+        for (int i = 0; i &lt; N; ++i) std::cin &gt;&gt; vec[i];
+
+        if (N == 6) {
+            std::sort(vec.begin(), vec.end());
+            for (const auto&amp; val : vec) std::cout &lt;&lt; val &lt;&lt; &quot; &quot;;
+            std::cout &lt;&lt; &#x27;\n&#x27;;
+        }
+        if (N &gt; 6) {
+            std::vector&lt;int32_t&gt; Storage;
+            Recur(vec, Storage, 0);
+        }
+
+        std::cout &lt;&lt; &#x27;\n&#x27;;
+    }
+
+    return 0;
+}</code></pre></div></div></details>
+<section class="notes"><h3>기존 코드 리뷰</h3><p>입력은 이미 오름차순인데 완성 조합을 또 정렬해요. 남은 후보가 6칸을 채울 수 없는 가지도 탐색해요.</p><dl class="metrics"><div><dt>시간 복잡도</dt><dd>O(Σ C(K,d) + 6·C(K,6)), d=0…6</dd></div>
+<div><dt>공간 복잡도</dt><dd>O(6), 입력 제외</dd></div></dl></section></article><article class="review improved">
+<details open><summary><span>개선된 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+<div class="code-box" tabindex="0" role="region" aria-label="개선된 코드 스크롤 영역"><div class="code-content"><div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27</div><pre><code>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+
+int main() {
+    bool firstCase = true;
+    for (int k; std::cin &gt;&gt; k &amp;&amp; k != 0;) {
+        std::vector&lt;int&gt; numbers(k), path;
+        for (int&amp; value : numbers) std::cin &gt;&gt; value;
+        if (!firstCase) std::cout &lt;&lt; &#x27;\n&#x27;;
+        firstCase = false;
+
+        auto dfs = [&amp;](auto&amp;&amp; self, int start) -&gt; void {
+            int need = 6 - static_cast&lt;int&gt;(path.size());
+            if (need == 0) {
+                for (int value : path) std::cout &lt;&lt; value &lt;&lt; &#x27; &#x27;;
+                std::cout &lt;&lt; &#x27;\n&#x27;;
+                return;
+            }
+            for (int i = start; i &lt;= k - need; ++i) {
+                path.push_back(numbers[i]);
+                self(self, i + 1);
+                path.pop_back();
+            }
+        };
+        dfs(dfs, 0);
+    }
+}</code></pre></div></div></details>
+<section class="notes"><h3>개선된 코드 설명</h3><p>길이 6에서 출력하고 종료해요. 종료 표식 0은 입력에서 바로 처리하고, 테스트 케이스 사이에만 빈 줄을 넣어요.</p><dl class="metrics"><div><dt>시간 복잡도</dt><dd>O(6·C(K,6))</dd></div>
+<div><dt>공간 복잡도</dt><dd>O(6), 입력 제외</dd></div></dl></section></article></div></section><section class="problem-section" id="lc-combination-sum-iii" aria-labelledby="lc-combination-sum-iii-title">
+<header class="problem-head"><a class="source" href="https://leetcode.com/problems/combination-sum-iii/">LeetCode · 문제 원문 <span aria-hidden="true">↗</span></a><h2 id="lc-combination-sum-iii-title">Combination Sum III</h2></header><div class="comparison"><article class="review">
+<details><summary><span>기존 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+<div class="code-box" tabindex="0" role="region" aria-label="기존 코드 스크롤 영역"><div class="code-content"><div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43</div><pre><code>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;string&gt;
+#include &lt;algorithm&gt;
+#include &lt;numeric&gt;
+using namespace std;
+
+class Solution {
+public:
+    vector&lt;vector&lt;int&gt;&gt; Result;
+    void Recur(vector&lt;int&gt;&amp; vec, vector&lt;int&gt;&amp; Storage, int k, int n, int Start) {
+        if (Storage.size() == k &amp;&amp; std::accumulate(Storage.begin(), Storage.end(), 0) == n) {
+            sort(Storage.begin(), Storage.end());
+            Result.emplace_back(Storage);
+            return ;
+        }
+
+        for (int i = Start; i &lt; vec.size(); ++i) {
+            Storage.push_back(vec[i]);
+            Recur(vec, Storage, k, n, i + 1);
+            Storage.pop_back();
+        }
+    }
+    vector&lt;vector&lt;int&gt;&gt; combinationSum3(int k, int n) {
+        vector&lt;int&gt; vec(9);
+        std::iota(vec.begin(), vec.end(), 1);
+
+        if (n &lt; accumulate(vec.begin(), vec.begin() + k, 0)) return Result;
+
+        vector&lt;int&gt; Storage;
+        Recur(vec, Storage, k, n, 0);
+
+        return Result;
+    }
+};
+
+#ifdef PSF_LOCAL
+int main()
+{
+    // Local tests
+    return 0;
+}
+#endif</code></pre></div></div></details>
+<section class="notes"><h3>기존 코드 리뷰</h3><p>k개를 골랐지만 합이 틀리면 더 깊게 탐색해요. 합을 재계산하고, 이미 오름차순인 답을 다시 정렬해요.</p><dl class="metrics"><div><dt>시간 복잡도</dt><dd>O(2^9 + k·C(9,k) + k log k·R) 상계</dd></div>
+<div><dt>공간 복잡도</dt><dd>O(9), 반환 제외</dd></div></dl></section></article><article class="review improved">
+<details open><summary><span>개선된 코드</span><span class="toggle"><span class="open-label">접기</span><span class="closed-label">펼치기</span><span class="chevron" aria-hidden="true"></span></span></summary>
+<div class="code-box" tabindex="0" role="region" aria-label="개선된 코드 스크롤 영역"><div class="code-content"><div class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23</div><pre><code>#include &lt;vector&gt;
+
+class Solution {
+public:
+    std::vector&lt;std::vector&lt;int&gt;&gt; combinationSum3(int k, int n) {
+        std::vector&lt;std::vector&lt;int&gt;&gt; result;
+        std::vector&lt;int&gt; path;
+
+        auto dfs = [&amp;](auto&amp;&amp; self, int start, int need, int remain) -&gt; void {
+            if (need == 0) {
+                if (remain == 0) result.push_back(path);
+                return;
+            }
+            for (int x = start; x &lt;= 10 - need &amp;&amp; x &lt;= remain; ++x) {
+                path.push_back(x);
+                self(self, x + 1, need - 1, remain - x);
+                path.pop_back();
+            }
+        };
+        dfs(dfs, 1, k, n);
+        return result;
+    }
+};</code></pre></div></div></details>
+<section class="notes"><h3>개선된 코드 설명</h3><p>남은 목표 합을 인자로 넘기고, k개를 고르면 성공 여부와 관계없이 종료해요. 후보가 오름차순이라 남은 합보다 크면 break할 수 있어요.</p><dl class="metrics"><div><dt>시간 복잡도</dt><dd>O(k·C(9,k) + k·R) 상계</dd></div>
+<div><dt>공간 복잡도</dt><dd>O(k), 반환 제외</dd></div></dl></section></article></div><p class="symbol">R: 반환한 조합 수. 문제의 후보 범위는 1~9로 고정돼 있어요.</p></section></main>
+<footer class="wrap"><a href="#top">맨 위로</a></footer></body></html>
