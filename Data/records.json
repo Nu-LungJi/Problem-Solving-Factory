@@ -1038,5 +1038,70 @@
     "name": "LC_combination_sum",
     "id": "Week02/Day06/LC_combination_sum",
     "date": "2026-12-12"
+  },
+  {
+    "title": "다이얼",
+    "url": "https://www.acmicpc.net/problem/5622",
+    "platform": "BOJ",
+    "key": "BOJ_5622",
+    "type": "extra",
+    "week": 1,
+    "day": 0,
+    "slot": null,
+    "name": "BOJ_5622",
+    "id": "Week01/Extra/BOJ_5622",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "ROT13",
+    "url": "https://www.acmicpc.net/problem/11655",
+    "platform": "BOJ",
+    "key": "BOJ_11655",
+    "type": "extra",
+    "week": 1,
+    "day": 0,
+    "slot": null,
+    "name": "BOJ_11655",
+    "id": "Week01/Extra/BOJ_11655",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "Combination Sum Ii",
+    "url": "https://leetcode.com/problems/combination-sum-ii/",
+    "platform": "LC",
+    "key": "LC_combination_sum_ii",
+    "type": "extra",
+    "week": 2,
+    "day": 0,
+    "slot": null,
+    "name": "LC_combination_sum_ii",
+    "id": "Week02/Extra/LC_combination_sum_ii",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "N과 M (6)",
+    "url": "https://www.acmicpc.net/problem/15655",
+    "platform": "BOJ",
+    "key": "BOJ_15655",
+    "type": "extra",
+    "week": 2,
+    "day": 0,
+    "slot": null,
+    "name": "BOJ_15655",
+    "id": "Week02/Extra/BOJ_15655",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "N과 M (7)",
+    "url": "https://www.acmicpc.net/problem/15656",
+    "platform": "BOJ",
+    "key": "BOJ_15656",
+    "type": "extra",
+    "week": 2,
+    "day": 0,
+    "slot": null,
+    "name": "BOJ_15656",
+    "id": "Week02/Extra/BOJ_15656",
+    "date": "2026-12-13"
   }
 ]
