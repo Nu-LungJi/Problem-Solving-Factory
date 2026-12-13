@@ -124,13 +124,13 @@
 
 ## Day 7 · 주간 복습
 
-**12/13 일　·　⬜ 미완료　·　재풀이 0/6**
+**12/13 일　·　⬜ 미완료　·　재풀이 4/6**
 
 이번 주 핵심 4개와 어려웠던 2개를 기존 코드 없이 다시 풉니다.
 
-- [ ] 핵심 · 백준 · [블랙잭](https://www.acmicpc.net/problem/2798)
-- [ ] 핵심 · 백준 · [N과 M (2)](https://www.acmicpc.net/problem/15650)
-- [ ] 핵심 · 백준 · [연산자 끼워넣기](https://www.acmicpc.net/problem/14888)
-- [ ] 핵심 · LeetCode · [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/)
+- [x] 핵심 · 백준 · [블랙잭](https://www.acmicpc.net/problem/2798)
+- [x] 핵심 · 백준 · [N과 M (2)](https://www.acmicpc.net/problem/15650)
+- [x] 핵심 · 백준 · [연산자 끼워넣기](https://www.acmicpc.net/problem/14888)
+- [x] 핵심 · LeetCode · [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/)
 - [ ] 힌트를 보거나 실패했던 문제 한 개 재풀이
 - [ ] 앞의 다섯 개와 겹치지 않는 어려웠던 문제 한 개 재풀이
