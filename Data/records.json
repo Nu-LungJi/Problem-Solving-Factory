@@ -1155,5 +1155,70 @@
     "name": "LC_generate_parentheses_Retry",
     "id": "Week02/Day07/LC_generate_parentheses",
     "date": "2026-12-13"
+  },
+  {
+    "title": "구간 합 구하기 4",
+    "url": "https://www.acmicpc.net/problem/11659",
+    "platform": "BOJ",
+    "key": "BOJ_11659",
+    "type": "required",
+    "week": 3,
+    "day": 1,
+    "slot": null,
+    "name": "BOJ_11659",
+    "id": "Week03/Day01/BOJ_11659",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "구간 합 구하기 5",
+    "url": "https://www.acmicpc.net/problem/11660",
+    "platform": "BOJ",
+    "key": "BOJ_11660",
+    "type": "required",
+    "week": 3,
+    "day": 1,
+    "slot": null,
+    "name": "BOJ_11660",
+    "id": "Week03/Day01/BOJ_11660",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Range Sum Query - Immutable",
+    "url": "https://leetcode.com/problems/range-sum-query-immutable/",
+    "platform": "LC",
+    "key": "LC_range_sum_query_immutable",
+    "type": "optional",
+    "week": 3,
+    "day": 1,
+    "slot": null,
+    "name": "LC_range_sum_query_immutable",
+    "id": "Week03/Day01/LC_range_sum_query_immutable",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Range Sum Query 2D - Immutable",
+    "url": "https://leetcode.com/problems/range-sum-query-2d-immutable/",
+    "platform": "LC",
+    "key": "LC_range_sum_query_2d_immutable",
+    "type": "optional",
+    "week": 3,
+    "day": 1,
+    "slot": null,
+    "name": "LC_range_sum_query_2d_immutable",
+    "id": "Week03/Day01/LC_range_sum_query_2d_immutable",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "나머지 합",
+    "url": "https://www.acmicpc.net/problem/10986",
+    "platform": "BOJ",
+    "key": "BOJ_10986",
+    "type": "optional",
+    "week": 3,
+    "day": 1,
+    "slot": null,
+    "name": "BOJ_10986",
+    "id": "Week03/Day01/BOJ_10986",
+    "date": "2026-12-14"
   }
 ]
