@@ -1220,5 +1220,57 @@
     "name": "BOJ_10986",
     "id": "Week03/Day01/BOJ_10986",
     "date": "2026-12-14"
+  },
+  {
+    "title": "그룹 단어 체커",
+    "url": "https://www.acmicpc.net/problem/1316",
+    "platform": "BOJ",
+    "key": "BOJ_1316",
+    "type": "extra",
+    "week": 1,
+    "day": 0,
+    "slot": null,
+    "name": "BOJ_1316",
+    "id": "Week01/Extra/BOJ_1316",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "8진수 2진수",
+    "url": "https://www.acmicpc.net/problem/1212",
+    "platform": "BOJ",
+    "key": "BOJ_1212",
+    "type": "extra",
+    "week": 1,
+    "day": 0,
+    "slot": null,
+    "name": "BOJ_1212",
+    "id": "Week01/Extra/BOJ_1212",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "N과 M (8)",
+    "url": "https://www.acmicpc.net/problem/15657",
+    "platform": "BOJ",
+    "key": "BOJ_15657",
+    "type": "extra",
+    "week": 2,
+    "day": 0,
+    "slot": null,
+    "name": "BOJ_15657",
+    "id": "Week02/Extra/BOJ_15657",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "N과 M (10)",
+    "url": "https://www.acmicpc.net/problem/15664",
+    "platform": "BOJ",
+    "key": "BOJ_15664",
+    "type": "extra",
+    "week": 2,
+    "day": 0,
+    "slot": null,
+    "name": "BOJ_15664",
+    "id": "Week02/Extra/BOJ_15664",
+    "date": "2026-12-15"
   }
 ]
