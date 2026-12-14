@@ -6,23 +6,23 @@
 
 구간의 합, 포인터 이동, 단조 조건을 구별하고 그리디가 성립하는 이유를 반례로 점검한다.
 
-[Day 1](#day-1) · [Day 2](#day-2) · [Day 3](#day-3) · [Day 4](#day-4) · [Day 5](#day-5) · [Day 6](#day-6) · [Day 7](#day-7)　|　[예비 문제 50개](reserve.md)
+[Day 1](#day-1) · [Day 2](#day-2) · [Day 3](#day-3) · [Day 4](#day-4) · [Day 5](#day-5) · [Day 6](#day-6) · [Day 7](#day-7)　|　[예비 문제 50개](Extra.md)
 
 <a id="day-1"></a>
 
 ## Day 1 · 누적합
 
-**12/14 월　·　⬜ 미완료　·　목표 0/4**
+**12/14 월　·　✅ 완료　·　목표 4/4**
 
-필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+필수 **2/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [구간 합 구하기 4](https://www.acmicpc.net/problem/11659) | — |
-| ⬜ | 필수 | 백준 | [구간 합 구하기 5](https://www.acmicpc.net/problem/11660) | — |
-| ⬜ | 후보 | LeetCode | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | — |
-| ⬜ | 후보 | LeetCode | [Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/) | — |
-| ⬜ | 후보 | 백준 | [나머지 합](https://www.acmicpc.net/problem/10986) | — |
+| ✅ | 필수 | 백준 | [구간 합 구하기 4](https://www.acmicpc.net/problem/11659) | [코드](Solutions/Day01/BOJ_11659.cpp) |
+| ✅ | 필수 | 백준 | [구간 합 구하기 5](https://www.acmicpc.net/problem/11660) | [코드](Solutions/Day01/BOJ_11660.cpp) |
+| ✅ | 후보 | LeetCode | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | [코드](Solutions/Day01/LC_range_sum_query_immutable.cpp) |
+| ✅ | 후보 | LeetCode | [Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/) | [코드](Solutions/Day01/LC_range_sum_query_2d_immutable.cpp) |
+| ✅ | 후보 | 백준 | [나머지 합](https://www.acmicpc.net/problem/10986) | [코드](Solutions/Day01/BOJ_10986.cpp) |
 
 <a id="day-2"></a>
 
