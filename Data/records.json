@@ -1272,5 +1272,70 @@
     "name": "BOJ_15664",
     "id": "Week02/Extra/BOJ_15664",
     "date": "2026-12-15"
+  },
+  {
+    "title": "수들의 합 2",
+    "url": "https://www.acmicpc.net/problem/2003",
+    "platform": "BOJ",
+    "key": "BOJ_2003",
+    "type": "required",
+    "week": 3,
+    "day": 2,
+    "slot": null,
+    "name": "BOJ_2003",
+    "id": "Week03/Day02/BOJ_2003",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "부분합",
+    "url": "https://www.acmicpc.net/problem/1806",
+    "platform": "BOJ",
+    "key": "BOJ_1806",
+    "type": "required",
+    "week": 3,
+    "day": 2,
+    "slot": null,
+    "name": "BOJ_1806",
+    "id": "Week03/Day02/BOJ_1806",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Minimum Size Subarray Sum",
+    "url": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+    "platform": "LC",
+    "key": "LC_minimum_size_subarray_sum",
+    "type": "optional",
+    "week": 3,
+    "day": 2,
+    "slot": null,
+    "name": "LC_minimum_size_subarray_sum",
+    "id": "Week03/Day02/LC_minimum_size_subarray_sum",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "수열",
+    "url": "https://www.acmicpc.net/problem/2559",
+    "platform": "BOJ",
+    "key": "BOJ_2559",
+    "type": "optional",
+    "week": 3,
+    "day": 2,
+    "slot": null,
+    "name": "BOJ_2559",
+    "id": "Week03/Day02/BOJ_2559",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "DNA 비밀번호",
+    "url": "https://www.acmicpc.net/problem/12891",
+    "platform": "BOJ",
+    "key": "BOJ_12891",
+    "type": "optional",
+    "week": 3,
+    "day": 2,
+    "slot": null,
+    "name": "BOJ_12891",
+    "id": "Week03/Day02/BOJ_12891",
+    "date": "2026-12-15"
   }
 ]
