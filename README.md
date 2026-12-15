@@ -28,17 +28,17 @@
 
 ## Day 2 · 연속 구간
 
-**12/15 화　·　⬜ 미완료　·　목표 0/4**
+**12/15 화　·　✅ 완료　·　목표 4/4**
 
-필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+필수 **2/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [수들의 합 2](https://www.acmicpc.net/problem/2003) | — |
-| ⬜ | 필수 | 백준 | [부분합](https://www.acmicpc.net/problem/1806) | — |
-| ⬜ | 후보 | LeetCode | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | — |
-| ⬜ | 후보 | 백준 | [수열](https://www.acmicpc.net/problem/2559) | — |
-| ⬜ | 후보 | 백준 | [DNA 비밀번호](https://www.acmicpc.net/problem/12891) | — |
+| ✅ | 필수 | 백준 | [수들의 합 2](https://www.acmicpc.net/problem/2003) | [코드](Solutions/Day02/BOJ_2003.cpp) |
+| ✅ | 필수 | 백준 | [부분합](https://www.acmicpc.net/problem/1806) | [코드](Solutions/Day02/BOJ_1806.cpp) |
+| ✅ | 후보 | LeetCode | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | [코드](Solutions/Day02/LC_minimum_size_subarray_sum.cpp) |
+| ✅ | 후보 | 백준 | [수열](https://www.acmicpc.net/problem/2559) | [코드](Solutions/Day02/BOJ_2559.cpp) |
+| ✅ | 후보 | 백준 | [DNA 비밀번호](https://www.acmicpc.net/problem/12891) | [코드](Solutions/Day02/BOJ_12891.cpp) |
 
 <a id="day-3"></a>
 
