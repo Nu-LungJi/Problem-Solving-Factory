@@ -1337,5 +1337,70 @@
     "name": "BOJ_12891",
     "id": "Week03/Day02/BOJ_12891",
     "date": "2026-12-15"
+  },
+  {
+    "title": "두 용액",
+    "url": "https://www.acmicpc.net/problem/2470",
+    "platform": "BOJ",
+    "key": "BOJ_2470",
+    "type": "required",
+    "week": 3,
+    "day": 3,
+    "slot": null,
+    "name": "BOJ_2470",
+    "id": "Week03/Day03/BOJ_2470",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "3sum",
+    "url": "https://leetcode.com/problems/3sum/",
+    "platform": "LC",
+    "key": "LC_3sum",
+    "type": "required",
+    "week": 3,
+    "day": 3,
+    "slot": null,
+    "name": "LC_3sum",
+    "id": "Week03/Day03/LC_3sum",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Two Sum Ii Input Array Is Sorted",
+    "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+    "platform": "LC",
+    "key": "LC_two_sum_ii_input_array_is_sorted",
+    "type": "optional",
+    "week": 3,
+    "day": 3,
+    "slot": null,
+    "name": "LC_two_sum_ii_input_array_is_sorted",
+    "id": "Week03/Day03/LC_two_sum_ii_input_array_is_sorted",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "세 용액",
+    "url": "https://www.acmicpc.net/problem/2473",
+    "platform": "BOJ",
+    "key": "BOJ_2473",
+    "type": "optional",
+    "week": 3,
+    "day": 3,
+    "slot": null,
+    "name": "BOJ_2473",
+    "id": "Week03/Day03/BOJ_2473",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Valid Triangle Number",
+    "url": "https://leetcode.com/problems/valid-triangle-number/",
+    "platform": "LC",
+    "key": "LC_valid_triangle_number",
+    "type": "optional",
+    "week": 3,
+    "day": 3,
+    "slot": null,
+    "name": "LC_valid_triangle_number",
+    "id": "Week03/Day03/LC_valid_triangle_number",
+    "date": "2026-12-16"
   }
 ]
