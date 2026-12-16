@@ -19,8 +19,8 @@
 
 ## 문자열 처리
 
-- [ ] 백준 · [단어 길이 재기](https://www.acmicpc.net/problem/2743)
-- [ ] 백준 · [대소문자 바꾸기](https://www.acmicpc.net/problem/2744)
+- [x] 백준 · [단어 길이 재기](https://www.acmicpc.net/problem/2743)
+- [x] 백준 · [대소문자 바꾸기](https://www.acmicpc.net/problem/2744)
 - [ ] 백준 · [크로아티아 알파벳](https://www.acmicpc.net/problem/2941)
 - [x] 백준 · [그룹 단어 체커](https://www.acmicpc.net/problem/1316)
 - [x] 백준 · [다이얼](https://www.acmicpc.net/problem/5622)
