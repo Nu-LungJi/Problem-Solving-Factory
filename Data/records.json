@@ -1402,5 +1402,57 @@
     "name": "LC_valid_triangle_number",
     "id": "Week03/Day03/LC_valid_triangle_number",
     "date": "2026-12-16"
+  },
+  {
+    "title": "단어 길이 재기",
+    "url": "https://www.acmicpc.net/problem/2743",
+    "platform": "BOJ",
+    "key": "BOJ_2743",
+    "type": "extra",
+    "week": 1,
+    "day": 0,
+    "slot": null,
+    "name": "BOJ_2743",
+    "id": "Week01/Extra/BOJ_2743",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "대소문자 바꾸기",
+    "url": "https://www.acmicpc.net/problem/2744",
+    "platform": "BOJ",
+    "key": "BOJ_2744",
+    "type": "extra",
+    "week": 1,
+    "day": 0,
+    "slot": null,
+    "name": "BOJ_2744",
+    "id": "Week01/Extra/BOJ_2744",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "N과 M (11)",
+    "url": "https://www.acmicpc.net/problem/15665",
+    "platform": "BOJ",
+    "key": "BOJ_15665",
+    "type": "extra",
+    "week": 2,
+    "day": 0,
+    "slot": null,
+    "name": "BOJ_15665",
+    "id": "Week02/Extra/BOJ_15665",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "N과 M (12)",
+    "url": "https://www.acmicpc.net/problem/15666",
+    "platform": "BOJ",
+    "key": "BOJ_15666",
+    "type": "extra",
+    "week": 2,
+    "day": 0,
+    "slot": null,
+    "name": "BOJ_15666",
+    "id": "Week02/Extra/BOJ_15666",
+    "date": "2026-12-16"
   }
 ]
