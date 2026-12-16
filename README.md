@@ -44,17 +44,17 @@
 
 ## Day 3 · 정렬과 양끝 포인터
 
-**12/16 수　·　⬜ 미완료　·　목표 0/4**
+**12/16 수　·　✅ 완료　·　목표 4/4**
 
-필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+필수 **2/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [두 용액](https://www.acmicpc.net/problem/2470) | — |
-| ⬜ | 필수 | LeetCode | [3sum](https://leetcode.com/problems/3sum/) | — |
-| ⬜ | 후보 | LeetCode | [Two Sum Ii Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | — |
-| ⬜ | 후보 | 백준 | [세 용액](https://www.acmicpc.net/problem/2473) | — |
-| ⬜ | 후보 | LeetCode | [Valid Triangle Number](https://leetcode.com/problems/valid-triangle-number/) | — |
+| ✅ | 필수 | 백준 | [두 용액](https://www.acmicpc.net/problem/2470) | [코드](Solutions/Day03/BOJ_2470.cpp) |
+| ✅ | 필수 | LeetCode | [3sum](https://leetcode.com/problems/3sum/) | [코드](Solutions/Day03/LC_3sum.cpp) |
+| ✅ | 후보 | LeetCode | [Two Sum Ii Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | [코드](Solutions/Day03/LC_two_sum_ii_input_array_is_sorted.cpp) |
+| ✅ | 후보 | 백준 | [세 용액](https://www.acmicpc.net/problem/2473) | [코드](Solutions/Day03/BOJ_2473.cpp) |
+| ✅ | 후보 | LeetCode | [Valid Triangle Number](https://leetcode.com/problems/valid-triangle-number/) | [코드](Solutions/Day03/LC_valid_triangle_number.cpp) |
 
 <a id="day-4"></a>
 
