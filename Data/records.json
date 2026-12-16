@@ -1454,5 +1454,31 @@
     "name": "BOJ_15666",
     "id": "Week02/Extra/BOJ_15666",
     "date": "2026-12-16"
+  },
+  {
+    "title": "크로아티아 알파벳",
+    "url": "https://www.acmicpc.net/problem/2941",
+    "platform": "BOJ",
+    "key": "BOJ_2941",
+    "type": "extra",
+    "week": 1,
+    "day": 0,
+    "slot": null,
+    "name": "BOJ_2941",
+    "id": "Week01/Extra/BOJ_2941",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Longest Common Prefix",
+    "url": "https://leetcode.com/problems/longest-common-prefix/",
+    "platform": "LC",
+    "key": "LC_longest_common_prefix",
+    "type": "extra",
+    "week": 1,
+    "day": 0,
+    "slot": null,
+    "name": "LC_longest_common_prefix",
+    "id": "Week01/Extra/LC_longest_common_prefix",
+    "date": "2026-12-16"
   }
 ]
