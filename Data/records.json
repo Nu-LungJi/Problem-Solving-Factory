@@ -1480,5 +1480,70 @@
     "name": "LC_longest_common_prefix",
     "id": "Week01/Extra/LC_longest_common_prefix",
     "date": "2026-12-16"
+  },
+  {
+    "title": "수 찾기",
+    "url": "https://www.acmicpc.net/problem/1920",
+    "platform": "BOJ",
+    "key": "BOJ_1920",
+    "type": "required",
+    "week": 3,
+    "day": 4,
+    "slot": null,
+    "name": "BOJ_1920",
+    "id": "Week03/Day04/BOJ_1920",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "숫자 카드 2",
+    "url": "https://www.acmicpc.net/problem/10816",
+    "platform": "BOJ",
+    "key": "BOJ_10816",
+    "type": "required",
+    "week": 3,
+    "day": 4,
+    "slot": null,
+    "name": "BOJ_10816",
+    "id": "Week03/Day04/BOJ_10816",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Binary Search",
+    "url": "https://leetcode.com/problems/binary-search/",
+    "platform": "LC",
+    "key": "LC_binary_search",
+    "type": "optional",
+    "week": 3,
+    "day": 4,
+    "slot": null,
+    "name": "LC_binary_search",
+    "id": "Week03/Day04/LC_binary_search",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Search Insert Position",
+    "url": "https://leetcode.com/problems/search-insert-position/",
+    "platform": "LC",
+    "key": "LC_search_insert_position",
+    "type": "optional",
+    "week": 3,
+    "day": 4,
+    "slot": null,
+    "name": "LC_search_insert_position",
+    "id": "Week03/Day04/LC_search_insert_position",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Find First And Last Position Of Element In Sorted Array",
+    "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+    "platform": "LC",
+    "key": "LC_find_first_and_last_position_of_element_in_sorted_array",
+    "type": "optional",
+    "week": 3,
+    "day": 4,
+    "slot": null,
+    "name": "LC_find_first_and_last_position_of_element_in_sorted_array",
+    "id": "Week03/Day04/LC_find_first_and_last_position_of_element_in_sorted_array",
+    "date": "2026-12-17"
   }
 ]
