@@ -60,17 +60,17 @@
 
 ## Day 4 · 이분탐색 경계
 
-**12/17 목　·　⬜ 미완료　·　목표 0/4**
+**12/17 목　·　✅ 완료　·　목표 4/4**
 
-필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+필수 **2/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [수 찾기](https://www.acmicpc.net/problem/1920) | — |
-| ⬜ | 필수 | 백준 | [숫자 카드 2](https://www.acmicpc.net/problem/10816) | — |
-| ⬜ | 후보 | LeetCode | [Binary Search](https://leetcode.com/problems/binary-search/) | — |
-| ⬜ | 후보 | LeetCode | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | — |
-| ⬜ | 후보 | LeetCode | [Find First And Last Position Of Element In Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | — |
+| ✅ | 필수 | 백준 | [수 찾기](https://www.acmicpc.net/problem/1920) | [코드](Solutions/Day04/BOJ_1920.cpp) |
+| ✅ | 필수 | 백준 | [숫자 카드 2](https://www.acmicpc.net/problem/10816) | [코드](Solutions/Day04/BOJ_10816.cpp) |
+| ✅ | 후보 | LeetCode | [Binary Search](https://leetcode.com/problems/binary-search/) | [코드](Solutions/Day04/LC_binary_search.cpp) |
+| ✅ | 후보 | LeetCode | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | [코드](Solutions/Day04/LC_search_insert_position.cpp) |
+| ✅ | 후보 | LeetCode | [Find First And Last Position Of Element In Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | [코드](Solutions/Day04/LC_find_first_and_last_position_of_element_in_sorted_array.cpp) |
 
 <a id="day-5"></a>
 
