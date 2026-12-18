@@ -76,17 +76,17 @@
 
 ## Day 5 · 매개변수 탐색
 
-**12/18 금　·　⬜ 미완료　·　목표 0/4**
+**12/18 금　·　✅ 완료　·　목표 4/4**
 
-필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+필수 **2/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [나무 자르기](https://www.acmicpc.net/problem/2805) | — |
-| ⬜ | 필수 | 프로그래머스 | [입국심사](https://school.programmers.co.kr/learn/courses/30/lessons/43238) | — |
-| ⬜ | 후보 | 백준 | [랜선 자르기](https://www.acmicpc.net/problem/1654) | — |
-| ⬜ | 후보 | 백준 | [공유기 설치](https://www.acmicpc.net/problem/2110) | — |
-| ⬜ | 후보 | LeetCode | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | — |
+| ✅ | 필수 | 백준 | [나무 자르기](https://www.acmicpc.net/problem/2805) | [코드](Solutions/Day05/BOJ_2805.cpp) |
+| ✅ | 필수 | 프로그래머스 | [입국심사](https://school.programmers.co.kr/learn/courses/30/lessons/43238) | [코드](Solutions/Day05/PG_43238.cpp) |
+| ✅ | 후보 | 백준 | [랜선 자르기](https://www.acmicpc.net/problem/1654) | [코드](Solutions/Day05/BOJ_1654.cpp) |
+| ✅ | 후보 | 백준 | [공유기 설치](https://www.acmicpc.net/problem/2110) | [코드](Solutions/Day05/BOJ_2110.cpp) |
+| ✅ | 후보 | LeetCode | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | [코드](Solutions/Day05/LC_koko_eating_bananas.cpp) |
 
 <a id="day-6"></a>
 
