@@ -1545,5 +1545,70 @@
     "name": "LC_find_first_and_last_position_of_element_in_sorted_array",
     "id": "Week03/Day04/LC_find_first_and_last_position_of_element_in_sorted_array",
     "date": "2026-12-17"
+  },
+  {
+    "title": "나무 자르기",
+    "url": "https://www.acmicpc.net/problem/2805",
+    "platform": "BOJ",
+    "key": "BOJ_2805",
+    "type": "required",
+    "week": 3,
+    "day": 5,
+    "slot": null,
+    "name": "BOJ_2805",
+    "id": "Week03/Day05/BOJ_2805",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "입국심사",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/43238",
+    "platform": "PG",
+    "key": "PG_43238",
+    "type": "required",
+    "week": 3,
+    "day": 5,
+    "slot": null,
+    "name": "PG_43238",
+    "id": "Week03/Day05/PG_43238",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "랜선 자르기",
+    "url": "https://www.acmicpc.net/problem/1654",
+    "platform": "BOJ",
+    "key": "BOJ_1654",
+    "type": "optional",
+    "week": 3,
+    "day": 5,
+    "slot": null,
+    "name": "BOJ_1654",
+    "id": "Week03/Day05/BOJ_1654",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "공유기 설치",
+    "url": "https://www.acmicpc.net/problem/2110",
+    "platform": "BOJ",
+    "key": "BOJ_2110",
+    "type": "optional",
+    "week": 3,
+    "day": 5,
+    "slot": null,
+    "name": "BOJ_2110",
+    "id": "Week03/Day05/BOJ_2110",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Koko Eating Bananas",
+    "url": "https://leetcode.com/problems/koko-eating-bananas/",
+    "platform": "LC",
+    "key": "LC_koko_eating_bananas",
+    "type": "optional",
+    "week": 3,
+    "day": 5,
+    "slot": null,
+    "name": "LC_koko_eating_bananas",
+    "id": "Week03/Day05/LC_koko_eating_bananas",
+    "date": "2026-12-18"
   }
 ]
