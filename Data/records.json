@@ -1610,5 +1610,70 @@
     "name": "LC_koko_eating_bananas",
     "id": "Week03/Day05/LC_koko_eating_bananas",
     "date": "2026-12-18"
+  },
+  {
+    "title": "회의실 배정",
+    "url": "https://www.acmicpc.net/problem/1931",
+    "platform": "BOJ",
+    "key": "BOJ_1931",
+    "type": "required",
+    "week": 3,
+    "day": 6,
+    "slot": null,
+    "name": "BOJ_1931",
+    "id": "Week03/Day06/BOJ_1931",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "구명보트",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42885",
+    "platform": "PG",
+    "key": "PG_42885",
+    "type": "required",
+    "week": 3,
+    "day": 6,
+    "slot": null,
+    "name": "PG_42885",
+    "id": "Week03/Day06/PG_42885",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "동전 0",
+    "url": "https://www.acmicpc.net/problem/11047",
+    "platform": "BOJ",
+    "key": "BOJ_11047",
+    "type": "optional",
+    "week": 3,
+    "day": 6,
+    "slot": null,
+    "name": "BOJ_11047",
+    "id": "Week03/Day06/BOJ_11047",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "로프",
+    "url": "https://www.acmicpc.net/problem/2217",
+    "platform": "BOJ",
+    "key": "BOJ_2217",
+    "type": "optional",
+    "week": 3,
+    "day": 6,
+    "slot": null,
+    "name": "BOJ_2217",
+    "id": "Week03/Day06/BOJ_2217",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Non-overlapping Intervals",
+    "url": "https://leetcode.com/problems/non-overlapping-intervals/",
+    "platform": "LC",
+    "key": "LC_non_overlapping_intervals",
+    "type": "optional",
+    "week": 3,
+    "day": 6,
+    "slot": null,
+    "name": "LC_non_overlapping_intervals",
+    "id": "Week03/Day06/LC_non_overlapping_intervals",
+    "date": "2026-12-19"
   }
 ]
