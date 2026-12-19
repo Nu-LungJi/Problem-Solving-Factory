@@ -92,17 +92,17 @@
 
 ## Day 6 · 그리디 선택
 
-**12/19 토　·　⬜ 미완료　·　목표 0/4**
+**12/19 토　·　✅ 완료　·　목표 4/4**
 
-필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+필수 **2/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [회의실 배정](https://www.acmicpc.net/problem/1931) | — |
-| ⬜ | 필수 | 프로그래머스 | [구명보트](https://school.programmers.co.kr/learn/courses/30/lessons/42885) | — |
-| ⬜ | 후보 | 백준 | [동전 0](https://www.acmicpc.net/problem/11047) | — |
-| ⬜ | 후보 | 백준 | [로프](https://www.acmicpc.net/problem/2217) | — |
-| ⬜ | 후보 | LeetCode | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | — |
+| ✅ | 필수 | 백준 | [회의실 배정](https://www.acmicpc.net/problem/1931) | [코드](Solutions/Day06/BOJ_1931.cpp) |
+| ✅ | 필수 | 프로그래머스 | [구명보트](https://school.programmers.co.kr/learn/courses/30/lessons/42885) | [코드](Solutions/Day06/PG_42885.cpp) |
+| ✅ | 후보 | 백준 | [동전 0](https://www.acmicpc.net/problem/11047) | [코드](Solutions/Day06/BOJ_11047.cpp) |
+| ✅ | 후보 | 백준 | [로프](https://www.acmicpc.net/problem/2217) | [코드](Solutions/Day06/BOJ_2217.cpp) |
+| ✅ | 후보 | LeetCode | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | [코드](Solutions/Day06/LC_non_overlapping_intervals.cpp) |
 
 <a id="day-7"></a>
 
