@@ -108,13 +108,13 @@
 
 ## Day 7 · 주간 복습
 
-**12/20 일　·　⬜ 미완료　·　재풀이 0/6**
+**12/20 일　·　⬜ 미완료　·　재풀이 4/6**
 
 이번 주 핵심 4개와 어려웠던 2개를 기존 코드 없이 다시 풉니다.
 
-- [ ] 핵심 · 백준 · [구간 합 구하기 4](https://www.acmicpc.net/problem/11659)
-- [ ] 핵심 · 백준 · [두 용액](https://www.acmicpc.net/problem/2470)
-- [ ] 핵심 · 백준 · [나무 자르기](https://www.acmicpc.net/problem/2805)
-- [ ] 핵심 · 프로그래머스 · [구명보트](https://school.programmers.co.kr/learn/courses/30/lessons/42885)
+- [x] 핵심 · 백준 · [구간 합 구하기 4](https://www.acmicpc.net/problem/11659)
+- [x] 핵심 · 백준 · [두 용액](https://www.acmicpc.net/problem/2470)
+- [x] 핵심 · 백준 · [나무 자르기](https://www.acmicpc.net/problem/2805)
+- [x] 핵심 · 프로그래머스 · [구명보트](https://school.programmers.co.kr/learn/courses/30/lessons/42885)
 - [ ] 힌트를 보거나 실패했던 문제 한 개 재풀이
 - [ ] 앞의 다섯 개와 겹치지 않는 어려웠던 문제 한 개 재풀이
