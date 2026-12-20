@@ -1675,5 +1675,57 @@
     "name": "LC_non_overlapping_intervals",
     "id": "Week03/Day06/LC_non_overlapping_intervals",
     "date": "2026-12-19"
+  },
+  {
+    "title": "구간 합 구하기 4",
+    "url": "https://www.acmicpc.net/problem/11659",
+    "platform": "BOJ",
+    "key": "BOJ_11659",
+    "type": "retry",
+    "week": 3,
+    "day": 7,
+    "slot": null,
+    "name": "BOJ_11659_Retry",
+    "id": "Week03/Day07/BOJ_11659",
+    "date": "2026-12-20"
+  },
+  {
+    "title": "두 용액",
+    "url": "https://www.acmicpc.net/problem/2470",
+    "platform": "BOJ",
+    "key": "BOJ_2470",
+    "type": "retry",
+    "week": 3,
+    "day": 7,
+    "slot": null,
+    "name": "BOJ_2470_Retry",
+    "id": "Week03/Day07/BOJ_2470",
+    "date": "2026-12-20"
+  },
+  {
+    "title": "나무 자르기",
+    "url": "https://www.acmicpc.net/problem/2805",
+    "platform": "BOJ",
+    "key": "BOJ_2805",
+    "type": "retry",
+    "week": 3,
+    "day": 7,
+    "slot": null,
+    "name": "BOJ_2805_Retry",
+    "id": "Week03/Day07/BOJ_2805",
+    "date": "2026-12-20"
+  },
+  {
+    "title": "구명보트",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42885",
+    "platform": "PG",
+    "key": "PG_42885",
+    "type": "retry",
+    "week": 3,
+    "day": 7,
+    "slot": null,
+    "name": "PG_42885_Retry",
+    "id": "Week03/Day07/PG_42885",
+    "date": "2026-12-20"
   }
 ]
