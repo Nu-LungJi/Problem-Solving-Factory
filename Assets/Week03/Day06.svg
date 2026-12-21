@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="70" viewBox="0 0 328 70" role="img" aria-labelledby="title"><title id="title">Week 03 Day06 · 그리디 선택</title><defs>
+    <radialGradient id="wine" gradientUnits="userSpaceOnUse" cx="958" cy="-10" r="880" gradientTransform="scale(1 .70)">
+      <stop offset="0" stop-color="#3b1021"/>
+      <stop offset=".46" stop-color="#210d19"/>
+      <stop offset="1" stop-color="#0b0b10"/>
+    </radialGradient>
+    <linearGradient id="tile" x2="1" y2="1">
+      <stop stop-color="#1c121b"/><stop offset="1" stop-color="#111016"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: Pretendard, "Noto Sans KR", "Malgun Gothic", sans-serif; }
+    .back { fill: url(#wine); }
+    .frame, .rule { fill: none; stroke: #635260; stroke-width: 1; }
+    .tile { fill: url(#tile); stroke: #635260; stroke-width: 1; }
+    .brand, .day { font-family: Consolas, "SFMono-Regular", "Liberation Mono", monospace; }
+    .brand { fill: #b2a9bf; font-size: 13px; letter-spacing: 1.7px; }
+    .day { fill: #deadc0; font-size: 23px; font-weight: 700; letter-spacing: .25px; }
+    .topic { fill: #f6f4f7; font-size: 17px; }
+    .week { fill: #f6f4f7; font-size: 23px; font-weight: 700; letter-spacing: -.5px; }
+    .arrow { fill: none; stroke: #deadc0; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+    a { cursor: pointer; }
+    a:hover .tile, a:focus .tile { fill: #311725; stroke: #d18ea9; stroke-width: 1.7; }
+    a:active .tile { fill: #422030; }
+
+    .draft .tile { stroke: #54454f; }
+    .draft .day { fill: #b39aa6; }
+    .draft .topic { fill: #c3b7bf; }
+    .status { fill: #b2a9bf; font-size: 12px; }
+  </style><g>
+      <rect class="tile" x="1" y="1" width="326" height="68" rx="11"/>
+      <text class="day" x="18" y="28">Day06</text>
+      <text class="topic" x="18" y="51">그리디 선택</text>
+
+    <path class="arrow" d="M294 33h14m-5-5 5 5-5 5"/></g></svg>

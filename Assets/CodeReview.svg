@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="664" viewBox="0 0 1060 664" role="group" aria-labelledby="title">
+<title id="title">PSFactory Week 01–03 코드 리뷰</title>
+  <defs>
+    <radialGradient id="wine" gradientUnits="userSpaceOnUse" cx="958" cy="-10" r="880" gradientTransform="scale(1 .70)">
+      <stop offset="0" stop-color="#3b1021"/>
+      <stop offset=".46" stop-color="#210d19"/>
+      <stop offset="1" stop-color="#0b0b10"/>
+    </radialGradient>
+    <linearGradient id="tile" x2="1" y2="1">
+      <stop stop-color="#1c121b"/><stop offset="1" stop-color="#111016"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: Pretendard, "Noto Sans KR", "Malgun Gothic", sans-serif; }
+    .back { fill: url(#wine); }
+    .frame, .rule { fill: none; stroke: #635260; stroke-width: 1; }
+    .tile { fill: url(#tile); stroke: #635260; stroke-width: 1; }
+    .brand, .day { font-family: Consolas, "SFMono-Regular", "Liberation Mono", monospace; }
+    .brand { fill: #b2a9bf; font-size: 13px; letter-spacing: 1.7px; }
+    .day { fill: #deadc0; font-size: 23px; font-weight: 700; letter-spacing: .25px; }
+    .topic { fill: #f6f4f7; font-size: 17px; }
+    .week { fill: #f6f4f7; font-size: 23px; font-weight: 700; letter-spacing: -.5px; }
+    .arrow { fill: none; stroke: #deadc0; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+    a { cursor: pointer; }
+    a:hover .tile, a:focus .tile { fill: #311725; stroke: #d18ea9; stroke-width: 1.7; }
+    a:active .tile { fill: #422030; }
+
+    .draft .tile { stroke: #54454f; }
+    .draft .day { fill: #b39aa6; }
+    .draft .topic { fill: #c3b7bf; }
+    .status { fill: #b2a9bf; font-size: 12px; }
+  </style>
+<rect class="back" width="1060" height="664" rx="16"/>
+<rect class="frame" x="9.5" y="9.5" width="1041" height="645" rx="12"/>
+<text class="brand" x="1037" y="39" text-anchor="end">PSFactory</text>
+<text class="week" x="23" y="40">Week 01</text>
+<path class="rule" d="M23 51H1038"/>
+<a href="https://nu-lungji.github.io/Problem-Solving-Factory/CodeReview/CodeReview-Day01.html" aria-label="Week 01 Day01 · 배열 순회와 위치 찾기"><g transform="translate(22 61)">
+      <rect class="tile" x="1" y="1" width="326" height="68" rx="11"/>
+      <text class="day" x="18" y="28">Day01</text>
+      <text class="topic" x="18" y="51">배열 순회와 위치 찾기</text>
+      <path class="arrow" d="M289 35h17m-6-6 6 6-6 6"/>
+    </g></a>
+<a href="https://nu-lungji.github.io/Problem-Solving-Factory/CodeReview/CodeReview-Day02.html" aria-label="Week 01 Day02 · 인덱스와 구간 뒤집기"><g transform="translate(366 61)">
+      <rect class="tile" x="1" y="1" width="326" height="68" rx="11"/>
+      <text class="day" x="18" y="28">Day02</text>
+      <text class="topic" x="18" y="51">인덱스와 구간 뒤집기</text>
+      <path class="arrow" d="M289 35h17m-6-6 6 6-6 6"/>
+    </g></a>
+<a href="https://nu-lungji.github.io/Problem-Solving-Factory/CodeReview/CodeReview-Day03.html" aria-label="Week 01 Day03 · 문자열 순회와 입력 분리"><g transform="translate(710 61)">
+      <rect class="tile" x="1" y="1" width="326" height="68" rx="11"/>
+      <text class="day" x="18" y="28">Day03</text>
+      <text class="topic" x="18" y="51">문자열 순회와 입력 분리</text>
+      <path class="arrow" d="M289 35h17m-6-6 6 6-6 6"/>
+    </g></a>
+<a href="https://nu-lungji.github.io/Problem-Solving-Factory/CodeReview/CodeReview-Day04.html" aria-label="Week 01 Day04 · 빈도 배열과 중복 제거"><g transform="translate(22 143)">
+      <rect class="tile" x="1" y="1" width="326" height="68" rx="11"/>
+      <text class="day" x="18" y="28">Day04</text>
+      <text class="topic" x="18" y="51">빈도 배열과 중복 제거</text>
+      <path class="arrow" d="M289 35h17m-6-6 6 6-6 6"/>
+    </g></a>
+<a href="https://nu-lungji.github.io/Problem-Solving-Factory/CodeReview/CodeReview-Day05.html" aria-label="Week 01 Day05 · 정렬 후 값 선택하기"><g transform="translate(366 143)">
+      <rect class="tile" x="1" y="1" width="326" height="68" rx="11"/>
+      <text class="day" x="18" y="28">Day05</text>
+      <text class="topic" x="18" y="51">정렬 후 값 선택하기</text>
+      <path class="arrow" d="M289 35h17m-6-6 6 6-6 6"/>
+    </g></a>
+<a href="https://nu-lungji.github.io/Problem-Solving-Factory/CodeReview/CodeReview-Day06.html" aria-label="Week 01 Day06 · 복합 정렬과 동점 처리"><g transform="translate(710 143)">
+      <rect class="tile" x="1" y="1" width="326" height="68" rx="11"/>
+      <text class="day" x="18" y="28">Day06</text>
+      <text class="topic" x="18" y="51">복합 정렬과 동점 처리</text>
+      <path class="arrow" d="M289 35h17m-6-6 6 6-6 6"/>
+    </g></a>
+<text class="week" x="23" y="256">Week 02</text>
+<path class="rule" d="M23 267H1038"/>
+<a href="https://nu-lungji.github.io/Problem-Solving-Factory/CodeReview/Week02/CodeReview-Day01.html" aria-label="Week 02 Day01 · 완전탐색"><g transform="translate(22 277)">
+      <rect class="tile" x="1" y="1" width="326" height="68" rx="11"/>
+      <text class="day" x="18" y="28">Day01</text>
+      <text class="topic" x="18" y="51">완전탐색</text>
+      <path class="arrow" d="M289 35h17m-6-6 6 6-6 6"/>
+    </g></a>
+<a href="https://nu-lungji.github.io/Problem-Solving-Factory/CodeReview/Week02/CodeReview-Day02.html" aria-label="Week 02 Day02 · 순열 생성"><g transform="translate(366 277)">
+      <rect class="tile" x="1" y="1" width="326" height="68" rx="11"/>
+      <text class="day" x="18" y="28">Day02</text>
+      <text class="topic" x="18" y="51">순열 생성</text>
+      <path class="arrow" d="M289 35h17m-6-6 6 6-6 6"/>
+    </g></a>
+<a href="https://nu-lungji.github.io/Problem-Solving-Factory/CodeReview/Week02/CodeReview-Day03.html" aria-label="Week 02 Day03 · 조합과 부분집합"><g transform="translate(710 277)">
+      <rect class="tile" x="1" y="1" width="326" height="68" rx="11"/>
+      <text class="day" x="18" y="28">Day03</text>
+      <text class="topic" x="18" y="51">조합과 부분집합</text>
+      <path class="arrow" d="M289 35h17m-6-6 6 6-6 6"/>
+    </g></a>
+<a href="https://nu-lungji.github.io/Problem-Solving-Factory/CodeReview/Week02/CodeReview-Day04.html" aria-label="Week 02 Day04 · 중복 선택과 중복 제거"><g transform="translate(22 359)">
+      <rect class="tile" x="1" y="1" width="326" height="68" rx="11"/>
+      <text class="day" x="18" y="28">Day04</text>
+      <text class="topic" x="18" y="51">중복 선택과 중복 제거</text>
+      <path class="arrow" d="M289 35h17m-6-6 6 6-6 6"/>
+    </g></a>
+<a href="https://nu-lungji.github.io/Problem-Solving-Factory/CodeReview/Week02/CodeReview-Day05.html" aria-label="Week 02 Day05 · 선택과 상태 복구"><g transform="translate(366 359)">
+      <rect class="tile" x="1" y="1" width="326" height="68" rx="11"/>
+      <text class="day" x="18" y="28">Day05</text>
+      <text class="topic" x="18" y="51">선택과 상태 복구</text>
+      <path class="arrow" d="M289 35h17m-6-6 6 6-6 6"/>
+    </g></a>
+<a href="https://nu-lungji.github.io/Problem-Solving-Factory/CodeReview/Week02/CodeReview-Day06.html" aria-label="Week 02 Day06 · 가지치기"><g transform="translate(710 359)">
+      <rect class="tile" x="1" y="1" width="326" height="68" rx="11"/>
+      <text class="day" x="18" y="28">Day06</text>
+      <text class="topic" x="18" y="51">가지치기</text>
+      <path class="arrow" d="M289 35h17m-6-6 6 6-6 6"/>
+    </g></a>
+<text class="week" x="23" y="472">Week 03</text>
+<path class="rule" d="M23 483H1038"/>
+<a href="https://nu-lungji.github.io/Problem-Solving-Factory/CodeReview/Week03/CodeReview-Day01.html" aria-label="Week 03 Day01 · 누적합"><g transform="translate(22 493)">
+      <rect class="tile" x="1" y="1" width="326" height="68" rx="11"/>
+      <text class="day" x="18" y="28">Day01</text>
+      <text class="topic" x="18" y="51">누적합</text>
+
+    <path class="arrow" d="M294 33h14m-5-5 5 5-5 5"/></g></a>
+<a href="https://nu-lungji.github.io/Problem-Solving-Factory/CodeReview/Week03/CodeReview-Day02.html" aria-label="Week 03 Day02 · 연속 구간"><g transform="translate(366 493)">
+      <rect class="tile" x="1" y="1" width="326" height="68" rx="11"/>
+      <text class="day" x="18" y="28">Day02</text>
+      <text class="topic" x="18" y="51">연속 구간</text>
+
+    <path class="arrow" d="M294 33h14m-5-5 5 5-5 5"/></g></a>
+<a href="https://nu-lungji.github.io/Problem-Solving-Factory/CodeReview/Week03/CodeReview-Day03.html" aria-label="Week 03 Day03 · 정렬과 양끝 포인터"><g transform="translate(710 493)">
+      <rect class="tile" x="1" y="1" width="326" height="68" rx="11"/>
+      <text class="day" x="18" y="28">Day03</text>
+      <text class="topic" x="18" y="51">정렬과 양끝 포인터</text>
+
+    <path class="arrow" d="M294 33h14m-5-5 5 5-5 5"/></g></a>
+<a href="https://nu-lungji.github.io/Problem-Solving-Factory/CodeReview/Week03/CodeReview-Day04.html" aria-label="Week 03 Day04 · 이분 탐색 경계"><g transform="translate(22 575)">
+      <rect class="tile" x="1" y="1" width="326" height="68" rx="11"/>
+      <text class="day" x="18" y="28">Day04</text>
+      <text class="topic" x="18" y="51">이분 탐색 경계</text>
+
+    <path class="arrow" d="M294 33h14m-5-5 5 5-5 5"/></g></a>
+<a href="https://nu-lungji.github.io/Problem-Solving-Factory/CodeReview/Week03/CodeReview-Day05.html" aria-label="Week 03 Day05 · 매개변수 탐색"><g transform="translate(366 575)">
+      <rect class="tile" x="1" y="1" width="326" height="68" rx="11"/>
+      <text class="day" x="18" y="28">Day05</text>
+      <text class="topic" x="18" y="51">매개변수 탐색</text>
+
+    <path class="arrow" d="M294 33h14m-5-5 5 5-5 5"/></g></a>
+<a href="https://nu-lungji.github.io/Problem-Solving-Factory/CodeReview/Week03/CodeReview-Day06.html" aria-label="Week 03 Day06 · 그리디 선택"><g transform="translate(710 575)">
+      <rect class="tile" x="1" y="1" width="326" height="68" rx="11"/>
+      <text class="day" x="18" y="28">Day06</text>
+      <text class="topic" x="18" y="51">그리디 선택</text>
+
+    <path class="arrow" d="M294 33h14m-5-5 5 5-5 5"/></g></a>
+</svg>
