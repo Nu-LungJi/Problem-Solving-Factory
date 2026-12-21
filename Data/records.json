@@ -1727,5 +1727,70 @@
     "name": "PG_42885_Retry",
     "id": "Week03/Day07/PG_42885",
     "date": "2026-12-20"
+  },
+  {
+    "title": "DFS와 BFS",
+    "url": "https://www.acmicpc.net/problem/1260",
+    "platform": "BOJ",
+    "key": "BOJ_1260",
+    "type": "required",
+    "week": 4,
+    "day": 1,
+    "slot": null,
+    "name": "BOJ_1260",
+    "id": "Week04/Day01/BOJ_1260",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "바이러스",
+    "url": "https://www.acmicpc.net/problem/2606",
+    "platform": "BOJ",
+    "key": "BOJ_2606",
+    "type": "required",
+    "week": 4,
+    "day": 1,
+    "slot": null,
+    "name": "BOJ_2606",
+    "id": "Week04/Day01/BOJ_2606",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Find If Path Exists In Graph",
+    "url": "https://leetcode.com/problems/find-if-path-exists-in-graph/",
+    "platform": "LC",
+    "key": "LC_find_if_path_exists_in_graph",
+    "type": "optional",
+    "week": 4,
+    "day": 1,
+    "slot": null,
+    "name": "LC_find_if_path_exists_in_graph",
+    "id": "Week04/Day01/LC_find_if_path_exists_in_graph",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Keys And Rooms",
+    "url": "https://leetcode.com/problems/keys-and-rooms/",
+    "platform": "LC",
+    "key": "LC_keys_and_rooms",
+    "type": "optional",
+    "week": 4,
+    "day": 1,
+    "slot": null,
+    "name": "LC_keys_and_rooms",
+    "id": "Week04/Day01/LC_keys_and_rooms",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "연결 요소의 개수",
+    "url": "https://www.acmicpc.net/problem/11724",
+    "platform": "BOJ",
+    "key": "BOJ_11724",
+    "type": "optional",
+    "week": 4,
+    "day": 1,
+    "slot": null,
+    "name": "BOJ_11724",
+    "id": "Week04/Day01/BOJ_11724",
+    "date": "2026-12-21"
   }
 ]
