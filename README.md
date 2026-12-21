@@ -6,23 +6,23 @@
 
 연결 요소와 최단거리를 구별하고 방문 표시 시점, 여러 시작점, 경로 복원을 구현한다.
 
-[Day 1](#day-1) · [Day 2](#day-2) · [Day 3](#day-3) · [Day 4](#day-4) · [Day 5](#day-5) · [Day 6](#day-6) · [Day 7](#day-7)　|　[예비 문제 50개](reserve.md)
+[Day 1](#day-1) · [Day 2](#day-2) · [Day 3](#day-3) · [Day 4](#day-4) · [Day 5](#day-5) · [Day 6](#day-6) · [Day 7](#day-7)　|　[예비 문제 50개](Extra.md)
 
 <a id="day-1"></a>
 
 ## Day 1 · 그래프 순회
 
-**12/21 월　·　⬜ 미완료　·　목표 0/4**
+**12/21 월　·　✅ 완료　·　목표 4/4**
 
-필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+필수 **2/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [DFS와 BFS](https://www.acmicpc.net/problem/1260) | — |
-| ⬜ | 필수 | 백준 | [바이러스](https://www.acmicpc.net/problem/2606) | — |
-| ⬜ | 후보 | LeetCode | [Find If Path Exists In Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | — |
-| ⬜ | 후보 | LeetCode | [Keys And Rooms](https://leetcode.com/problems/keys-and-rooms/) | — |
-| ⬜ | 후보 | 백준 | [연결 요소의 개수](https://www.acmicpc.net/problem/11724) | — |
+| ✅ | 필수 | 백준 | [DFS와 BFS](https://www.acmicpc.net/problem/1260) | [코드](Solutions/Day01/BOJ_1260.cpp) |
+| ✅ | 필수 | 백준 | [바이러스](https://www.acmicpc.net/problem/2606) | [코드](Solutions/Day01/BOJ_2606.cpp) |
+| ✅ | 후보 | LeetCode | [Find If Path Exists In Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | [코드](Solutions/Day01/LC_find_if_path_exists_in_graph.cpp) |
+| ✅ | 후보 | LeetCode | [Keys And Rooms](https://leetcode.com/problems/keys-and-rooms/) | [코드](Solutions/Day01/LC_keys_and_rooms.cpp) |
+| ✅ | 후보 | 백준 | [연결 요소의 개수](https://www.acmicpc.net/problem/11724) | [코드](Solutions/Day01/BOJ_11724.cpp) |
 
 <a id="day-2"></a>
 
