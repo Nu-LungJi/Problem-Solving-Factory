@@ -28,17 +28,17 @@
 
 ## Day 2 · 연결 요소
 
-**12/22 화　·　⬜ 미완료　·　목표 0/4**
+**12/22 화　·　✅ 완료　·　목표 4/4**
 
-필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+필수 **2/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [단지번호붙이기](https://www.acmicpc.net/problem/2667) | — |
-| ⬜ | 필수 | 백준 | [유기농 배추](https://www.acmicpc.net/problem/1012) | — |
-| ⬜ | 후보 | LeetCode | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | — |
-| ⬜ | 후보 | 백준 | [섬의 개수](https://www.acmicpc.net/problem/4963) | — |
-| ⬜ | 후보 | LeetCode | [Max Area Of Island](https://leetcode.com/problems/max-area-of-island/) | — |
+| ✅ | 필수 | 백준 | [단지번호붙이기](https://www.acmicpc.net/problem/2667) | [코드](Solutions/Day02/BOJ_2667.cpp) |
+| ✅ | 필수 | 백준 | [유기농 배추](https://www.acmicpc.net/problem/1012) | [코드](Solutions/Day02/BOJ_1012.cpp) |
+| ✅ | 후보 | LeetCode | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | [코드](Solutions/Day02/LC_number_of_islands.cpp) |
+| ✅ | 후보 | 백준 | [섬의 개수](https://www.acmicpc.net/problem/4963) | [코드](Solutions/Day02/BOJ_4963.cpp) |
+| ✅ | 후보 | LeetCode | [Max Area Of Island](https://leetcode.com/problems/max-area-of-island/) | [코드](Solutions/Day02/LC_max_area_of_island.cpp) |
 
 <a id="day-3"></a>
 
