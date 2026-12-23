@@ -1857,5 +1857,70 @@
     "name": "LC_max_area_of_island",
     "id": "Week04/Day02/LC_max_area_of_island",
     "date": "2026-12-22"
+  },
+  {
+    "title": "미로 탐색",
+    "url": "https://www.acmicpc.net/problem/2178",
+    "platform": "BOJ",
+    "key": "BOJ_2178",
+    "type": "required",
+    "week": 4,
+    "day": 3,
+    "slot": null,
+    "name": "BOJ_2178",
+    "id": "Week04/Day03/BOJ_2178",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "게임 맵 최단거리",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/1844",
+    "platform": "PG",
+    "key": "PG_1844",
+    "type": "required",
+    "week": 4,
+    "day": 3,
+    "slot": null,
+    "name": "PG_1844",
+    "id": "Week04/Day03/PG_1844",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Shortest Path in Binary Matrix",
+    "url": "https://leetcode.com/problems/shortest-path-in-binary-matrix/",
+    "platform": "LC",
+    "key": "LC_shortest_path_in_binary_matrix",
+    "type": "optional",
+    "week": 4,
+    "day": 3,
+    "slot": null,
+    "name": "LC_shortest_path_in_binary_matrix",
+    "id": "Week04/Day03/LC_shortest_path_in_binary_matrix",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Nearest Exit From Entrance In Maze",
+    "url": "https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/",
+    "platform": "LC",
+    "key": "LC_nearest_exit_from_entrance_in_maze",
+    "type": "optional",
+    "week": 4,
+    "day": 3,
+    "slot": null,
+    "name": "LC_nearest_exit_from_entrance_in_maze",
+    "id": "Week04/Day03/LC_nearest_exit_from_entrance_in_maze",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "나이트의 이동",
+    "url": "https://www.acmicpc.net/problem/7562",
+    "platform": "BOJ",
+    "key": "BOJ_7562",
+    "type": "optional",
+    "week": 4,
+    "day": 3,
+    "slot": null,
+    "name": "BOJ_7562",
+    "id": "Week04/Day03/BOJ_7562",
+    "date": "2026-12-23"
   }
 ]
