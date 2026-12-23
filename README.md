@@ -44,17 +44,17 @@
 
 ## Day 3 · 무가중 최단거리
 
-**12/23 수　·　⬜ 미완료　·　목표 0/4**
+**12/23 수　·　✅ 완료　·　목표 4/4**
 
-필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+필수 **2/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [미로 탐색](https://www.acmicpc.net/problem/2178) | — |
-| ⬜ | 필수 | 프로그래머스 | [게임 맵 최단거리](https://school.programmers.co.kr/learn/courses/30/lessons/1844) | — |
-| ⬜ | 후보 | LeetCode | [Shortest Path in Binary Matrix](https://leetcode.com/problems/shortest-path-in-binary-matrix/) | — |
-| ⬜ | 후보 | LeetCode | [Nearest Exit From Entrance In Maze](https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/) | — |
-| ⬜ | 후보 | 백준 | [나이트의 이동](https://www.acmicpc.net/problem/7562) | — |
+| ✅ | 필수 | 백준 | [미로 탐색](https://www.acmicpc.net/problem/2178) | [코드](Solutions/Day03/BOJ_2178.cpp) |
+| ✅ | 필수 | 프로그래머스 | [게임 맵 최단거리](https://school.programmers.co.kr/learn/courses/30/lessons/1844) | [코드](Solutions/Day03/PG_1844.cpp) |
+| ✅ | 후보 | LeetCode | [Shortest Path in Binary Matrix](https://leetcode.com/problems/shortest-path-in-binary-matrix/) | [코드](Solutions/Day03/LC_shortest_path_in_binary_matrix.cpp) |
+| ✅ | 후보 | LeetCode | [Nearest Exit From Entrance In Maze](https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/) | [코드](Solutions/Day03/LC_nearest_exit_from_entrance_in_maze.cpp) |
+| ✅ | 후보 | 백준 | [나이트의 이동](https://www.acmicpc.net/problem/7562) | [코드](Solutions/Day03/BOJ_7562.cpp) |
 
 <a id="day-4"></a>
 
