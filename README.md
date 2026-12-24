@@ -60,17 +60,17 @@
 
 ## Day 4 · 다중 시작점
 
-**12/24 목　·　⬜ 미완료　·　목표 0/4**
+**12/24 목　·　✅ 완료　·　목표 4/4**
 
-필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+필수 **2/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [토마토](https://www.acmicpc.net/problem/7576) | — |
-| ⬜ | 필수 | LeetCode | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | — |
-| ⬜ | 후보 | LeetCode | [01 Matrix](https://leetcode.com/problems/01-matrix/) | — |
-| ⬜ | 후보 | LeetCode | [As Far From Land As Possible](https://leetcode.com/problems/as-far-from-land-as-possible/) | — |
-| ⬜ | 후보 | LeetCode | [Map Of Highest Peak](https://leetcode.com/problems/map-of-highest-peak/) | — |
+| ✅ | 필수 | 백준 | [토마토](https://www.acmicpc.net/problem/7576) | [코드](Solutions/Day04/BOJ_7576.cpp) |
+| ✅ | 필수 | LeetCode | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | [코드](Solutions/Day04/LC_rotting_oranges.cpp) |
+| ✅ | 후보 | LeetCode | [01 Matrix](https://leetcode.com/problems/01-matrix/) | [코드](Solutions/Day04/LC_01_matrix.cpp) |
+| ✅ | 후보 | LeetCode | [As Far From Land As Possible](https://leetcode.com/problems/as-far-from-land-as-possible/) | [코드](Solutions/Day04/LC_as_far_from_land_as_possible.cpp) |
+| ✅ | 후보 | LeetCode | [Map Of Highest Peak](https://leetcode.com/problems/map-of-highest-peak/) | [코드](Solutions/Day04/LC_map_of_highest_peak.cpp) |
 
 <a id="day-5"></a>
 
