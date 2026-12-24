@@ -1922,5 +1922,70 @@
     "name": "BOJ_7562",
     "id": "Week04/Day03/BOJ_7562",
     "date": "2026-12-23"
+  },
+  {
+    "title": "토마토",
+    "url": "https://www.acmicpc.net/problem/7576",
+    "platform": "BOJ",
+    "key": "BOJ_7576",
+    "type": "required",
+    "week": 4,
+    "day": 4,
+    "slot": null,
+    "name": "BOJ_7576",
+    "id": "Week04/Day04/BOJ_7576",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "Rotting Oranges",
+    "url": "https://leetcode.com/problems/rotting-oranges/",
+    "platform": "LC",
+    "key": "LC_rotting_oranges",
+    "type": "required",
+    "week": 4,
+    "day": 4,
+    "slot": null,
+    "name": "LC_rotting_oranges",
+    "id": "Week04/Day04/LC_rotting_oranges",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "01 Matrix",
+    "url": "https://leetcode.com/problems/01-matrix/",
+    "platform": "LC",
+    "key": "LC_01_matrix",
+    "type": "optional",
+    "week": 4,
+    "day": 4,
+    "slot": null,
+    "name": "LC_01_matrix",
+    "id": "Week04/Day04/LC_01_matrix",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "As Far From Land As Possible",
+    "url": "https://leetcode.com/problems/as-far-from-land-as-possible/",
+    "platform": "LC",
+    "key": "LC_as_far_from_land_as_possible",
+    "type": "optional",
+    "week": 4,
+    "day": 4,
+    "slot": null,
+    "name": "LC_as_far_from_land_as_possible",
+    "id": "Week04/Day04/LC_as_far_from_land_as_possible",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "Map Of Highest Peak",
+    "url": "https://leetcode.com/problems/map-of-highest-peak/",
+    "platform": "LC",
+    "key": "LC_map_of_highest_peak",
+    "type": "optional",
+    "week": 4,
+    "day": 4,
+    "slot": null,
+    "name": "LC_map_of_highest_peak",
+    "id": "Week04/Day04/LC_map_of_highest_peak",
+    "date": "2026-12-24"
   }
 ]
