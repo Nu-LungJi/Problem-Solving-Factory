@@ -76,17 +76,17 @@
 
 ## Day 5 · 경로와 상태 복원
 
-**12/25 금　·　⬜ 미완료　·　목표 0/4**
+**12/25 금　·　✅ 완료　·　목표 4/4**
 
-필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+필수 **2/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [숨바꼭질 4](https://www.acmicpc.net/problem/13913) | — |
-| ⬜ | 필수 | 백준 | [벽 부수고 이동하기](https://www.acmicpc.net/problem/2206) | — |
-| ⬜ | 후보 | LeetCode | [Shortest Path In A Grid With Obstacles Elimination](https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination/) | — |
-| ⬜ | 후보 | 백준 | [말이 되고픈 원숭이](https://www.acmicpc.net/problem/1600) | — |
-| ⬜ | 후보 | LeetCode | [Open The Lock](https://leetcode.com/problems/open-the-lock/) | — |
+| ✅ | 필수 | 백준 | [숨바꼭질 4](https://www.acmicpc.net/problem/13913) | [코드](Solutions/Day05/BOJ_13913.cpp) |
+| ✅ | 필수 | 백준 | [벽 부수고 이동하기](https://www.acmicpc.net/problem/2206) | [코드](Solutions/Day05/BOJ_2206.cpp) |
+| ✅ | 후보 | LeetCode | [Shortest Path In A Grid With Obstacles Elimination](https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination/) | [코드](Solutions/Day05/LC_shortest_path_in_a_grid_with_obstacles_elimination.cpp) |
+| ✅ | 후보 | 백준 | [말이 되고픈 원숭이](https://www.acmicpc.net/problem/1600) | [코드](Solutions/Day05/BOJ_1600.cpp) |
+| ✅ | 후보 | LeetCode | [Open The Lock](https://leetcode.com/problems/open-the-lock/) | [코드](Solutions/Day05/LC_open_the_lock.cpp) |
 
 <a id="day-6"></a>
 
