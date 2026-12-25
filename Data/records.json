@@ -1987,5 +1987,70 @@
     "name": "LC_map_of_highest_peak",
     "id": "Week04/Day04/LC_map_of_highest_peak",
     "date": "2026-12-24"
+  },
+  {
+    "title": "숨바꼭질 4",
+    "url": "https://www.acmicpc.net/problem/13913",
+    "platform": "BOJ",
+    "key": "BOJ_13913",
+    "type": "required",
+    "week": 4,
+    "day": 5,
+    "slot": null,
+    "name": "BOJ_13913",
+    "id": "Week04/Day05/BOJ_13913",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "벽 부수고 이동하기",
+    "url": "https://www.acmicpc.net/problem/2206",
+    "platform": "BOJ",
+    "key": "BOJ_2206",
+    "type": "required",
+    "week": 4,
+    "day": 5,
+    "slot": null,
+    "name": "BOJ_2206",
+    "id": "Week04/Day05/BOJ_2206",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Shortest Path In A Grid With Obstacles Elimination",
+    "url": "https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination/",
+    "platform": "LC",
+    "key": "LC_shortest_path_in_a_grid_with_obstacles_elimination",
+    "type": "optional",
+    "week": 4,
+    "day": 5,
+    "slot": null,
+    "name": "LC_shortest_path_in_a_grid_with_obstacles_elimination",
+    "id": "Week04/Day05/LC_shortest_path_in_a_grid_with_obstacles_elimination",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "말이 되고픈 원숭이",
+    "url": "https://www.acmicpc.net/problem/1600",
+    "platform": "BOJ",
+    "key": "BOJ_1600",
+    "type": "optional",
+    "week": 4,
+    "day": 5,
+    "slot": null,
+    "name": "BOJ_1600",
+    "id": "Week04/Day05/BOJ_1600",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Open The Lock",
+    "url": "https://leetcode.com/problems/open-the-lock/",
+    "platform": "LC",
+    "key": "LC_open_the_lock",
+    "type": "optional",
+    "week": 4,
+    "day": 5,
+    "slot": null,
+    "name": "LC_open_the_lock",
+    "id": "Week04/Day05/LC_open_the_lock",
+    "date": "2026-12-25"
   }
 ]
