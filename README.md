@@ -92,17 +92,17 @@
 
 ## Day 6 · 그래프 조건 판별
 
-**12/26 토　·　⬜ 미완료　·　목표 0/4**
+**12/26 토　·　✅ 완료　·　목표 4/4**
 
-필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+필수 **2/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [이분 그래프](https://www.acmicpc.net/problem/1707) | — |
-| ⬜ | 필수 | 프로그래머스 | [단어 변환](https://school.programmers.co.kr/learn/courses/30/lessons/43163) | — |
-| ⬜ | 후보 | LeetCode | [Possible Bipartition](https://leetcode.com/problems/possible-bipartition/) | — |
-| ⬜ | 후보 | LeetCode | [Is Graph Bipartite](https://leetcode.com/problems/is-graph-bipartite/) | — |
-| ⬜ | 후보 | LeetCode | [Minimum Genetic Mutation](https://leetcode.com/problems/minimum-genetic-mutation/) | — |
+| ✅ | 필수 | 백준 | [이분 그래프](https://www.acmicpc.net/problem/1707) | [코드](Solutions/Day06/BOJ_1707.cpp) |
+| ✅ | 필수 | 프로그래머스 | [단어 변환](https://school.programmers.co.kr/learn/courses/30/lessons/43163) | [코드](Solutions/Day06/PG_43163.cpp) |
+| ✅ | 후보 | LeetCode | [Possible Bipartition](https://leetcode.com/problems/possible-bipartition/) | [코드](Solutions/Day06/LC_possible_bipartition.cpp) |
+| ✅ | 후보 | LeetCode | [Is Graph Bipartite](https://leetcode.com/problems/is-graph-bipartite/) | [코드](Solutions/Day06/LC_is_graph_bipartite.cpp) |
+| ✅ | 후보 | LeetCode | [Minimum Genetic Mutation](https://leetcode.com/problems/minimum-genetic-mutation/) | [코드](Solutions/Day06/LC_minimum_genetic_mutation.cpp) |
 
 <a id="day-7"></a>
 
