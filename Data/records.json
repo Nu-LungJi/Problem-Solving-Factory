@@ -2052,5 +2052,70 @@
     "name": "LC_open_the_lock",
     "id": "Week04/Day05/LC_open_the_lock",
     "date": "2026-12-25"
+  },
+  {
+    "title": "이분 그래프",
+    "url": "https://www.acmicpc.net/problem/1707",
+    "platform": "BOJ",
+    "key": "BOJ_1707",
+    "type": "required",
+    "week": 4,
+    "day": 6,
+    "slot": null,
+    "name": "BOJ_1707",
+    "id": "Week04/Day06/BOJ_1707",
+    "date": "2026-12-26"
+  },
+  {
+    "title": "단어 변환",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/43163",
+    "platform": "PG",
+    "key": "PG_43163",
+    "type": "required",
+    "week": 4,
+    "day": 6,
+    "slot": null,
+    "name": "PG_43163",
+    "id": "Week04/Day06/PG_43163",
+    "date": "2026-12-26"
+  },
+  {
+    "title": "Possible Bipartition",
+    "url": "https://leetcode.com/problems/possible-bipartition/",
+    "platform": "LC",
+    "key": "LC_possible_bipartition",
+    "type": "optional",
+    "week": 4,
+    "day": 6,
+    "slot": null,
+    "name": "LC_possible_bipartition",
+    "id": "Week04/Day06/LC_possible_bipartition",
+    "date": "2026-12-26"
+  },
+  {
+    "title": "Is Graph Bipartite",
+    "url": "https://leetcode.com/problems/is-graph-bipartite/",
+    "platform": "LC",
+    "key": "LC_is_graph_bipartite",
+    "type": "optional",
+    "week": 4,
+    "day": 6,
+    "slot": null,
+    "name": "LC_is_graph_bipartite",
+    "id": "Week04/Day06/LC_is_graph_bipartite",
+    "date": "2026-12-26"
+  },
+  {
+    "title": "Minimum Genetic Mutation",
+    "url": "https://leetcode.com/problems/minimum-genetic-mutation/",
+    "platform": "LC",
+    "key": "LC_minimum_genetic_mutation",
+    "type": "optional",
+    "week": 4,
+    "day": 6,
+    "slot": null,
+    "name": "LC_minimum_genetic_mutation",
+    "id": "Week04/Day06/LC_minimum_genetic_mutation",
+    "date": "2026-12-26"
   }
 ]
