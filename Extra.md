@@ -27,8 +27,8 @@
 - [x] 백준 · [ROT13](https://www.acmicpc.net/problem/11655)
 - [x] 백준 · [8진수 2진수](https://www.acmicpc.net/problem/1212)
 - [x] LeetCode · [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/)
-- [ ] LeetCode · [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)
-- [ ] 프로그래머스 · [문자열 내림차순으로 배치하기](https://school.programmers.co.kr/learn/courses/30/lessons/12917)
+- [x] LeetCode · [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)
+- [x] 프로그래머스 · [문자열 내림차순으로 배치하기](https://school.programmers.co.kr/learn/courses/30/lessons/12917)
 
 ## 빈도와 집합
 
