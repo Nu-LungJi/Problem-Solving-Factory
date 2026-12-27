@@ -2169,5 +2169,44 @@
     "name": "PG_43163_Retry",
     "id": "Week04/Day07/PG_43163",
     "date": "2026-12-27"
+  },
+  {
+    "title": "Valid Palindrome",
+    "url": "https://leetcode.com/problems/valid-palindrome/",
+    "platform": "LC",
+    "key": "LC_valid_palindrome",
+    "type": "extra",
+    "week": 1,
+    "day": 0,
+    "slot": null,
+    "name": "LC_valid_palindrome",
+    "id": "Week01/Extra/LC_valid_palindrome",
+    "date": "2026-12-27"
+  },
+  {
+    "title": "문자열 내림차순으로 배치하기",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12917",
+    "platform": "PG",
+    "key": "PG_12917",
+    "type": "extra",
+    "week": 1,
+    "day": 0,
+    "slot": null,
+    "name": "PG_12917",
+    "id": "Week01/Extra/PG_12917",
+    "date": "2026-12-27"
+  },
+  {
+    "title": "좋다",
+    "url": "https://www.acmicpc.net/problem/1253",
+    "platform": "BOJ",
+    "key": "BOJ_1253",
+    "type": "extra",
+    "week": 3,
+    "day": 0,
+    "slot": null,
+    "name": "BOJ_1253",
+    "id": "Week03/Extra/BOJ_1253",
+    "date": "2026-12-27"
   }
 ]
