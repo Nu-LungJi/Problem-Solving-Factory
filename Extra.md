@@ -47,7 +47,7 @@
 - [ ] 43 · LeetCode · [Merge Intervals](https://leetcode.com/problems/merge-intervals/)
 - [ ] 44 · LeetCode · [Insert Interval](https://leetcode.com/problems/insert-interval/)
 - [ ] 45 · 백준 · [용액](https://www.acmicpc.net/problem/2467)
-- [ ] 46 · 백준 · [좋다](https://www.acmicpc.net/problem/1253)
+- [x] 46 · 백준 · [좋다](https://www.acmicpc.net/problem/1253)
 - [ ] 47 · 백준 · [소수의 연속합](https://www.acmicpc.net/problem/1644)
 - [ ] 48 · 백준 · [잃어버린 괄호](https://www.acmicpc.net/problem/1541)
 - [ ] 49 · 백준 · [주유소](https://www.acmicpc.net/problem/13305)
