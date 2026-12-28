@@ -2208,5 +2208,70 @@
     "name": "BOJ_1253",
     "id": "Week03/Extra/BOJ_1253",
     "date": "2026-12-27"
+  },
+  {
+    "title": "스위치 켜고 끄기",
+    "url": "https://www.acmicpc.net/problem/1244",
+    "platform": "BOJ",
+    "key": "BOJ_1244",
+    "type": "required",
+    "week": 5,
+    "day": 1,
+    "slot": null,
+    "name": "BOJ_1244",
+    "id": "Week05/Day01/BOJ_1244",
+    "date": "2026-12-28"
+  },
+  {
+    "title": "동영상 재생기",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/340213",
+    "platform": "PG",
+    "key": "PG_340213",
+    "type": "required",
+    "week": 5,
+    "day": 1,
+    "slot": null,
+    "name": "PG_340213",
+    "id": "Week05/Day01/PG_340213",
+    "date": "2026-12-28"
+  },
+  {
+    "title": "Robot Return To Origin",
+    "url": "https://leetcode.com/problems/robot-return-to-origin/",
+    "platform": "LC",
+    "key": "LC_robot_return_to_origin",
+    "type": "optional",
+    "week": 5,
+    "day": 1,
+    "slot": null,
+    "name": "LC_robot_return_to_origin",
+    "id": "Week05/Day01/LC_robot_return_to_origin",
+    "date": "2026-12-28"
+  },
+  {
+    "title": "Crawler Log Folder",
+    "url": "https://leetcode.com/problems/crawler-log-folder/",
+    "platform": "LC",
+    "key": "LC_crawler_log_folder",
+    "type": "optional",
+    "week": 5,
+    "day": 1,
+    "slot": null,
+    "name": "LC_crawler_log_folder",
+    "id": "Week05/Day01/LC_crawler_log_folder",
+    "date": "2026-12-28"
+  },
+  {
+    "title": "Baseball Game",
+    "url": "https://leetcode.com/problems/baseball-game/",
+    "platform": "LC",
+    "key": "LC_baseball_game",
+    "type": "optional",
+    "week": 5,
+    "day": 1,
+    "slot": null,
+    "name": "LC_baseball_game",
+    "id": "Week05/Day01/LC_baseball_game",
+    "date": "2026-12-28"
   }
 ]
