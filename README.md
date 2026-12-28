@@ -6,23 +6,23 @@
 
 좌표와 방향을 일관되게 표현하고 한 턴의 읽기·쓰기를 나눠 동시에 일어나는 갱신을 처리한다.
 
-[Day 1](#day-1) · [Day 2](#day-2) · [Day 3](#day-3) · [Day 4](#day-4) · [Day 5](#day-5) · [Day 6](#day-6) · [Day 7](#day-7)　|　[예비 문제 50개](reserve.md)
+[Day 1](#day-1) · [Day 2](#day-2) · [Day 3](#day-3) · [Day 4](#day-4) · [Day 5](#day-5) · [Day 6](#day-6) · [Day 7](#day-7)　|　[예비 문제 50개](Extra.md)
 
 <a id="day-1"></a>
 
 ## Day 1 · 순서대로 상태 갱신
 
-**12/28 월　·　⬜ 미완료　·　목표 0/4**
+**12/28 월　·　✅ 완료　·　목표 4/4**
 
-필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+필수 **2/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [스위치 켜고 끄기](https://www.acmicpc.net/problem/1244) | — |
-| ⬜ | 필수 | 프로그래머스 | [동영상 재생기](https://school.programmers.co.kr/learn/courses/30/lessons/340213) | — |
-| ⬜ | 후보 | LeetCode | [Robot Return To Origin](https://leetcode.com/problems/robot-return-to-origin/) | — |
-| ⬜ | 후보 | LeetCode | [Crawler Log Folder](https://leetcode.com/problems/crawler-log-folder/) | — |
-| ⬜ | 후보 | LeetCode | [Baseball Game](https://leetcode.com/problems/baseball-game/) | — |
+| ✅ | 필수 | 백준 | [스위치 켜고 끄기](https://www.acmicpc.net/problem/1244) | [코드](Solutions/Day01/BOJ_1244.cpp) |
+| ✅ | 필수 | 프로그래머스 | [동영상 재생기](https://school.programmers.co.kr/learn/courses/30/lessons/340213) | [코드](Solutions/Day01/PG_340213.cpp) |
+| ✅ | 후보 | LeetCode | [Robot Return To Origin](https://leetcode.com/problems/robot-return-to-origin/) | [코드](Solutions/Day01/LC_robot_return_to_origin.cpp) |
+| ✅ | 후보 | LeetCode | [Crawler Log Folder](https://leetcode.com/problems/crawler-log-folder/) | [코드](Solutions/Day01/LC_crawler_log_folder.cpp) |
+| ✅ | 후보 | LeetCode | [Baseball Game](https://leetcode.com/problems/baseball-game/) | [코드](Solutions/Day01/LC_baseball_game.cpp) |
 
 <a id="day-2"></a>
 
