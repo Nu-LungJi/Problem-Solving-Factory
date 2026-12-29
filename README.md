@@ -28,17 +28,17 @@
 
 ## Day 2 · 격자 순회
 
-**12/29 화　·　⬜ 미완료　·　목표 0/4**
+**12/29 화　·　✅ 완료　·　목표 4/4**
 
-필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+필수 **2/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | LeetCode | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | — |
-| ⬜ | 필수 | LeetCode | [Rotate Image](https://leetcode.com/problems/rotate-image/) | — |
-| ⬜ | 후보 | LeetCode | [Spiral Matrix Ii](https://leetcode.com/problems/spiral-matrix-ii/) | — |
-| ⬜ | 후보 | LeetCode | [Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse/) | — |
-| ⬜ | 후보 | 백준 | [배열 돌리기 1](https://www.acmicpc.net/problem/16926) | — |
+| ✅ | 필수 | LeetCode | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | [코드](Solutions/Day02/LC_spiral_matrix.cpp) |
+| ✅ | 필수 | LeetCode | [Rotate Image](https://leetcode.com/problems/rotate-image/) | [코드](Solutions/Day02/LC_rotate_image.cpp) |
+| ✅ | 후보 | LeetCode | [Spiral Matrix Ii](https://leetcode.com/problems/spiral-matrix-ii/) | [코드](Solutions/Day02/LC_spiral_matrix_ii.cpp) |
+| ✅ | 후보 | LeetCode | [Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse/) | [코드](Solutions/Day02/LC_diagonal_traverse.cpp) |
+| ✅ | 후보 | 백준 | [배열 돌리기 1](https://www.acmicpc.net/problem/16926) | [코드](Solutions/Day02/BOJ_16926.cpp) |
 
 <a id="day-3"></a>
 
