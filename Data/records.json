@@ -2273,5 +2273,70 @@
     "name": "LC_baseball_game",
     "id": "Week05/Day01/LC_baseball_game",
     "date": "2026-12-28"
+  },
+  {
+    "title": "Spiral Matrix",
+    "url": "https://leetcode.com/problems/spiral-matrix/",
+    "platform": "LC",
+    "key": "LC_spiral_matrix",
+    "type": "required",
+    "week": 5,
+    "day": 2,
+    "slot": null,
+    "name": "LC_spiral_matrix",
+    "id": "Week05/Day02/LC_spiral_matrix",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Rotate Image",
+    "url": "https://leetcode.com/problems/rotate-image/",
+    "platform": "LC",
+    "key": "LC_rotate_image",
+    "type": "required",
+    "week": 5,
+    "day": 2,
+    "slot": null,
+    "name": "LC_rotate_image",
+    "id": "Week05/Day02/LC_rotate_image",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Spiral Matrix Ii",
+    "url": "https://leetcode.com/problems/spiral-matrix-ii/",
+    "platform": "LC",
+    "key": "LC_spiral_matrix_ii",
+    "type": "optional",
+    "week": 5,
+    "day": 2,
+    "slot": null,
+    "name": "LC_spiral_matrix_ii",
+    "id": "Week05/Day02/LC_spiral_matrix_ii",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Diagonal Traverse",
+    "url": "https://leetcode.com/problems/diagonal-traverse/",
+    "platform": "LC",
+    "key": "LC_diagonal_traverse",
+    "type": "optional",
+    "week": 5,
+    "day": 2,
+    "slot": null,
+    "name": "LC_diagonal_traverse",
+    "id": "Week05/Day02/LC_diagonal_traverse",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "배열 돌리기 1",
+    "url": "https://www.acmicpc.net/problem/16926",
+    "platform": "BOJ",
+    "key": "BOJ_16926",
+    "type": "optional",
+    "week": 5,
+    "day": 2,
+    "slot": null,
+    "name": "BOJ_16926",
+    "id": "Week05/Day02/BOJ_16926",
+    "date": "2026-12-29"
   }
 ]
