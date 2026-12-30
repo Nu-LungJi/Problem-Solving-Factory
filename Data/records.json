@@ -2338,5 +2338,70 @@
     "name": "BOJ_16926",
     "id": "Week05/Day02/BOJ_16926",
     "date": "2026-12-29"
+  },
+  {
+    "title": "로봇 청소기",
+    "url": "https://www.acmicpc.net/problem/14503",
+    "platform": "BOJ",
+    "key": "BOJ_14503",
+    "type": "required",
+    "week": 5,
+    "day": 3,
+    "slot": null,
+    "name": "BOJ_14503",
+    "id": "Week05/Day03/BOJ_14503",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "주사위 굴리기",
+    "url": "https://www.acmicpc.net/problem/14499",
+    "platform": "BOJ",
+    "key": "BOJ_14499",
+    "type": "required",
+    "week": 5,
+    "day": 3,
+    "slot": null,
+    "name": "BOJ_14499",
+    "id": "Week05/Day03/BOJ_14499",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "Walking Robot Simulation",
+    "url": "https://leetcode.com/problems/walking-robot-simulation/",
+    "platform": "LC",
+    "key": "LC_walking_robot_simulation",
+    "type": "optional",
+    "week": 5,
+    "day": 3,
+    "slot": null,
+    "name": "LC_walking_robot_simulation",
+    "id": "Week05/Day03/LC_walking_robot_simulation",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "톱니바퀴",
+    "url": "https://www.acmicpc.net/problem/14891",
+    "platform": "BOJ",
+    "key": "BOJ_14891",
+    "type": "optional",
+    "week": 5,
+    "day": 3,
+    "slot": null,
+    "name": "BOJ_14891",
+    "id": "Week05/Day03/BOJ_14891",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "Robot Bounded In Circle",
+    "url": "https://leetcode.com/problems/robot-bounded-in-circle/",
+    "platform": "LC",
+    "key": "LC_robot_bounded_in_circle",
+    "type": "optional",
+    "week": 5,
+    "day": 3,
+    "slot": null,
+    "name": "LC_robot_bounded_in_circle",
+    "id": "Week05/Day03/LC_robot_bounded_in_circle",
+    "date": "2026-12-30"
   }
 ]
