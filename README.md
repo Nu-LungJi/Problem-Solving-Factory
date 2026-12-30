@@ -44,17 +44,17 @@
 
 ## Day 3 · 이동과 회전
 
-**12/30 수　·　⬜ 미완료　·　목표 0/4**
+**12/30 수　·　✅ 완료　·　목표 4/4**
 
-필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+필수 **2/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | 백준 | [로봇 청소기](https://www.acmicpc.net/problem/14503) | — |
-| ⬜ | 필수 | 백준 | [주사위 굴리기](https://www.acmicpc.net/problem/14499) | — |
-| ⬜ | 후보 | LeetCode | [Walking Robot Simulation](https://leetcode.com/problems/walking-robot-simulation/) | — |
-| ⬜ | 후보 | 백준 | [톱니바퀴](https://www.acmicpc.net/problem/14891) | — |
-| ⬜ | 후보 | LeetCode | [Robot Bounded In Circle](https://leetcode.com/problems/robot-bounded-in-circle/) | — |
+| ✅ | 필수 | 백준 | [로봇 청소기](https://www.acmicpc.net/problem/14503) | [코드](Solutions/Day03/BOJ_14503.cpp) |
+| ✅ | 필수 | 백준 | [주사위 굴리기](https://www.acmicpc.net/problem/14499) | [코드](Solutions/Day03/BOJ_14499.cpp) |
+| ✅ | 후보 | LeetCode | [Walking Robot Simulation](https://leetcode.com/problems/walking-robot-simulation/) | [코드](Solutions/Day03/LC_walking_robot_simulation.cpp) |
+| ✅ | 후보 | 백준 | [톱니바퀴](https://www.acmicpc.net/problem/14891) | [코드](Solutions/Day03/BOJ_14891.cpp) |
+| ✅ | 후보 | LeetCode | [Robot Bounded In Circle](https://leetcode.com/problems/robot-bounded-in-circle/) | [코드](Solutions/Day03/LC_robot_bounded_in_circle.cpp) |
 
 <a id="day-4"></a>
 
