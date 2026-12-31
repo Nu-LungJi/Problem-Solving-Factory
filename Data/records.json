@@ -2403,5 +2403,57 @@
     "name": "LC_robot_bounded_in_circle",
     "id": "Week05/Day03/LC_robot_bounded_in_circle",
     "date": "2026-12-30"
+  },
+  {
+    "title": "Game Of Life",
+    "url": "https://leetcode.com/problems/game-of-life/",
+    "platform": "LC",
+    "key": "LC_game_of_life",
+    "type": "required",
+    "week": 5,
+    "day": 4,
+    "slot": null,
+    "name": "LC_game_of_life",
+    "id": "Week05/Day04/LC_game_of_life",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "프렌즈4블록",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/17679",
+    "platform": "PG",
+    "key": "PG_17679",
+    "type": "optional",
+    "week": 5,
+    "day": 4,
+    "slot": null,
+    "name": "PG_17679",
+    "id": "Week05/Day04/PG_17679",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "마법사 상어와 파이어볼",
+    "url": "https://www.acmicpc.net/problem/20056",
+    "platform": "BOJ",
+    "key": "BOJ_20056",
+    "type": "optional",
+    "week": 5,
+    "day": 4,
+    "slot": null,
+    "name": "BOJ_20056",
+    "id": "Week05/Day04/BOJ_20056",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "Prison Cells After N Days",
+    "url": "https://leetcode.com/problems/prison-cells-after-n-days/",
+    "platform": "LC",
+    "key": "LC_prison_cells_after_n_days",
+    "type": "optional",
+    "week": 5,
+    "day": 4,
+    "slot": null,
+    "name": "LC_prison_cells_after_n_days",
+    "id": "Week05/Day04/LC_prison_cells_after_n_days",
+    "date": "2026-12-31"
   }
 ]
