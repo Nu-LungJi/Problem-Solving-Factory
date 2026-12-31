@@ -60,17 +60,17 @@
 
 ## Day 4 · 동시 갱신
 
-**12/31 목　·　⬜ 미완료　·　목표 0/4**
+**12/31 목　·　⬜ 미완료　·　목표 3/4**
 
-필수 **0/2** · 후보 **0/3** 해결 · 후보 목표 **0/2** 반영
+필수 **1/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
-| ⬜ | 필수 | LeetCode | [Game Of Life](https://leetcode.com/problems/game-of-life/) | — |
+| ✅ | 필수 | LeetCode | [Game Of Life](https://leetcode.com/problems/game-of-life/) | [코드](Solutions/Day04/LC_game_of_life.cpp) |
 | ⬜ | 필수 | 백준 | [미세먼지 안녕!](https://www.acmicpc.net/problem/17144) | — |
-| ⬜ | 후보 | 프로그래머스 | [프렌즈4블록](https://school.programmers.co.kr/learn/courses/30/lessons/17679) | — |
-| ⬜ | 후보 | 백준 | [마법사 상어와 파이어볼](https://www.acmicpc.net/problem/20056) | — |
-| ⬜ | 후보 | LeetCode | [Prison Cells After N Days](https://leetcode.com/problems/prison-cells-after-n-days/) | — |
+| ✅ | 후보 | 프로그래머스 | [프렌즈4블록](https://school.programmers.co.kr/learn/courses/30/lessons/17679) | [코드](Solutions/Day04/PG_17679.cpp) |
+| ✅ | 후보 | 백준 | [마법사 상어와 파이어볼](https://www.acmicpc.net/problem/20056) | [코드](Solutions/Day04/BOJ_20056.cpp) |
+| ✅ | 후보 | LeetCode | [Prison Cells After N Days](https://leetcode.com/problems/prison-cells-after-n-days/) | [코드](Solutions/Day04/LC_prison_cells_after_n_days.cpp) |
 
 <a id="day-5"></a>
 
