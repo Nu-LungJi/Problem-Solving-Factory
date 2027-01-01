@@ -2520,5 +2520,18 @@
     "name": "LC_reveal_cards_in_increasing_order",
     "id": "Week05/Day05/LC_reveal_cards_in_increasing_order",
     "date": "2027-01-01"
+  },
+  {
+    "title": "트럭",
+    "url": "https://www.acmicpc.net/problem/13335",
+    "platform": "BOJ",
+    "key": "BOJ_13335",
+    "type": "required",
+    "week": 5,
+    "day": 5,
+    "slot": null,
+    "name": "BOJ_13335",
+    "id": "Week05/Day05/BOJ_13335",
+    "date": "2027-01-01"
   }
 ]
