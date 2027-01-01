@@ -76,14 +76,14 @@
 
 ## Day 5 · 자료구조로 시뮬레이션
 
-**01/01 금　·　⬜ 미완료　·　목표 3/4**
+**01/01 금　·　✅ 완료　·　목표 4/4**
 
-필수 **1/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
+필수 **2/2** · 후보 **3/3** 해결 · 후보 목표 **2/2** 반영
 
 | 상태 | 구분 | 플랫폼 | 문제 | 풀이 기록 |
 |:---:|:---:|---|---|---|
 | ✅ | 필수 | 백준 | [뱀](https://www.acmicpc.net/problem/3190) | [코드](Solutions/Day05/BOJ_3190.cpp) |
-| ⬜ | 필수 | 백준 | [트럭](https://www.acmicpc.net/problem/13335) | — |
+| ✅ | 필수 | 백준 | [트럭](https://www.acmicpc.net/problem/13335) | [코드](Solutions/Day05/BOJ_13335.cpp) |
 | ✅ | 후보 | LeetCode | [Find The Winner Of The Circular Game](https://leetcode.com/problems/find-the-winner-of-the-circular-game/) | [코드](Solutions/Day05/LC_find_the_winner_of_the_circular_game.cpp) |
 | ✅ | 후보 | LeetCode | [Time Needed To Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | [코드](Solutions/Day05/LC_time_needed_to_buy_tickets.cpp) |
 | ✅ | 후보 | LeetCode | [Reveal Cards In Increasing Order](https://leetcode.com/problems/reveal-cards-in-increasing-order/) | [코드](Solutions/Day05/LC_reveal_cards_in_increasing_order.cpp) |
