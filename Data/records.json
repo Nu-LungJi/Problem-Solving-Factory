@@ -2455,5 +2455,70 @@
     "name": "LC_prison_cells_after_n_days",
     "id": "Week05/Day04/LC_prison_cells_after_n_days",
     "date": "2026-12-31"
+  },
+  {
+    "title": "미세먼지 안녕!",
+    "url": "https://www.acmicpc.net/problem/17144",
+    "platform": "BOJ",
+    "key": "BOJ_17144",
+    "type": "required",
+    "week": 5,
+    "day": 4,
+    "slot": null,
+    "name": "BOJ_17144",
+    "id": "Week05/Day04/BOJ_17144",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "뱀",
+    "url": "https://www.acmicpc.net/problem/3190",
+    "platform": "BOJ",
+    "key": "BOJ_3190",
+    "type": "required",
+    "week": 5,
+    "day": 5,
+    "slot": null,
+    "name": "BOJ_3190",
+    "id": "Week05/Day05/BOJ_3190",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "Find The Winner Of The Circular Game",
+    "url": "https://leetcode.com/problems/find-the-winner-of-the-circular-game/",
+    "platform": "LC",
+    "key": "LC_find_the_winner_of_the_circular_game",
+    "type": "optional",
+    "week": 5,
+    "day": 5,
+    "slot": null,
+    "name": "LC_find_the_winner_of_the_circular_game",
+    "id": "Week05/Day05/LC_find_the_winner_of_the_circular_game",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "Time Needed To Buy Tickets",
+    "url": "https://leetcode.com/problems/time-needed-to-buy-tickets/",
+    "platform": "LC",
+    "key": "LC_time_needed_to_buy_tickets",
+    "type": "optional",
+    "week": 5,
+    "day": 5,
+    "slot": null,
+    "name": "LC_time_needed_to_buy_tickets",
+    "id": "Week05/Day05/LC_time_needed_to_buy_tickets",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "Reveal Cards In Increasing Order",
+    "url": "https://leetcode.com/problems/reveal-cards-in-increasing-order/",
+    "platform": "LC",
+    "key": "LC_reveal_cards_in_increasing_order",
+    "type": "optional",
+    "week": 5,
+    "day": 5,
+    "slot": null,
+    "name": "LC_reveal_cards_in_increasing_order",
+    "id": "Week05/Day05/LC_reveal_cards_in_increasing_order",
+    "date": "2027-01-01"
   }
 ]
